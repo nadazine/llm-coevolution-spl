@@ -1,0 +1,1 @@
+This class was created to implement Raiko-style movement patterns, offering a unique approach to bot navigation.

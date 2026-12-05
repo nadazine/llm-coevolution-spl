@@ -1,0 +1,52 @@
+<featureModel>
+<properties/>
+<struct>
+<and mandatory="true" name="Module">
+<alt abstract="true" mandatory="true" name="Radar">
+<feature name="SpinningRadar"/>
+<feature name="TheInfinityLockRadar"/>
+<feature name="WidthLock"/>
+<feature name="TurnMultiplierLock"/>
+<feature name="LazyLock"/>
+<feature name="SpotlightLock"/>
+<feature name="FancyRadar"/>
+<feature name="FactorLock"/>
+<feature name="MouseRadar"/>
+</alt>
+<alt abstract="true" mandatory="true" name="Movement">
+<feature name="AntiGravityMovement">
+<gate expression="bot.enemy != null"/>
+<technicalFeature name="addGravityPoints"/>
+<technicalFeature name="calculateForceAndMove"/>
+<technicalFeature name="onPaint"/>
+</feature>
+<feature name="BasicPerpendicularMovement">
+<gate expression="bot.enemy != null"/>
+<technicalFeature name="test"/>
+<technicalFeature name="move"/>
+</feature>
+<feature name="BasicRandomMovement">
+<gate expression="bot.enemy != null"/>
+<technicalFeature name="considerChangingDirection"/>
+<technicalFeature name="move"/>
+</feature>
+<feature name="ButterflyMovement">
+<gate expression="bot.enemy != null"/>
+<technicalFeature name="move"/>
+</feature>
+<feature name="CornerMovement">
+<gate expression="bot.enemy != null"/>
+<technicalFeature name="setDirection"/>
+<technicalFeature name="move"/>
+</feature>
+<feature name="DistancingMovement">
+<gate expression="bot.enemy != null"/>
+<technicalFeature name="move"/>
+</feature>
+<feature name="NoMovement"/>
+<feature name="RandomTargeting"/>
+<feature name="KeyboardMovement"/>
+</alt>
+</and>
+</struct>
+</featureModel>

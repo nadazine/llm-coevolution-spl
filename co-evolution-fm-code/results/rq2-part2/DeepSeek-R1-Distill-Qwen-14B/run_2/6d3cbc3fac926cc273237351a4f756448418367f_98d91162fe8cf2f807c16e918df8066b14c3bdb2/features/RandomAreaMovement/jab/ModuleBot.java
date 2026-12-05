@@ -1,0 +1,1 @@
+package jab; import jab.movement.RandomAreaMovement; public class ModuleBot extends Module { Movement movement = new RandomAreaMovement(this); }

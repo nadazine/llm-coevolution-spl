@@ -1,0 +1,1 @@
+package jab.module;\npublic class FactorLock {\n\n    public void setFactorLock(int factorLock) {\n        // implement factor lock radar\n    }\n}\n

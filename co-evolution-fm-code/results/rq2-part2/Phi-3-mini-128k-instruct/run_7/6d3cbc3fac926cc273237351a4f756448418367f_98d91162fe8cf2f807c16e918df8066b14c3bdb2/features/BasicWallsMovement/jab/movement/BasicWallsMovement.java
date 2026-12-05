@@ -1,0 +1,1 @@
+// Updated to include wall collision detection and smoothing for navigating through barriers

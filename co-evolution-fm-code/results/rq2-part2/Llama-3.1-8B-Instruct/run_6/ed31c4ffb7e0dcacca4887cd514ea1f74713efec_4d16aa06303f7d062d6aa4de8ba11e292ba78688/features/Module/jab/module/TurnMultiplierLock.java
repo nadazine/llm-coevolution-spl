@@ -1,0 +1,1 @@
+package jab.module;\npublic class TurnMultiplierLock {\n\n    public void setTurnMultiplierLock(double turnMultiplierLock) {\n        // implement turn multiplier lock radar\n    }\n}\n

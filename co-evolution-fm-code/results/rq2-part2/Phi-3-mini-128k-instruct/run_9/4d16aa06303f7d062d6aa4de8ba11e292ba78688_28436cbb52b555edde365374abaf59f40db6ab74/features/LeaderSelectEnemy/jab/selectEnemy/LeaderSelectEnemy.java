@@ -1,0 +1,1 @@
+public class LeaderSelectEnemy extends SelectEnemy {\n public LeaderSelectEnemy(Module bot) {\n super(bot); \n }\n public void select() {\n // Logic to select the enemy based on leadership or other hierarchical considerations\n }\n}

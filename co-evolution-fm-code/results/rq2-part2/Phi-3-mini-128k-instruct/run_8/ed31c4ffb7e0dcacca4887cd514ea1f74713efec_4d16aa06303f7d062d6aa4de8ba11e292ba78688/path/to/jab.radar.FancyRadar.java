@@ -1,0 +1,1 @@
+public class FancyRadar extends SpinningRadar { /* Implement new locked feature functionality */}

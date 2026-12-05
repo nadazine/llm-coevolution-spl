@@ -1,0 +1,1 @@
+public class TurnMultiplierLock extends Radar { /* implementation for TurnMultiplierLock */ }

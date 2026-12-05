@@ -1,0 +1,1 @@
+public class RaikoMovement extends Movement {

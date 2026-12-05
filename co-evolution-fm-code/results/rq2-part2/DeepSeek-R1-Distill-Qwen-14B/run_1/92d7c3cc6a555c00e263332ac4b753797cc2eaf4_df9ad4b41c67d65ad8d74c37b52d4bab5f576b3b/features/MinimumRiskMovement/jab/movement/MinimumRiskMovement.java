@@ -1,0 +1,1 @@
+This class was implemented to handle minimum risk movement logic, ensuring that bots navigate safely by avoiding high-risk areas.

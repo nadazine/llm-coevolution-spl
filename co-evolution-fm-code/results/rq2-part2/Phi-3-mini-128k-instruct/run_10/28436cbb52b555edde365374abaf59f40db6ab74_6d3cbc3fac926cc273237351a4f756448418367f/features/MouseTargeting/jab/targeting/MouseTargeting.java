@@ -1,0 +1,1 @@
+public class MouseTargeting extends Targeting { /* implementation */ }

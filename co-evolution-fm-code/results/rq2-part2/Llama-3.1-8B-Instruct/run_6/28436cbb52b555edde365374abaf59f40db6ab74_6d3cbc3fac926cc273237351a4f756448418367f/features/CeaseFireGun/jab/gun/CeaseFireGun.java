@@ -1,0 +1,1 @@
+package jab.gun; import java.util.Iterator; import jab.module.BotInfo; import jab.module.Module; import jab.gun.Gun; public class CeaseFireGun extends Gun { private ModuleBot bot; public CeaseFireGun(Module bot) { super(bot); this.bot = bot; } public void fire() { // Cease fire gun logic here } }

@@ -1,0 +1,73 @@
+2025-04-15 01:54:35 - INFO - Application started.
+2025-04-15 01:54:43 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:54:43 - INFO - Response received from LLM.
+2025-04-15 01:54:43 - INFO - Response parsed
+2025-04-15 01:54:43 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_9/result.csv
+2025-04-15 01:54:43 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <!-- Existing "/>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="PatternMatchingGun"/>
+      </alt>
+      <!-- Other branches remain unchanged -->
+    </and>
+  </struct>
+  <!-- Other sections remain unchanged -->
+</featureModel>
+2025-04-15 01:54:43 - INFO - Validation failed: Malformed XML detected in 'result' at line 13, column 10:
+      <!-<<PROBLEM HERE>>- Other branches remain unchanged -->
+Original error: not well-formed (invalid token): line 13, column 10
+2025-04-15 01:59:43 - INFO - Retrying request to /chat/completions in 0.439756 seconds
+2025-04-15 01:59:52 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:59:52 - INFO - Response received from LLM.
+2025-04-15 01:59:52 - INFO - Response parsed
+2025-04-15 01:59:52 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_9/result.csv
+2025-04-15 01:59:52 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <!-- Existing features are included here -->
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="PatternMatchingGun"/>
+      </alt>
+      <!-- Further structuring will include other branches -->
+  </struct>
+  <!-- Placeholder for additional sections -->
+</featureModel>
+2025-04-15 01:59:52 - INFO - Validation failed: Malformed XML detected in 'result' at line 14, column 4:
+  <<<PROBLEM HERE>>/struct>
+Original error: mismatched tag: line 14, column 4
+2025-04-15 01:59:59 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:59:59 - INFO - Response received from LLM.
+2025-04-15 01:59:59 - INFO - Response parsed
+2025-04-15 01:59:59 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_9/result.csv
+2025-04-15 01:59:59 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <!-- Existing features are included below -->
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="PatternMatchingGun"/>
+      </alt>
+    </and>
+  </struct>
+  <!-- Placeholder for additional sections -->
+</featureModel>
+2025-04-15 01:59:59 - INFO - Successful validation
+2025-04-15 01:59:59 - INFO - Total token count: 56543
+2025-04-15 01:59:59 - INFO - Total prompts sent: 3
+2025-04-15 01:59:59 - INFO - XML file saved: results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_9/result_28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f.xml

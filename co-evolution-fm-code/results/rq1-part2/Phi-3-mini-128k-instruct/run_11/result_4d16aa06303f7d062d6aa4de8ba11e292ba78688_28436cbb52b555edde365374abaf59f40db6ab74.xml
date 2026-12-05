@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+<properties/>
+<struct>
+<and mandatory="true" name="Module">
+<alt abstract="true" mandatory="true" name="Radar">
+<feature name="SpinningRadar"/> <!-- Radar with spinning animation -->
+<feature name="TheInfinityLockRadar"/> <!-- Locking mechanism around bots -->
+<feature name="WidthLock"/> <!-- Lockin bat rotation to a finite radius -->
+<!-- Rest of the radar features omitted for brevity -->
+</alt>
+<alt abstract="true" mandatory="true" name="Gun">
+<feature name="MaximumPowerGun"/> <!-- Highest powered firearm available -->
+<feature name="CeaseFireGun"/> <!-- Ability to stop firing -->
+<feature name="MouseClickGun"/> <!-- Fire gun by clicking directly on target space -->
+</alt>
+</and>
+</struct>
+<constraints/>
+<calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+<comments/>
+<featureOrder userDefined="false"/>
+</featureModel>

@@ -1,0 +1,20 @@
+2025-04-14 14:05:20 - INFO - Application started.
+2025-04-14 14:05:22 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 14:05:22 - INFO - Response received from LLM.
+2025-04-14 14:05:22 - INFO - Response parsed
+2025-04-14 14:05:22 - INFO - Saved file to results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_12/result.csv
+2025-04-14 14:05:22 - INFO - Validation failed: Issues found in code generation output:
+File 'features/ClosestSelectEnemy/jab/selectEnemy/ClosestSelectEnemy.java' in 'new_classes' has empty content.
+File 'features/ClosestSelectEnemy/jab/ModuleBot.java' in 'new_classes' has empty content.
+2025-04-14 14:05:27 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 14:05:27 - INFO - Response received from LLM.
+2025-04-14 14:05:27 - INFO - Response parsed
+2025-04-14 14:05:27 - INFO - Saved file to results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_12/result.csv
+2025-04-14 14:05:27 - INFO - Successful validation
+2025-04-14 14:05:28 - INFO - Removed: results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_12/4d16aa06303f7d062d6aa4de8ba11e292ba78688_28436cbb52b555edde365374abaf59f40db6ab74/features/ClosestSelectEnemy/jab/selectEnemy/ClosestSelectEnemy.java
+2025-04-14 14:05:28 - INFO - Removed: results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_12/4d16aa06303f7d062d6aa4de8ba11e292ba78688_28436cbb52b555edde365374abaf59f40db6ab74/features/ClosestSelectEnemy/jab/ModuleBot.java
+2025-04-14 14:05:28 - INFO - Written (new_classe): results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_12/4d16aa06303f7d062d6aa4de8ba11e292ba78688_28436cbb52b555edde365374abaf59f40db6ab74/features/SelectEnemy/leader/LeaderSelectEnemy.java
+2025-04-14 14:05:28 - INFO - Written (new_classe): results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_12/4d16aa06303f7d062d6aa4de8ba11e292ba78688_28436cbb52b555edde365374abaf59f40db6ab74/features/ClosestSelectEnemy/jab/ModuleBot.java
+2025-04-14 14:05:28 - INFO - Written (modified_classe): results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_12/4d16aa06303f7d062d6aa4de8ba11e292ba78688_28436cbb52b555edde365374abaf59f40db6ab74/model.xml
+2025-04-14 14:05:28 - INFO - Total token count: 3851
+2025-04-14 14:05:28 - INFO - Total prompts sent: 2

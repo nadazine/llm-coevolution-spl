@@ -1,0 +1,17 @@
+package jab.module;
+
+public class ModuleBot {
+    // Other code...
+
+    private Targeting currentTargeting;
+
+    public void setCurrentTargeting(Targeting targeting) {
+        this.currentTargeting = targeting;
+    }
+
+    public void targetEnemy() {
+        if (currentTargeting != null) {
+            currentTargeting.target();
+        }
+    }
+}

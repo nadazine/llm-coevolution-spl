@@ -1,0 +1,17 @@
+package jab.targeting;
+
+import jab.module.Module;
+import jab.module.Targeting;
+
+public class AngularTargeting extends Targeting {
+
+    public AngularTargeting(Module bot) {
+        super(bot);
+    }
+
+    public void target() {
+        // Implement angular targeting logic here
+        System.out.println("Angular Targeting");
+    }
+
+}

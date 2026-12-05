@@ -1,0 +1,17 @@
+2025-04-15 02:56:30 - INFO - Application started.
+2025-04-15 02:56:37 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 02:56:37 - INFO - Response received from LLM.
+2025-04-15 02:56:37 - INFO - Response parsed
+2025-04-15 02:56:37 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_6/result.csv
+2025-04-15 02:56:37 - INFO - Successful validation
+2025-04-15 02:56:37 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_6/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/path/to/SpinningRadar.java
+2025-04-15 02:56:37 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_6/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/path/to/TheInfinityLockRadar.java
+2025-04-15 02:56:37 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_6/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/path/to/WidthLock.java
+2025-04-15 02:56:37 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_6/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/path/to/TurnMultiplierLock.java
+2025-04-15 02:56:37 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_6/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/path/to/LazyLock.java
+2025-04-15 02:56:37 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_6/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/path/to/SpotlightLock.java
+2025-04-15 02:56:37 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_6/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/path/to/FancyRadar.java
+2025-04-15 02:56:37 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_6/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/path/to/FactorLock.java
+2025-04-15 02:56:37 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_6/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/path/to/ModifiedRadar.java
+2025-04-15 02:56:37 - INFO - Total token count: 2715
+2025-04-15 02:56:37 - INFO - Total prompts sent: 1

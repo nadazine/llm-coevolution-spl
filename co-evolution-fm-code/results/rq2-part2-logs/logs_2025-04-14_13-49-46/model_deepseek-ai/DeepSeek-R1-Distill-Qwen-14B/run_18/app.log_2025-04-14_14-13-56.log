@@ -1,0 +1,13 @@
+2025-04-14 14:13:57 - INFO - Application started.
+2025-04-14 14:14:04 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 14:14:04 - INFO - Response received from LLM.
+2025-04-14 14:14:04 - INFO - Response parsed
+2025-04-14 14:14:04 - INFO - Saved file to results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_18/result.csv
+2025-04-14 14:14:04 - INFO - Successful validation
+2025-04-14 14:14:04 - INFO - Removed: results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_18/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/Module/jab/module/SelectEnemy.java
+2025-04-14 14:14:04 - INFO - Written (new_classe): results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_18/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/StrongestSelectEnemy/jab/selectEnemy/StrongestSelectEnemy.java
+2025-04-14 14:14:04 - INFO - Written (new_classe): results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_18/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/WeakestSelectEnemy/jab/selectEnemy/WeakestSelectEnemy.java
+2025-04-14 14:14:04 - INFO - Written (modified_classe): results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_18/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/ClosestSelectEnemy/jab/ModuleBot.java
+2025-04-14 14:14:04 - INFO - Written (modified_classe): results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_18/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/Module/jab/Module.java
+2025-04-14 14:14:04 - INFO - Total token count: 2413
+2025-04-14 14:14:04 - INFO - Total prompts sent: 1

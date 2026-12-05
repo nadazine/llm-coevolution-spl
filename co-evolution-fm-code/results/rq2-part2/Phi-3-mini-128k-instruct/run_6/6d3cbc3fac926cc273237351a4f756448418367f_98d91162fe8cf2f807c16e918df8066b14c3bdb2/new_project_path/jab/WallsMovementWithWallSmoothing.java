@@ -1,0 +1,1 @@
+public class WallsMovementWithWallSmoothing implements Movement {/* Previous code here, now reflecting new hierarchy */}

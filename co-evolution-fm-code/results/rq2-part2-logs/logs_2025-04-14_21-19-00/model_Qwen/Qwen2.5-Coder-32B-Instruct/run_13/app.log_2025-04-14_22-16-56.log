@@ -1,0 +1,20 @@
+2025-04-14 22:16:57 - INFO - Application started.
+2025-04-14 22:17:16 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 22:17:16 - INFO - Response received from LLM.
+2025-04-14 22:17:16 - INFO - Response parsed
+2025-04-14 22:17:16 - INFO - Saved file to results/results_2025-04-14_21-19-00/model_Qwen/Qwen2.5-Coder-32B-Instruct/run_13/result.csv
+2025-04-14 22:17:16 - INFO - Successful validation
+2025-04-14 22:17:16 - INFO - Removed: results/results_2025-04-14_21-19-00/model_Qwen/Qwen2.5-Coder-32B-Instruct/run_13/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/CircularTargeting/.DS_Store
+2025-04-14 22:17:16 - INFO - Removed: results/results_2025-04-14_21-19-00/model_Qwen/Qwen2.5-Coder-32B-Instruct/run_13/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/CircularTargeting/jab/.DS_Store
+2025-04-14 22:17:16 - INFO - Removed: results/results_2025-04-14_21-19-00/model_Qwen/Qwen2.5-Coder-32B-Instruct/run_13/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/PredictiveTargeting/jab/.DS_Store
+2025-04-14 22:17:16 - INFO - Removed: results/results_2025-04-14_21-19-00/model_Qwen/Qwen2.5-Coder-32B-Instruct/run_13/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/SymbolicPatternMatcher/.DS_Store
+2025-04-14 22:17:16 - INFO - Written (new_classe): results/results_2025-04-14_21-19-00/model_Qwen/Qwen2.5-Coder-32B-Instruct/run_13/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/GuessFactorTargeting/jab/targeting/GuessFactorTargeting.java
+2025-04-14 22:17:16 - INFO - Written (new_classe): results/results_2025-04-14_21-19-00/model_Qwen/Qwen2.5-Coder-32B-Instruct/run_13/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/FireWhenEnemyCloseGun/jab/gun/FireWhenEnemyCloseGun.java
+2025-04-14 22:17:16 - INFO - Written (new_classe): results/results_2025-04-14_21-19-00/model_Qwen/Qwen2.5-Coder-32B-Instruct/run_13/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/DistancePowerGun/jab/gun/DistancePowerGun.java
+2025-04-14 22:17:16 - INFO - Written (new_classe): results/results_2025-04-14_21-19-00/model_Qwen/Qwen2.5-Coder-32B-Instruct/run_13/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/PowerAccordingToEnergyGun/jab/gun/PowerAccordingToEnergyGun.java
+2025-04-14 22:17:16 - INFO - Written (modified_classe): results/results_2025-04-14_21-19-00/model_Qwen/Qwen2.5-Coder-32B-Instruct/run_13/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/GuessFactorTargeting/jab/ModuleBot.java
+2025-04-14 22:17:16 - INFO - Written (modified_classe): results/results_2025-04-14_21-19-00/model_Qwen/Qwen2.5-Coder-32B-Instruct/run_13/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/FireWhenEnemyCloseGun/jab/ModuleBot.java
+2025-04-14 22:17:16 - INFO - Written (modified_classe): results/results_2025-04-14_21-19-00/model_Qwen/Qwen2.5-Coder-32B-Instruct/run_13/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/DistancePowerGun/jab/ModuleBot.java
+2025-04-14 22:17:16 - INFO - Written (modified_classe): results/results_2025-04-14_21-19-00/model_Qwen/Qwen2.5-Coder-32B-Instruct/run_13/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/PowerAccordingToEnergyGun/jab/ModuleBot.java
+2025-04-14 22:17:16 - INFO - Total token count: 3624
+2025-04-14 22:17:16 - INFO - Total prompts sent: 1

@@ -1,0 +1,138 @@
+package jab;
+
+import jab.module.BulletInfo;
+import jab.module.BulletInfoEnemy;
+import jab.module.Gun;
+import jab.module.Movement;
+import jab.module.Part;
+import jab.module.Radar;
+import jab.module.SelectEnemy;
+import jab.module.Special;
+import jab.module.Targeting;
+import jab.movement.BasicWallsMovement;
+import jab.movement.WallsMovementWithWallSmoothing;
+import jab.movement.BasicRandomMovement;
+import jab.movement.TimeBasedRandomMovement;
+import jab.movement.RandomAreaMovement;
+import jab.movement.HeadOnRammingMovement;
+import jab.movement.LinearRammingMovement;
+import jab.movement.CircularRammingMovement;
+import jab.movement.OscillatorMovement;
+import jab.movement.NoMovement;
+import jab.movement.ButterflyMovement;
+import jab.movement.PerpendicularMirrorMovement;
+import jab.movement.PointReflectionMirrorMovement;
+import jab.movement.RelativeMirrorMovement;
+import jab.movement.HorizontalMirrorMovement;
+import jab.movement.VerticalMirrorMovement;
+import jab.movement.BasicPerpendicularMovement;
+import jab.movement.PerpendicularMovement;
+import jab.movement.AntiGravityMovement;
+import jab.movement.StopAndGoMovement;
+import jab.movement.EnemyDodgingMovement;
+import jab.movement.CornerMovement;
+import jab.movement.MinimumRiskMovement;
+import jab.movement.RaikoMovement;
+import jab.movement.DistancingMovement;
+import jab.movement.KeyboardMovement;
+
+public class ModuleBot extends Module {
+
+    Movement selectedMovement = new NoMovement(this);
+
+    // Example of setting movement strategy
+    public void setMovementStrategy(String strategy) {
+        switch (strategy) {
+            case "BasicWallsMovement":
+                selectedMovement = new BasicWallsMovement(this);
+                break;
+            case "WallsMovementWithWallSmoothing":
+                selectedMovement = new WallsMovementWithWallSmoothing(this);
+                break;
+            case "BasicRandomMovement":
+                selectedMovement = new BasicRandomMovement(this);
+                break;
+            case "TimeBasedRandomMovement":
+                selectedMovement = new TimeBasedRandomMovement(this);
+                break;
+            case "RandomAreaMovement":
+                selectedMovement = new RandomAreaMovement(this);
+                break;
+            case "HeadOnRammingMovement":
+                selectedMovement = new HeadOnRammingMovement(this);
+                break;
+            case "LinearRammingMovement":
+                selectedMovement = new LinearRammingMovement(this);
+                break;
+            case "CircularRammingMovement":
+                selectedMovement = new CircularRammingMovement(this);
+                break;
+            case "OscillatorMovement":
+                selectedMovement = new OscillatorMovement(this);
+                break;
+            case "NoMovement":
+                selectedMovement = new NoMovement(this);
+                break;
+            case "ButterflyMovement":
+                selectedMovement = new ButterflyMovement(this);
+                break;
+            case "PerpendicularMirrorMovement":
+                selectedMovement = new PerpendicularMirrorMovement(this);
+                break;
+            case "PointReflectionMirrorMovement":
+                selectedMovement = new PointReflectionMirrorMovement(this);
+                break;
+            case "RelativeMirrorMovement":
+                selectedMovement = new RelativeMirrorMovement(this);
+                break;
+            case "HorizontalMirrorMovement":
+                selectedMovement = new HorizontalMirrorMovement(this);
+                break;
+            case "VerticalMirrorMovement":
+                selectedMovement = new VerticalMirrorMovement(this);
+                break;
+            case "BasicPerpendicularMovement":
+                selectedMovement = new BasicPerpendicularMovement(this);
+                break;
+            case "PerpendicularMovement":
+                selectedMovement = new PerpendicularMovement(this);
+                break;
+            case "AntiGravityMovement":
+                selectedMovement = new AntiGravityMovement(this);
+                break;
+            case "StopAndGoMovement":
+                selectedMovement = new StopAndGoMovement(this);
+                break;
+            case "EnemyDodgingMovement":
+                selectedMovement = new EnemyDodgingMovement(this);
+                break;
+            case "CornerMovement":
+                selectedMovement = new CornerMovement(this);
+                break;
+            case "MinimumRiskMovement":
+                selectedMovement = new MinimumRiskMovement(this);
+                break;
+            case "RaikoMovement":
+                selectedMovement = new RaikoMovement(this);
+                break;
+            case "DistancingMovement":
+                selectedMovement = new DistancingMovement(this);
+                break;
+            case "KeyboardMovement":
+                selectedMovement = new KeyboardMovement(this);
+                break;
+            // Default can be NoMovement or any other preferred default
+            default:
+                selectedMovement = new NoMovement(this);
+                break;
+        }
+    }
+
+    @Override
+    public void onTick() {
+        selectedMovement.move();
+        // Other logic and calls to other strategies
+    }
+
+    // Other methods and fields...
+}

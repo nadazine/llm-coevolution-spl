@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<featureModel>
+<properties/>
+<struct>
+<and mandatory='true' name='Module'>
+<alt abstract='true' mandatory='true' name='Radar'>
+<feature name='SpinningRadar'/>
+<feature name='TheInfinityLockRadar'/>
+<feature name='WidthLock'/>
+<feature name='TurnMultiplierLock'/>
+<feature name='LazyLock'/>
+<feature name='SpotlightLock'/>
+<feature name='FancyRadar'/>
+<feature name='FactorLock'/>
+<feature name='MouseRadar'/>
+</alt>
+<alt abstract='true' mandatory='true' name='Targeting'>
+<feature name='HeadOnTargeting'/>
+<feature name='LinearTargeting'/>
+<feature name='CircularTargeting'/>
+<feature name='PredictiveTargeting'/>
+<feature name='RandomTargeting'/>
+<feature name='NoTargeting'/>
+<feature name='AngularTargeting'/>
+<feature name='SymbolicPatternMatcher'/>
+<feature name='PatternMatching'/>
+<feature name='PatternMatchingGun'/>
+<feature name='BulletShielding'/>
+<feature name='AreaTargeting'/>
+<feature name='MouseTargeting'/>
+</alt>
+<alt abstract='true' mandatory='true' name='Movement'>
+<feature name='TransformingMovement'/>
+<feature name='StayingStillMovement'/>
+<feature name='ThrowingPeaNetMessageMovement'/>
+<feature name='ThrowingHammerMovement'/>
+<feature name='StillMovingForwardMovement'/>
+<feature name='LinesMovement'/>
+<feature name='WallsMovement'/>
+<feature name='OscillatorMovement'/>
+<feature name='BackandForthMovement'/>
+<feature name='DroneMovement'/>
+<feature name='EncryptionBulletMovement'/>
+<feature name='AttackPattern2012'/>
+<feature name='Patterns2012-1'/>
+<feature name='Patterns2012-3'/>
+<feature name='Patterns2012-4'/>
+<feature name='DiagonalSprintMovement'/>
+<feature name='TheDrone'/>
+<feature name='PotatoPeelerMovement'/>
+<feature name='PerpendicularMirrorMovement'/>
+<feature name='PointReflectionMirrorMovement'/>
+<feature name='LinearRammingMovement'/>
+<feature name='HeadOnRammingMovement'/>
+<feature name='Rtm RemoteControlMovement'/>
+<feature name='CircularRammingMovement'/>
+<feature name='StaticMovement'/>
+<feature name='DoublePointerMovement'/>
+<feature name='EnemyDodgingMovement'/>
+<feature name='HorizontalLineMovement'/>
+<feature name='bananaWallMovement'/>
+<feature name='BasicPerpendicularMovement'/>
+<feature name='CylonMovement'/>
+<feature name='MinimumRiskMovement'/>
+<feature name='BasicRandomMovement'/>
+<feature name='BasicWallsMovement'/>
+<feature name='NeutralizeTreatmentWayN81sMovement'/>
+<feature name='TransformingBasicRandomMovement'/>
+<feature name='CreatureMovement'/>
+<feature name='Protozoa360WhirlpoolMovement'/>
+<feature name='CornerMovement'/>
+<feature name='AsymmetricalForwardMovingMovement'/>
+<feature name='ProtectCornerMovement'/>
+<feature name='SoftRectNormalExtendedBackawayDistanceAmplifiedMovement'/>
+</alt>
+<alt abstract='true' mandatory='true' name='SelectEnemy'>
+<feature name='LastScannedSelectEnemy'/>
+<feature name='WeakestSelectEnemy'/>
+<feature name='StrongestSelectEnemy'/>
+<feature name='LeaderSelectEnemy'/>
+</alt>
+<alt abstract='true' mandatory='true' name='Gun'>
+<feature name='MaximumPowerGun'/>
+<feature name='CeaseFireGun'/>
+<feature name='MouseClickGun'/>
+</alt>
+</and>
+</struct>
+<constraints/>
+<calculations>
+<decision made='true' name='Is Module transformed' type='yes/no'/>
+<decision made='true' name='Is Module Radar' type='yes/no'/>
+<decision made='true' name='Is Module Gun enabled' type='yes/no'/>
+<decision made='true' name='Is Module Idle enabled' type='yes/no'/>
+<decision made='true' name='Is Module Bored enabled' type='yes/no'/>
+<decision made='true' name='Is Module Invincible enabled' type='yes/no'/>
+<decision made='true' name='Is Movement using Radar' type='yes/no'/>
+<decision made='true' name='Is Targeting HeadOn' type='yes/no'/>
+<decision made='true' name='Is Targeting Linear' type='yes/no'/>
+<decision made='true' name='Is Targeting Circular' type='yes/no'/>
+<decision made='true' name='Is Targeting Predictive' type='yes/no'/>
+<decision made='true' name='Is Movement GPS based' type='yes/no'/>
+<decision made='true' name='Is Movement using Energy Sensor' type='yes/no'/>
+<decision made='true' name='Is Movement based on time' type='yes/no'/>
+<decision made='true' name='Is Select enemy to Follow' type='yes/no'/>
+<decision made='true' name='Is Select enemy to Weaken' type='yes/no'/>
+<decision made='true' name='Is Select enemy to Nail' type='yes/no'/>
+</calculations>
+<comments/>
+<featureOrder>
+<deferred order='3' name='LastScannedSelectEnemy'/>
+<deferred order='2' name='WeakestSelectEnemy'/>
+<deferred order='1' name='StrongestSelectEnemy'/>
+<deferred order='4' name='LeaderSelectEnemy'/>
+</featureOrder>
+</featureModel>

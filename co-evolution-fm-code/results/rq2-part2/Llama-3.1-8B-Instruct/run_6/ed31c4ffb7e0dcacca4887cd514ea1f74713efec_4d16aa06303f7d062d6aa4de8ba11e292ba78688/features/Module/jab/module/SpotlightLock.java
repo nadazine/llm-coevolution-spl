@@ -1,0 +1,1 @@
+package jab.module;\npublic class SpotlightLock {\n\n    public void setSpotlightLock(int spotlightLock) {\n        // implement spotlight lock radar\n    }\n}\n

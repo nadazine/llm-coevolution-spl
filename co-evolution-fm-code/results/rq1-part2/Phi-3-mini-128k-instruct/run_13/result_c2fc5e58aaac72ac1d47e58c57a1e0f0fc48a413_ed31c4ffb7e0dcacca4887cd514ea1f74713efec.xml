@@ -1,0 +1,31 @@
+<featureModel>
+<properties/>
+<struct>
+<and mandatory="true" name="Module">
+<alt abstract="true" mandatory="true" name="Radar">
+<feature name="SpinningRadar" />
+<feature name="MouseRadar" />
+</alt>
+<alt abstract="true" mandatory="true" name="Targeting">
+<feature name="HeadOnTargeting" />
+<feature name="LinearTargeting" />
+<feature name="MouseTargeting" />
+</alt>
+<alt abstract="true" mandatory="true" name="Gun">
+<feature name="CeaseFireGun" />
+<feature name="MaximumPowerGun" />
+<feature name="MouseClickGun" />
+</alt>
+<alt abstract="true" mandatory="true" name="Movement">
+<feature name="NoMovement" />
+</alt>
+<alt abstract="true" mandatory="true" name="SelectEnemy">
+<feature name="Strongest" />
+</alt>
+</and>
+</struct>
+<constraints/>
+<calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+<comments/>
+<featureOrder userDefined="false"/>
+</featureModel>

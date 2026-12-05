@@ -1,0 +1,14 @@
+2025-04-14 19:26:35 - INFO - Application started.
+2025-04-14 19:26:53 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:26:53 - INFO - Response received from LLM.
+2025-04-14 19:26:53 - ERROR - Failed to validate response: 1 validation error for FMToCode
+  Invalid JSON: control character (\u0000-\u001F) found while parsing a string at line 10 column 1377 [type=json_invalid, input_value='{"explanations": \n    "..."}\n        ]\n    }\n}', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/json_invalid
+2025-04-14 19:26:53 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_11/result.csv
+2025-04-14 19:26:53 - INFO - Got errors during automatic parsing
+2025-04-14 19:27:01 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:27:01 - INFO - Response received from LLM.
+2025-04-14 19:27:01 - ERROR - Failed to validate response: 1 validation error for FMToCode
+  Invalid JSON: control character (\u0000-\u001F) found while parsing a string at line 12 column 1347 [type=json_invalid, input_value='{"explanations": \n"Remo...ing.java"}\n    ]\n}\n}', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/json_invalid
+2025-04-14 19:27:01 - ERROR - Error during co-evolution: 'NoneType' object has no attribute 'model_dump_json'

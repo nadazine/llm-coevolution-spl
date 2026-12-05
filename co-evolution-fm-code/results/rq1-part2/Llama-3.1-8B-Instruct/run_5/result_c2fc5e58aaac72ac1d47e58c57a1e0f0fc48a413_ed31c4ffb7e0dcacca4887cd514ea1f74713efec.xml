@@ -1,0 +1,36 @@
+<featureModel>
+<properties/>
+<struct>
+<and mandatory="true" name="Module">
+<alt abstract="true" mandatory="true" name="Radar">
+<feature name="SpinningRadar" changeDate="To Repair" seamLine="Line 1" HtmlComment="javadoc"/>
+<feature name="MouseRadar" rel="Server Rel"/>
+</alt>
+<alt abstract="true" mandatory="true" name="Targeting">
+<feature name="HeadOnTargeting" changeDate="2180659222" seamLine="Line 2" HtmlComment="javadoc"/>
+<feature name="LinearTargeting" changeDate="2000504566" seamLine="Line 3"/>
+<feature name="MouseTargeting" changeDate="1088382459" seamLine="" HtmlComment="javadoc"/>
+</alt>
+<alt abstract="true" mandatory="true" name="Movement">
+<!-- Update feature names and attribute values below -->
+<feature name="CeaseFire" seamLine="" HtmlComment="Rename Of Features Initiated Here"/>
+<feature name="KeyboardMovement" HtmlComment="No Change Initiated Here" changeDate="0742361314" seamLine=""/>
+</alt>
+<alt abstract="true" mandatory="true" name="SelectEnemy">
+<feature name="StrongestSelectEnemy" HtmlComment="Feature repeal was not necessary here" seamLine="Variable Presentation #" changeDate="2132094758"/>
+<feature name="WeakestSelectEnemy" HtmlComment="Javadoc Suspended" seamLine="This is Some Line"/>
+<feature name="ClosestSelectEnemy" seamLine="Duration"/>
+</alt>
+<alt abstract="true" mandatory="true" name="Gun">
+<feature name="MaximumPowerGun" seamLine="" HtmlComment="Fix Float neglected Quantum Scripts" changeDate="1013402434"/>
+<feature name="CeaseFireGun" seamLine="This is another Line" HtmlComment="Fix Begin planned previous design"/>
+<feature name="MouseClickGun" HtmlComment="Hardware differs quot Feedback working '/ Pref" changeDate="1572472614" seamLine="line is found line"/>
+</alt>
+</and>
+</struct>
+<constraints>
+</constraints>
+<calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+<comments/>
+<featureOrder userDefined="false"/>
+</featureModel>

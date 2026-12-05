@@ -1,0 +1,137 @@
+2025-04-15 09:02:32 - INFO - Application started.
+2025-04-15 09:02:34 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 09:02:34 - INFO - Response received from LLM.
+2025-04-15 09:02:34 - INFO - Response parsed
+2025-04-15 09:02:34 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_16/result.csv
+2025-04-15 09:02:34 - INFO - Validation failed: Issues found in code generation output:
+File '/path/to/features/GuessFactorTargeting/jab/ModuleBot.java' in 'new_classes' has empty content.
+File path '/path/to/robocd/libs/jab/module/MaximumPowerGun.java' in 'modified_classes' is not valid or safe.
+File path '/path/to/features/CeaseFireGun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/path/to/RemovedClass1.java' in 'removed_classes' is not valid or safe.
+2025-04-15 09:02:38 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 09:02:38 - INFO - Response received from LLM.
+2025-04-15 09:02:38 - INFO - Response parsed
+2025-04-15 09:02:38 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_16/result.csv
+2025-04-15 09:02:38 - INFO - Validation failed: Issues found in code generation output:
+File path '/path/to/features/GuessFactorTargeting/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/CeaseFireGun/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/MaximumPowerGun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/path/to/features/CeaseFireGun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/path/to/RemovedClass1.java' in 'removed_classes' is not valid or safe.
+2025-04-15 09:02:45 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 09:02:45 - INFO - Response received from LLM.
+2025-04-15 09:02:45 - INFO - Response parsed
+2025-04-15 09:02:45 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_16/result.csv
+2025-04-15 09:02:45 - INFO - Validation failed: Issues found in code generation output:
+File path '/path/to/features/GuessFactorTargeting/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/CeaseFireGun/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/DistancePowerGun/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/ExperimentalFeatureSelectEnemy/jab/.DS_Store' in 'new_classes' is not valid or safe.
+File path '/path/to/features/RandomAreaMovement/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/MaximumPowerGun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/path/to/features/CeaseFireGun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/path/to/features/FireWhenEnemyCloseGun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/path/to/features/UtilityForImmediateFiring/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/path/to/features/PerpendicularMovement/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/path/to/RemovedClass1.java' in 'removed_classes' is not valid or safe.
+2025-04-15 09:02:52 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 09:02:52 - INFO - Response received from LLM.
+2025-04-15 09:02:52 - INFO - Response parsed
+2025-04-15 09:02:52 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_16/result.csv
+2025-04-15 09:02:52 - INFO - Validation failed: Issues found in code generation output:
+File path '/path/to/features/GuessFactorTargeting/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/FireWhenEnemyCloseGun/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/DistancePowerGun/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/RandomAreaMovement/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/UtilityForImmediateFiring/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/PerpendicularMovement/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/MaximumPowerGun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/path/to/features/CeaseFireGun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/path/to/RemovedClass1.java' in 'removed_classes' is not valid or safe.
+2025-04-15 09:03:09 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 09:03:09 - INFO - Response received from LLM.
+2025-04-15 09:03:09 - INFO - Response parsed
+2025-04-15 09:03:09 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_16/result.csv
+2025-04-15 09:03:09 - INFO - Validation failed: Issues found in code generation output:
+File path '/path/to/features/GuessFactorTargeting/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/FireWhenEnemyCloseGun/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/DistancePowerGun/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/RandomAreaMovement/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/UtilityForImmediateFiring/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/PerpendicularMovement/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/MaximumPowerGun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/path/to/features/CeaseFireGun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/path/to/features/RemovedClass1.java' in 'removed_classes' is not valid or safe.
+2025-04-15 09:03:34 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 09:03:34 - INFO - Response received from LLM.
+2025-04-15 09:03:34 - INFO - Response parsed
+2025-04-15 09:03:34 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_16/result.csv
+2025-04-15 09:03:34 - INFO - Validation failed: Issues found in code generation output:
+File path '/path/to/features/GuessFactorTargeting/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/FireWhenEnemyCloseGun/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/DistancePowerGun/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/RandomAreaMovement/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/UtilityForImmediateFiring/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/PerpendicularMovement/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/MaximumPowerGun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/path/to/features/CeaseFireGun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/path/to/features/RemovedClass1.java' in 'removed_classes' is not valid or safe.
+2025-04-15 09:03:58 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 09:03:58 - INFO - Response received from LLM.
+2025-04-15 09:03:58 - INFO - Response parsed
+2025-04-15 09:03:58 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_16/result.csv
+2025-04-15 09:03:58 - INFO - Validation failed: Issues found in code generation output:
+File path '/path/to/features/GuessFactorTargeting/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/FireWhenEnemyCloseGun/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/DistancePowerGun/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/RandomAreaMovement/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/UtilityForImmediateFiring/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/PerpendicularMovement/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/MaximumPowerGun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/path/to/features/CeaseFireGun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/path/to/features/RemovedClass1.java' in 'removed_classes' is not valid or safe.
+2025-04-15 09:04:19 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 09:04:19 - INFO - Response received from LLM.
+2025-04-15 09:04:19 - INFO - Response parsed
+2025-04-15 09:04:19 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_16/result.csv
+2025-04-15 09:04:19 - INFO - Validation failed: Issues found in code generation output:
+File path '/path/to/features/GuessFactorTargeting/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/FireWhenEnemyCloseGun/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/DistancePowerGun/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/RandomAreaMovement/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/UtilityForImmediateFiring/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/MaximumPowerGun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/path/to/features/CeaseFireGun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/path/to/features/RemovedClass1.java' in 'removed_classes' is not valid or safe.
+2025-04-15 09:04:40 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 09:04:40 - INFO - Response received from LLM.
+2025-04-15 09:04:40 - INFO - Response parsed
+2025-04-15 09:04:40 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_16/result.csv
+2025-04-15 09:04:40 - INFO - Validation failed: Issues found in code generation output:
+File path '/path/to/features/GuessFactorTargeting/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/FireWhenEnemyCloseGun/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/DistancePowerGun/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/RandomAreaMovement/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/UtilityForImmediateFiring/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/MaximumPowerGun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/path/to/features/CeaseFireGun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/path/to/features/RemovedClass1.java' in 'removed_classes' is not valid or safe.
+2025-04-15 09:05:00 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 09:05:00 - INFO - Response received from LLM.
+2025-04-15 09:05:00 - INFO - Response parsed
+2025-04-15 09:05:00 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_16/result.csv
+2025-04-15 09:05:00 - INFO - Validation failed: Issues found in code generation output:
+File path '/path/to/features/GuessFactorTargeting/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/FireWhenEnemyCloseGun/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/DistancePowerGun/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/RandomAreaMovement/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/UtilityForImmediateFiring/jab/ModuleBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/MaximumPowerGun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/path/to/features/CeaseFireGun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/path/to/features/RemovedClass1.java' in 'removed_classes' is not valid or safe.
+2025-04-15 09:05:22 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 09:05:22 - INFO - Response received from LLM.
+2025-04-15 09:05:22 - INFO - Response parsed
+2025-04-15 09:05:22 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_16/result.csv
+2025-04-15 09:05:22 - INFO - Total token count after all retries: 114854
+2025-04-15 09:05:22 - INFO - Total prompts sent: 11

@@ -1,0 +1,1 @@
+public class FancyRadar extends Radar { /* implementation for FancyRadar */ }

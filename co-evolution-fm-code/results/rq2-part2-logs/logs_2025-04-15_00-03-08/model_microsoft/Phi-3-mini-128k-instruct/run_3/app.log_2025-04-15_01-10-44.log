@@ -1,0 +1,19 @@
+2025-04-15 01:10:45 - INFO - Application started.
+2025-04-15 01:10:51 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:10:51 - INFO - Response received from LLM.
+2025-04-15 01:10:51 - INFO - Response parsed
+2025-04-15 01:10:51 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_3/result.csv
+2025-04-15 01:10:51 - INFO - Validation failed: Issues found in code generation output:
+File path '/path/to/project/features/LastScannedSelectEnemy/jab/LastScannedSelectEnemy.java' in 'new_classes' is not valid or safe.
+File path '/path/to/project/features/WeakestSelectEnemy/jab/WeakestSelectEnemy.java' in 'new_classes' is not valid or safe.
+File path '/path/to/project/features/LeaderSelectEnemy/jab/LeaderSelectEnemy.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/ClosestSelectEnemy/jab/ClosestSelectEnemy.java' in 'modified_classes' is not valid or safe.
+File path '/path/to/features/ClosestSelectEnemy/jab/ClosestSelectEnemy.java' in 'removed_classes' is not valid or safe.
+File path '/path/to/features/SpinningRadar/jab/SpinningRadar.java' in 'removed_classes' is not valid or safe.
+File path '/path/to/features/MaximumPowerGun/jab/MaximumPowerGun.java' in 'removed_classes' is not valid or safe.
+File path '/path/to/features/StrongestSelectEnemy/jab/StrongestSelectEnemy.java' in 'removed_classes' is not valid or safe.
+File path '/path/to/features/TurnMultiplierLock/jab/TurnMultiplierLock.java' in 'removed_classes' is not valid or safe.
+File path '/path/to/features/WeakestSelectEnemy/jab/WeakestSelectEnemy.java' in 'removed_classes' is not valid or safe.
+2025-04-15 01:15:51 - INFO - Retrying request to /chat/completions in 0.439585 seconds
+2025-04-15 01:20:52 - INFO - Retrying request to /chat/completions in 0.891606 seconds
+2025-04-15 01:25:53 - ERROR - Error during co-evolution: Request timed out.

@@ -1,0 +1,1 @@
+package jab.movement;\nimport jab.module.Module;\npublic class SpotlightLockMovement {\n\n    public void move(Module bot, int spotlightLock) {\n        // implement spotlight lock movement\n    }\n}\n

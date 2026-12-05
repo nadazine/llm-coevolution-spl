@@ -1,0 +1,1 @@
+package jab.module; public class ButterflyMovement extends Movement { public ButterflyMovement(Module bot) { super(bot); } public void move() { bot.dx = Math.sin(bot.time) * 0.5; bot.dy = Math.cos(bot.time) * 0.5; } }

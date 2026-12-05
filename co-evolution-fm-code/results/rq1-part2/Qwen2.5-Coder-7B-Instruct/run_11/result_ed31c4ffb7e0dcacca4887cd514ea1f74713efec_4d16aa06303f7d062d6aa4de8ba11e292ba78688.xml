@@ -1,0 +1,56 @@
+<featureModel>
+<properties>
+<property name="RadarFeatures" type="list"/>
+</properties>
+<struct>
+<and mandatory="true" name="Module">
+<alt abstract="true" mandatory="true" name="Radar">
+<feature name="SpinningRadar"/>
+<feature name="MouseRadar"/>
+<feature name="FactorLock"/>
+<feature name="FancyRadar"/>
+<feature name="LazyLock"/>
+<feature name="SpotlightLock"/>
+<feature name="TheInfinityLockRadar"/>
+<feature name="TurnMultiplierLock"/>
+<feature name="WidthLock"/>
+</alt>
+<alt abstract="true" mandatory="true" name="Targeting">
+<feature name="HeadOnTargeting"/>
+<feature name="LinearTargeting"/>
+<feature name="MouseTargeting"/>
+</alt>
+<alt abstract="true" mandatory="true" name="Movement">
+<feature name="NoMovement"/>
+<feature name="KeyboardMovement"/>
+</alt>
+<alt abstract="true" mandatory="true" name="SelectEnemy">
+<feature name="WeakestSelectEnemy"/>
+<feature name="StrongestSelectEnemy"/>
+<feature name="ClosestSelectEnemy"/>
+</alt>
+<alt abstract="true" mandatory="true" name="Gun">
+<feature name="MaximumPowerGun"/>
+<feature name="CeaseFireGun"/>
+<feature name="MouseClickGun"/>
+</alt>
+</and>
+<list name="RadarFeatures">
+<featureRef name="FactorLock"/>
+<featureRef name="FancyRadar"/>
+<featureRef name="LazyLock"/>
+<featureRef name="SpotlightLock"/>
+<featureRef name="TheInfinityLockRadar"/>
+<featureRef name="TurnMultiplierLock"/>
+<featureRef name="WidthLock"/>
+</list>
+</struct>
+<constraints>
+<constraint type="exactly" value="1" listRef="RadarFeatures"/>
+</constraints>
+<calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+<comments>
+<comment>Modular design allows easy integration and toggling of radar features.</comment>
+</comments>
+<featureOrder userDefined="false"/>
+</featureModel>

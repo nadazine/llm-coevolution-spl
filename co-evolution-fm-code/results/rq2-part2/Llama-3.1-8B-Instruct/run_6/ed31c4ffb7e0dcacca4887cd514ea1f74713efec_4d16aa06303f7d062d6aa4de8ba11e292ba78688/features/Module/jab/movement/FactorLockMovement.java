@@ -1,0 +1,1 @@
+package jab.movement;\nimport jab.module.Module;\npublic class FactorLockMovement {\n\n    public void move(Module bot, int factorLock) {\n        // implement factor lock movement\n    }\n}\n

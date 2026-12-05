@@ -1,0 +1,2 @@
+// This file is generated based on the feature model\npackage jab.movement;
+\npublic class NoMovement extends Movement {\n\n	public NoMovement(Module bot) {\n\t\n\t}\n\n\n	public void move() {\n\t\t  // This function is a stub, no movement is being done.\n\t\t  // This function is only used to provide compatibility.\n\t}\n\n}

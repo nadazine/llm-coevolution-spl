@@ -1,0 +1,16 @@
+2025-04-15 08:52:04 - INFO - Application started.
+2025-04-15 08:52:08 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 08:52:08 - INFO - Response received from LLM.
+2025-04-15 08:52:08 - INFO - Response parsed
+2025-04-15 08:52:08 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_16/result.csv
+2025-04-15 08:52:08 - INFO - Successful validation
+2025-04-15 08:52:09 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_16/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/TheInfinityLockRadar/jab/TheInfinityLockRadar.java
+2025-04-15 08:52:09 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_16/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/WidthLock/jab/WidthLock.java
+2025-04-15 08:52:09 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_16/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/TurnMultiplierLock/jab/TurnMultiplierLock.java
+2025-04-15 08:52:09 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_16/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/LazyLock/jab/LazyLock.java
+2025-04-15 08:52:09 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_16/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/SpotlightLock/jab/SpotlightLock.java
+2025-04-15 08:52:09 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_16/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/FancyRadar/jab/FancyRadar.java
+2025-04-15 08:52:09 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_16/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/FactorLock/jab/FactorLock.java
+2025-04-15 08:52:09 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_16/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/Module/jab/ModuleBot.java
+2025-04-15 08:52:09 - INFO - Total token count: 2294
+2025-04-15 08:52:09 - INFO - Total prompts sent: 1

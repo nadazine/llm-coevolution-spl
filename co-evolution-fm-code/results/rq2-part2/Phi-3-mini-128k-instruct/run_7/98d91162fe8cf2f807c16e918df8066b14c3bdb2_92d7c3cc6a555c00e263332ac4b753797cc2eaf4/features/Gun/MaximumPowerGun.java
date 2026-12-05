@@ -1,0 +1,1 @@
+public class MaximumPowerGun extends Gun { ... } // Incorporate DistancePowerGun, FireWhenEnemyCloseGun, PowerAccordingToEnergyGun, PowerAccordingToEnemyEnergyGun

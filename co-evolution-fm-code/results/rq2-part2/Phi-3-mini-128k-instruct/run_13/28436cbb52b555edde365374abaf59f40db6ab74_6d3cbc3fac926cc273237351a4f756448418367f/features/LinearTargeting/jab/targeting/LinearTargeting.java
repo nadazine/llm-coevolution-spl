@@ -1,0 +1,2 @@
+/* previous content of LinearTargeting */\n+
+ + "PredictiveTargeting",\n+ "SymbolicPatternMatcher",\n+ "AngularTargeting",\n+ "AreaTargeting",\n+ "MouseTargeting"\n) \n// Additional methods and fields corresponding to new features

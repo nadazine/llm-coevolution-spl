@@ -1,0 +1,58 @@
+2025-04-15 03:10:04 - INFO - Application started.
+2025-04-15 03:10:15 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:10:15 - INFO - Response received from LLM.
+2025-04-15 03:10:15 - INFO - Response parsed
+2025-04-15 03:10:15 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_13/result.csv
+2025-04-15 03:10:15 - INFO - <featureModel>  <properties/>  <struct>    <and mandatory=
+2025-04-15 03:10:15 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 43:
+<featureModel>  <properties/>  <struct>   <<PROBLEM HERE>> <and mandatory=
+Original error: unclosed token: line 1, column 43
+2025-04-15 03:10:20 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:10:20 - INFO - Response received from LLM.
+2025-04-15 03:10:20 - INFO - Response parsed
+2025-04-15 03:10:20 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_13/result.csv
+2025-04-15 03:10:20 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true">
+      <alt abstract="true" mandatory="true" name="Module">
+        <feature name="Radar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="NoMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="ClosestSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+    </and>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 03:10:20 - INFO - Successful validation
+2025-04-15 03:10:20 - INFO - Total token count: 9173
+2025-04-15 03:10:20 - INFO - Total prompts sent: 2
+2025-04-15 03:10:20 - INFO - XML file saved: results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_13/result_4d16aa06303f7d062d6aa4de8ba11e292ba78688_28436cbb52b555edde365374abaf59f40db6ab74.xml

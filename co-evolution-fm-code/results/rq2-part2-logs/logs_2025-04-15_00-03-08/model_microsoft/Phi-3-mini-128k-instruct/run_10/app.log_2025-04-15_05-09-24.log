@@ -1,0 +1,133 @@
+2025-04-15 05:09:25 - INFO - Application started.
+2025-04-15 05:14:25 - INFO - Retrying request to /chat/completions in 0.406814 seconds
+2025-04-15 05:14:32 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 05:14:32 - INFO - Response received from LLM.
+2025-04-15 05:14:32 - INFO - Response parsed
+2025-04-15 05:14:32 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/result.csv
+2025-04-15 05:14:32 - INFO - Validation failed: Issues found in code generation output:
+File '0 includes and what id: - decode and ' in 'new_classes' has empty content.
+File ' and ' in 'modified_classes' has empty content.
+2025-04-15 05:14:37 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 05:14:37 - INFO - Response received from LLM.
+2025-04-15 05:14:37 - INFO - Response parsed
+2025-04-15 05:14:37 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/result.csv
+2025-04-15 05:14:37 - INFO - Validation failed: Issues found in code generation output:
+File path '/path/to/features/GuessFactorTargeting/jab/GuessFactorTargetingBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/FireWhenEnemyCloseGun/jab/FireWhenEnemyCloseGunBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/DistancePowerGun/jab/DistancePowerGunBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/PowerAccordingToEnergyGun/jab/PowerAccordingToEnergyGunBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/PowerAccordingToEnemyEnergyGun/jab/PowerAccordingToEnemyEnergyGunBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/ChaseBullet/jab/ChaseBulletBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/MaximumPowerGun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/path/to/features/CombatRobotRules/jab/CombatRobotRulesBot.java' in 'removed_classes' is not valid or safe.
+2025-04-15 05:14:42 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 05:14:42 - INFO - Response received from LLM.
+2025-04-15 05:14:42 - INFO - Response parsed
+2025-04-15 05:14:42 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/result.csv
+2025-04-15 05:14:42 - INFO - Validation failed: Issues found in code generation output:
+File path '/path/to/features/guess_factor_targeting/jab/GuessFactorTargetingBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/fire_when_enemy_close_gun/jab/FireWhenEnemyCloseGunBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/distance_power_gun/jab/DistancePowerGunBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/power_according_to_energy_gun/jab/PowerAccordingToEnergyGunBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/power_according_to_enemy_energy_gun/jab/PowerAccordingToEnemyEnergyGunBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/chase_bullet/jab/ChaseBulletBot.java' in 'new_classes' is not valid or safe.
+File path '/path/to/features/maximum_power_gun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/path/to/features/combat_robot_rules/jab/CombatRobotRulesBot.java' in 'removed_classes' is not valid or safe.
+2025-04-15 05:14:48 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 05:14:48 - INFO - Response received from LLM.
+2025-04-15 05:14:48 - INFO - Response parsed
+2025-04-15 05:14:48 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/result.csv
+2025-04-15 05:14:48 - INFO - Validation failed: Issues found in code generation output:
+File path '/secure/path/to/guess_factor_targeting/jab/GuessFactorTargetingBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/path/to/fire_when_enemy_close_gun/jab/FireWhenEnemyCloseGunBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/path/to/distance_power_gun/jab/DistancePowerGunBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/path/to/power_according_to_energy_gun/jab/PowerAccordingToEnergyGunBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/path/to/power_according_to_enemy_energy_gun/jab/PowerAccordingToEnemyEnergyGunBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/path/to/chase_bullet/jab/ChaseBulletBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/path/to/maximum_power_gun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/secure/path/to/combat_robot_rules/jab/CombatRobotRulesBot.java' in 'removed_classes' is not valid or safe.
+2025-04-15 05:19:48 - INFO - Retrying request to /chat/completions in 0.460189 seconds
+2025-04-15 05:20:05 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 05:20:05 - INFO - Response received from LLM.
+2025-04-15 05:20:05 - INFO - Response parsed
+2025-04-15 05:20:05 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/result.csv
+2025-04-15 05:20:05 - INFO - Validation failed: Issues found in code generation output:
+File path '/secure/root/path/to/guess_factor_targeting/jab/GuessFactorTargetingBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/fire_when_enemy_close_gun/jab/FireWhenEnemyCloseGunBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/distance_power_gun/jab/DistancePowerGunBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/power_according_to_energy_gun/jab/PowerAccordingToEnergyGunBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/power_according_to_enemy_energy_gun/jab/PowerAccordingToEnemyEnergyGunBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/chase_bullet/jab/ChaseBulletBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/maximum_power_gun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/secure/root/path/to/combat_robot_rules/jab/CombatRobotRulesBot.java' in 'removed_classes' is not valid or safe.
+2025-04-15 05:20:22 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 05:20:22 - INFO - Response received from LLM.
+2025-04-15 05:20:22 - INFO - Response parsed
+2025-04-15 05:20:22 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/result.csv
+2025-04-15 05:20:22 - INFO - Validation failed: Issues found in code generation output:
+File path '/secure/root/path/to/guess_factor_targeting/jab/GuessFactorTargetingBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/fire_when_enemy_close_gun/jab/FireWhenEnemyCloseGunBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/distance_power_gun/jab/DistancePowerGunBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/power_according_to_energy_gun/jab/PowerAccordingToEnergyGunBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/power_according_to_enemy_energy_gun/jab/PowerAccordingToEnemyEnergyGunBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/chase_bullet/jab/ChaseBulletBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/maximum_power_gun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/secure/root/path/to/combat_robot_rules/jab/CombatRobotRulesBot.java' in 'removed_classes' is not valid or safe.
+2025-04-15 05:20:39 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 05:20:39 - INFO - Response received from LLM.
+2025-04-15 05:20:39 - INFO - Response parsed
+2025-04-15 05:20:39 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/result.csv
+2025-04-15 05:20:39 - INFO - Validation failed: Issues found in code generation output:
+File path '/secure/root/path/to/guess_factor_targeting/jab/GuessFactorTargetingBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/fire_when_enemy_close_gun/jab/FireWhenEnemyCloseGunBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/distance_power_gun/jab/DistancePowerGunBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/power_according_to_energy_gun/jab/PowerAccordingToEnergyGunBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/power_according_to_enemy_energy_gun/jab/PowerAccordingToEnemyEnergyGunBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/chase_bullet/jab/ChaseBulletBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/maximum_power_gun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/secure/root/path/to/combat_robot_rules/jab/CombatRobotRulesBot.java' in 'removed_classes' is not valid or safe.
+2025-04-15 05:20:57 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 05:20:57 - INFO - Response received from LLM.
+2025-04-15 05:20:57 - INFO - Response parsed
+2025-04-15 05:20:57 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/result.csv
+2025-04-15 05:20:57 - INFO - Validation failed: Issues found in code generation output:
+File path '/secure/root/path/to/guess_factor_targeting/jab/GuessFactorTargetingBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/fire_when_enemy_close_gun/jab/FireWhenEnemyCloseGunBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/distance_power_gun/jab/DistancePowerGunBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/power_according_to_energy_gun/jab/PowerAccordingToEnergyGunBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/power_according_to_enemy_energy_gun/jab/PowerAccordingToEnemyEnergyGunBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/chase_bullet/jab/ChaseBulletBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/maximum_power_gun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/secure/root/path/to/combat_robot_rules/jab/CombatRobotRulesBot.java' in 'removed_classes' is not valid or safe.
+2025-04-15 05:21:13 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 05:21:13 - INFO - Response received from LLM.
+2025-04-15 05:21:13 - INFO - Response parsed
+2025-04-15 05:21:13 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/result.csv
+2025-04-15 05:21:13 - INFO - Validation failed: Issues found in code generation output:
+File path '/secure/root/path/to/guess_factor_targeting/jab/GuessFactorTargetingBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/fire_when_enemy_close_gun/jab/FireWhenEnemyCloseGunBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/distance_power_gun/jab/DistancePowerGunBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/power_according_to_energy_gun/jab/PowerAccordingToEnergyGunBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/power_according_to_enemy_energy_gun/jab/PowerAccordingToEnemyEnergyGunBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/chase_bullet/jab/ChaseBulletBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/maximum_power_gun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/secure/root/path/to/combat_robot_rules/jab/CombatRobotRulesBot.java' in 'removed_classes' is not valid or safe.
+2025-04-15 05:21:29 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 05:21:29 - INFO - Response received from LLM.
+2025-04-15 05:21:29 - INFO - Response parsed
+2025-04-15 05:21:29 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/result.csv
+2025-04-15 05:21:29 - INFO - Validation failed: Issues found in code generation output:
+File path '/secure/root/path/to/guess_factor_targeting/jab/GuessFactorTargetingBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/fire_when_enemy_close_gun/jab/FireWhenEnemyCloseGunBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/distance_power_gun/jab/DistancePowerGunBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/power_according_to_energy_gun/jab/PowerAccordingToEnergyGunBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/power_according_to_enemy_energy_gun/jab/PowerAccordingToEnemyEnergyGunBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/chase_bullet/jab/ChaseBulletBot.java' in 'new_classes' is not valid or safe.
+File path '/secure/root/path/to/maximum_power_gun/jab/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/secure/root/path/to/combat_robot_rules/jab/CombatRobotRulesBot.java' in 'removed_classes' is not valid or safe.
+2025-04-15 05:21:46 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 05:21:46 - INFO - Response received from LLM.
+2025-04-15 05:21:46 - INFO - Response parsed
+2025-04-15 05:21:46 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/result.csv
+2025-04-15 05:21:46 - INFO - Total token count after all retries: 112977
+2025-04-15 05:21:46 - INFO - Total prompts sent: 11

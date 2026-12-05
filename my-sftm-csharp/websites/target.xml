@@ -1,0 +1,12 @@
+<person>
+    <name>John Doe</name>
+    <contact>
+        <email>john.doe@example.com</email>
+        <phone>987-654-3210</phone> <!-- <== different phone -->
+    </contact>
+    <address>
+        <city>New York</city>
+        <!-- zip tag missing ==> false negative -->
+    </address>
+    <birthday>1990-01-01</birthday> <!-- <== new node ==> false positive -->
+</person>

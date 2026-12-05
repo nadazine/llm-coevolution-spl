@@ -1,0 +1,542 @@
+2025-04-15 01:24:16 - INFO - Application started.
+2025-04-15 01:25:55 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:25:55 - INFO - Response received from LLM.
+2025-04-15 01:25:55 - INFO - Response parsed
+2025-04-15 01:25:55 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_6/result.csv
+2025-04-15 01:25:55 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="RandomTargeting"/>
+        <feature name="NoTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="PatternMatching"/>
+        <feature name="PatternMatchingGun"/>
+        <feature name="BulletShielding"/>
+        <feature name="AreaTargeting"/>
+        <feature name="GuessFactorTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="BasicWallsMovement" />
+        <feature name="WallsMovementWithWallSmoothing" />
+        <feature name="BasicRandomMovement" />
+        <feature name="TimeBasedRandomMovement" />
+        <feature name="RandomAreaMovement" />
+        <feature name="HeadOnRammingMovement" />
+        <feature name="LinearRammingMovement" />
+        <feature name="CircularRammingMovement" />
+        <feature name="OscillatorMovement" />
+        <feature name="NoMovement" />
+        <feature name="ButterflyMovement" />
+        <feature name="PerpendicularMirrorMovement" />
+        <feature name="PointReflectionMirrorMovement" />
+        <feature name="RelativeMirrorMovement" />
+        <feature name="HorizontalMirrorMovement" />
+        <feature name="VerticalMirrorMovement" />
+        <feature name="BasicPerpendicularMovement" />
+        <feature name="PerpendicularMovement" />
+        <feature name="AntiGravityMovement" />
+        <feature name="StopAndGoMovement" />
+        <feature name="EnemyDodgingMovement" />
+        <feature name="CornerMovement" />
+        <feature name="MinimumRiskMovement" />
+        <feature name="RaikoMovement" />
+        <feature name="DistancingMovement" />
+        <feature name="KeyboardMovement" />
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy" />
+        <feature name="WeakestSelectEnemy" />
+        <feature name="StrongestSelectEnemy" />
+        <feature name="LeaderSelectEnemy" />
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun" />
+        <feature name="FireWhenEnemyCloseGun" />
+        <feature name="DistancePowerGun" />
+        <feature name="PowerAccordingToEnergyGun" />
+        <feature name="CeaseFireGun" />
+        <feature name="ChaseBullet" />
+        <feature name="MinimumPowerGun" />
+        <feature name="MouseClickGun" />
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true\
+2025-04-15 01:25:55 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 51:
+<?xml version="1.0" encoding="UTF-8" standalone="n<<PROBLEM HERE>>o?>
+Original error: XML declaration not well-formed: line 1, column 51
+2025-04-15 01:27:12 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:27:12 - INFO - Response received from LLM.
+2025-04-15 01:27:12 - INFO - Response parsed
+2025-04-15 01:27:12 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_6/result.csv
+2025-04-15 01:27:12 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="RandomTargeting"/>
+        <feature name="NoTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="PatternMatching"/>
+        <feature name="PatternMatchingGun"/>
+        <feature name="BulletShielding"/>
+        <feature name="AreaTargeting"/>
+        <feature name="GuessFactorTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="BasicWallsMovement" />
+        <feature name="WallsMovementWithWallSmoothing" />
+        <feature name="BasicRandomMovement" />
+        <feature name="TimeBasedRandomMovement" />
+        <feature name="RandomAreaMovement" />
+        <feature name="HeadOnRammingMovement" />
+        <feature name="LinearRammingMovement" />
+        <feature name="CircularRammingMovement" />
+        <feature name="OscillatorMovement" />
+        <feature name="NoMovement" />
+        <feature name="ButterflyMovement" />
+        <feature name="PerpendicularMirrorMovement" />
+        <feature name="PointReflectionMirrorMovement" />
+        <feature name="RelativeMirrorMovement" />
+        <feature name="HorizontalMirrorMovement" />
+        <feature name="VerticalMirrorMovement" />
+        <feature name="BasicPerpendicularMovement" />
+        <feature name="PerpendicularMovement" />
+        <feature name="AntiGravityMovement" />
+        <feature name="StopAndGoMovement" />
+        <feature name="EnemyDodgingMovement" />
+        <feature name="CornerMovement" />
+        <feature name="MinimumRiskMovement" />
+        <feature name="RaikoMovement" />
+        <feature name="DistancingMovement" />
+        <feature name="KeyboardMovement" />
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy" />
+        <feature name="WeakestSelectEnemy" />
+        <feature name="StrongestSelectEnemy" />
+        <feature name="LeaderSelectEnemy" />
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun" />
+        <feature name="FireWhenEnemyCloseGun" />
+        <feature name="DistancePowerGun" />
+        <feature name="PowerAccordingToEnergyGun" />
+        <feature name="CeaseFireGun" />
+        <feature name="ChaseBullet" />
+        <feature name="MinimumPowerGun" />
+        <feature name="MouseClickGun" />
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true\
+2025-04-15 01:27:12 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 51:
+<?xml version="1.0" encoding="UTF-8" standalone="n<<PROBLEM HERE>>o?>
+Original error: XML declaration not well-formed: line 1, column 51
+2025-04-15 01:27:53 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:27:53 - INFO - Response received from LLM.
+2025-04-15 01:27:53 - INFO - Response parsed
+2025-04-15 01:27:53 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_6/result.csv
+2025-04-15 01:27:53 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="NoTargeting"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="BasicWallsMovement" />
+        <feature name="WallsMovementWithWallSmoothing" />
+        <feature name="TimeBasedRandomMovement" />
+        <feature name="RandomAreaMovement" />
+        <feature name="HeadOnRammingMovement" />
+        <feature name="LinearRammingMovement" />
+        <feature name="CircularRammingMovement" />
+        <feature name="OscillatorMovement" />
+        <feature name="ButterflyMovement" />
+        <feature name="MinimumRiskMovement" />
+        <feature name="RaikoMovement" />
+        <feature name="DensityMovement" />
+        <feature name="HeightenedReflexMovement" />
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy" />
+        <feature name="WeakestSelectEnemy" />
+        <feature name="StrongestSelectEnemy" />
+        <feature name="LeaderSelectEnemy" />
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun" />
+        <feature name="FireWhenEnemyCloseGun" />
+        <feature name="DistantPowerGun" />
+        <feature name="EnergyGunPower" />
+        <feature name="CeaseFireGun" />
+        <feature name="ChaseBullet" />
+        <feature name="MinimumPowerGun" />
+        <feature name="MouseClickGun" />
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true\
+2025-04-15 01:27:53 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 51:
+<?xml version="1.0" encoding="UTF-8" standalone="n<<PROBLEM HERE>>o?>
+Original error: XML declaration not well-formed: line 1, column 51
+2025-04-15 01:28:13 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:28:13 - INFO - Response received from LLM.
+2025-04-15 01:28:13 - INFO - Response parsed
+2025-04-15 01:28:13 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_6/result.csv
+2025-04-15 01:28:13 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="BasicWallsMovement" />
+        <feature name="WallsMovementWithWallSmoothing" />
+        <feature name="TimeBasedRandomMovement" />
+        <feature name="RandomAreaMovement" />
+        <feature name="HeadOnRammingMovement" />
+        <feature name="LinearRammingMovement" />
+        <feature name="CircularRammingMovement" />
+        <feature name="HeightenedReflexMovement" />
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy" />
+        <feature name="WeakestSelectEnemy" />
+        <feature name="StrongestSelectEnemy" />
+        <feature name="LeaderSelectEnemy" />
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun" />
+        <feature name="FireWhenEnemyCloseGun" />
+        <feature name="DistantPowerGun" />
+        <feature name="EnergyGunPower" />
+        <feature name="CeaseFireGun" />
+        <feature name="ChaseBullet" />
+        <feature name="MinimumPowerGun" />
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true\
+2025-04-15 01:28:13 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 51:
+<?xml version="1.0" encoding="UTF-8" standalone="n<<PROBLEM HERE>>o?>
+Original error: XML declaration not well-formed: line 1, column 51
+2025-04-15 01:28:32 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:28:32 - INFO - Response received from LLM.
+2025-04-15 01:28:32 - INFO - Response parsed
+2025-04-15 01:28:32 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_6/result.csv
+2025-04-15 01:28:32 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="BasicWallsMovement" />
+        <feature name="WallsMovementWithWallSmoothing" />
+        <feature name="TimeBasedRandomMovement" />
+        <feature name="RandomAreaMovement" />
+        <feature name="HeadOnRammingMovement" />
+        <feature name="LinearRammingMovement" />
+        <feature name="CircularRammingMovement" />
+        <feature name="HeightenedReflexMovement" />
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy" />
+        <feature name="WeakestSelectEnemy" />
+        <feature name="StrongestSelectEnemy" />
+        <feature name="LeaderSelectEnemy" />
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun" />
+        <feature name="FireWhenEnemyCloseGun" />
+        <feature name="DistantPowerGun" />
+        <feature name="EnergyGunPower" />
+        <feature name="CeaseFireGun" />
+        <feature name="ChaseBullet" />
+        <feature name="MinimumPowerGun" />
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true\
+2025-04-15 01:28:32 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 51:
+<?xml version="1.0" encoding="UTF-8" standalone="n<<PROBLEM HERE>>o?>
+Original error: XML declaration not well-formed: line 1, column 51
+2025-04-15 01:28:52 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:28:52 - INFO - Response received from LLM.
+2025-04-15 01:28:52 - INFO - Response parsed
+2025-04-15 01:28:52 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_6/result.csv
+2025-04-15 01:28:52 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="BasicWallsMovement" />
+        <feature name="WallsMovementWithWallSmoothing" />
+        <feature name="TimeBasedRandomMovement" />
+        <feature name="RandomAreaMovement" />
+        <feature name="HeadOnRammingMovement" />
+        <feature name="LinearRammingMovement" />
+        <feature name="CircularRammingMovement" />
+        <feature name="HeightenedReflexMovement" />
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy" />
+        <feature name="WeakestSelectEnemy" />
+        <feature name="StrongestSelectEnemy" />
+        <feature name="LeaderSelectEnemy" />
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun" />
+        <feature name="FireWhenEnemyCloseGun" />
+        <feature name="DistantPowerGun" />
+        <feature name="EnergyGunPower" />
+        <feature name="CeaseFireGun" />
+        <feature name="ChaseBullet" />
+        <feature name="MinimumPowerGun" />
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true\
+2025-04-15 01:28:52 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 51:
+<?xml version="1.0" encoding="UTF-8" standalone="n<<PROBLEM HERE>>o?>
+Original error: XML declaration not well-formed: line 1, column 51
+2025-04-15 01:29:10 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:29:10 - INFO - Response received from LLM.
+2025-04-15 01:29:10 - INFO - Response parsed
+2025-04-15 01:29:10 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_6/result.csv
+2025-04-15 01:29:10 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="BasicWallsMovement" />
+        <feature name="WallsMovementWithWallSmoothing" />
+        <feature name="TimeBasedRandomMovement" />
+        <feature name="RandomAreaMovement" />
+        <feature name="CircularRammingMovement" />
+        <feature name="HeightenedReflexMovement" />
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy" />
+        <feature name="WeakestSelectEnemy" />
+        <feature name="StrongestSelectEnemy" />
+        <feature name="LeaderSelectEnemy" />
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun" />
+        <feature name="FireWhenEnemyCloseGun" />
+        <feature name="DistantPowerGun" />
+        <feature name="EnergyGunPower" />
+        <feature name="CeaseFireGun" />
+        <feature name="ChaseBullet" />
+        <feature name="MinimumPowerGun" />
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true\
+2025-04-15 01:29:10 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 51:
+<?xml version="1.0" encoding="UTF-8" standalone="n<<PROBLEM HERE>>o?>
+Original error: XML declaration not well-formed: line 1, column 51
+2025-04-15 01:29:28 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:29:28 - INFO - Response received from LLM.
+2025-04-15 01:29:28 - INFO - Response parsed
+2025-04-15 01:29:28 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_6/result.csv
+2025-04-15 01:29:28 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="BasicWallsMovement" />
+        <feature name="WallsMovementWithWallSmoothing" />
+        <feature name="TimeBasedRandomMovement" />
+        <feature name="RandomAreaMovement" />
+        <feature name="CircularRammingMovement" />
+        <feature name="HeightenedReflexMovement" />
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy" />
+        <feature name="WeakestSelectEnemy" />
+        <feature name="StrongestSelectEnemy" />
+        <feature name="LeaderSelectEnemy" />
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun" />
+        <feature name="FireWhenEnemyCloseGun" />
+        <feature name="DistantPowerGun" />
+        <feature name="EnergyGunPower" />
+        <feature name="CeaseFireGun" />
+        <feature name="ChaseBullet" />
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true\
+2025-04-15 01:29:28 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 51:
+<?xml version="1.0" encoding="UTF-8" standalone="n<<PROBLEM HERE>>o?>
+Original error: XML declaration not well-formed: line 1, column 51
+2025-04-15 01:29:38 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:29:38 - INFO - Response received from LLM.
+2025-04-15 01:29:38 - INFO - Response parsed
+2025-04-15 01:29:38 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_6/result.csv
+2025-04-15 01:29:38 - INFO - <?xml version=\
+2025-04-15 01:29:38 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<?xml version=<<PROBLEM HERE>>\
+Original error: unclosed token: line 1, column 0
+2025-04-15 01:29:43 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:29:43 - INFO - Response received from LLM.
+2025-04-15 01:29:43 - INFO - Response parsed
+2025-04-15 01:29:43 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_6/result.csv
+2025-04-15 01:29:43 - INFO - <?xml version=<<PROBLEM HERE>>
+2025-04-15 01:29:43 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<?xml version=<<PROBLEM HERE><<PROBLEM HERE>>>
+Original error: unclosed token: line 1, column 0
+2025-04-15 01:29:47 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:29:47 - INFO - Response received from LLM.
+2025-04-15 01:29:47 - INFO - Response parsed
+2025-04-15 01:29:47 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_6/result.csv
+2025-04-15 01:29:47 - INFO - Total token count after all retries: 224263
+2025-04-15 01:29:47 - INFO - Total prompts sent: 11
+2025-04-15 01:29:47 - INFO - XML file saved: results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_6/result_92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b.xml

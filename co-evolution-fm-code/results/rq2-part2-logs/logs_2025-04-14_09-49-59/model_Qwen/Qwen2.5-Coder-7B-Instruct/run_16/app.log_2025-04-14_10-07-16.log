@@ -1,0 +1,11 @@
+2025-04-14 10:07:17 - INFO - Application started.
+2025-04-14 10:07:20 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 10:07:20 - INFO - Response received from LLM.
+2025-04-14 10:07:20 - INFO - Response parsed
+2025-04-14 10:07:20 - INFO - Saved file to results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_16/result.csv
+2025-04-14 10:07:20 - INFO - Successful validation
+2025-04-14 10:07:20 - INFO - Written (new_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_16/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/Module/jab/movement/BasicWallsMovement.java
+2025-04-14 10:07:20 - INFO - Written (new_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_16/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/Module/jab/movement/WallsMovementWithWallSmoothing.java
+2025-04-14 10:07:20 - INFO - Written (modified_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_16/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/AngularTargeting/jab/ModuleBot.java
+2025-04-14 10:07:20 - INFO - Total token count: 2471
+2025-04-14 10:07:20 - INFO - Total prompts sent: 1

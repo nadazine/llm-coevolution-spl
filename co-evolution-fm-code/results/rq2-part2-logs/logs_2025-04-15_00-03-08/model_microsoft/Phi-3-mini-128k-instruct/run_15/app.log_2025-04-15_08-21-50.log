@@ -1,0 +1,10 @@
+2025-04-15 08:21:51 - INFO - Application started.
+2025-04-15 08:21:54 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 08:21:54 - INFO - Response received from LLM.
+2025-04-15 08:21:54 - INFO - Response parsed
+2025-04-15 08:21:54 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_15/result.csv
+2025-04-15 08:21:54 - INFO - Validation failed: Issues found in code generation output:
+File 'features/GuessFactorTargeting/jab/ModuleBot.java' in 'new_classes' has empty content.
+2025-04-15 08:26:54 - INFO - Retrying request to /chat/completions in 0.419208 seconds
+2025-04-15 08:31:54 - INFO - Retrying request to /chat/completions in 0.947286 seconds
+2025-04-15 08:36:55 - ERROR - Error during co-evolution: Request timed out.

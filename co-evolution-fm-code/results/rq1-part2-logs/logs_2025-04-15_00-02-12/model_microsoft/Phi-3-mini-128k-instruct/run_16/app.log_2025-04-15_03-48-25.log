@@ -1,0 +1,47 @@
+2025-04-15 03:48:26 - INFO - Application started.
+2025-04-15 03:48:40 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:48:40 - INFO - Response received from LLM.
+2025-04-15 03:48:40 - INFO - Response parsed
+2025-04-15 03:48:40 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_16/result.csv
+2025-04-15 03:48:40 - INFO - <featureModel>
+    <properties/>
+    <struct>
+      <and mandatory="true" name="Module">
+        <alt abstract="true" mandatory="true" name="Radar">
+          <feature name="SpinningRadar"/>
+          <feature name="TheInfinityLockRadar"/>
+          <feature name="WidthLock"/>
+          <feature name="TurnMultiplierLock"/>
+          <feature name="LazyLock"/>
+          <feature name="SpotlightLock"/>
+          <feature name="FancyRadar"/>
+          <feature name="FactorLock"/>
+          <feature name="MouseRadar"/>
+        </alt>
+        <!-- Other feature XML -->
+      </and>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="NoMovement"/>
+        <feature name="KeyboardMovement"/>
+        <!-- Other feature XML -->
+        <!-- New movements added below -->
+        <feature name="AntiGravityMovement"/>
+        <feature name="PerpendicularMovement"/>
+        <feature name="VerticalMirrorMovement"/>
+        <feature name="WallsMovementWithWallSmoothing"/>
+        <feature name="TimeBasedRandomMovement"/>
+        <feature name="DistancingMovement"/>
+        <feature name="MinimumRiskMovement"/>
+        <!-- Other feature XML -->
+      </alt>
+      <!-- Other features -->
+    </struct>
+    <constraints/>
+    <calculations auto="true" constraints="true" features="true" redundant="true" tautology="true"/>
+    <comments/>
+    <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 03:48:40 - INFO - Successful validation
+2025-04-15 03:48:40 - INFO - Total token count: 37443
+2025-04-15 03:48:40 - INFO - Total prompts sent: 1
+2025-04-15 03:48:40 - INFO - XML file saved: results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_16/result_6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2.xml

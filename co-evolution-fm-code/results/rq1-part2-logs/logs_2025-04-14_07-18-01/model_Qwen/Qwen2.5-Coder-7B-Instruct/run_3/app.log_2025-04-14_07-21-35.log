@@ -1,0 +1,38 @@
+2025-04-14 07:21:36 - INFO - Application started.
+2025-04-14 07:21:38 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 07:21:38 - INFO - Response received from LLM.
+2025-04-14 07:21:38 - INFO - Response parsed
+2025-04-14 07:21:38 - INFO - Saved file to results/results_2025-04-14_07-18-01/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_3/result.csv
+2025-04-14 07:21:38 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <!-- Other radar features remain unchanged -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <!-- Other targeting features remain unchanged -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="BasicPerpendicularMovement" deleted="true"/>
+        <feature name="MinimumRiskMovement" deleted="true"/>
+        <feature name="RaikoMovement" deleted="true"/>
+        <!-- Other movement features remain unchanged -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <!-- Other select enemy features remain unchanged -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <!-- Other gun features remain unchanged -->
+      </alt>
+    </and>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-14 07:21:38 - INFO - Successful validation
+2025-04-14 07:21:38 - INFO - Total token count: 4217
+2025-04-14 07:21:38 - INFO - Total prompts sent: 1
+2025-04-14 07:21:38 - INFO - XML file saved: results/results_2025-04-14_07-18-01/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_3/result_92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b.xml

@@ -1,0 +1,1 @@
+package jab; public class ModuleBot extends Module { private final FireWhenEnemyCloseGun fireWhenEnemyCloseGun; public ModuleBot() { fireWhenEnemyCloseGun = new FireWhenEnemyCloseGun(this); } }

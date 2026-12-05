@@ -1,0 +1,1 @@
+public class FancyRadar extends Radar { // Add new implementations for fancy radar features such as highlighting }

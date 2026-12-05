@@ -1,0 +1,1 @@
+package jab.targeting;\n\npublic class AreaTargeting {\n    // Area targeting behavior class\n}

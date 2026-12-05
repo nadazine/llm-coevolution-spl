@@ -1,0 +1,1 @@
+package jab.targeting;\n\npublic class AngularTargeting {\n    // Angular targeting behavior class\n}

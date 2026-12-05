@@ -1,0 +1,1 @@
+package jab.movement;\nimport jab.module.Module;\npublic class WidthLockMovement {\n\n    public void move(Module bot, int widthLock) {\n        // implement width lock movement\n    }\n}\n

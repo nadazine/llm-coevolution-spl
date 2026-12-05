@@ -1,0 +1,505 @@
+2025-04-15 00:34:04 - INFO - Application started.
+2025-04-15 00:34:19 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 00:34:19 - INFO - Response received from LLM.
+2025-04-15 00:34:19 - INFO - Response parsed
+2025-04-15 00:34:19 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_4/result.csv
+2025-04-15 00:34:19 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PatternMatching"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="NoTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 00:34:19 - INFO - Validation failed: Malformed XML detected in 'result' at line 37, column 4:
+  <<<PROBLEM HERE>>/struct>
+Original error: mismatched tag: line 37, column 4
+2025-04-15 00:34:34 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 00:34:34 - INFO - Response received from LLM.
+2025-04-15 00:34:34 - INFO - Response parsed
+2025-04-15 00:34:34 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_4/result.csv
+2025-04-15 00:34:34 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PatternMatching"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="NoTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 00:34:34 - INFO - Validation failed: Malformed XML detected in 'result' at line 37, column 4:
+  <<<PROBLEM HERE>>/struct>
+Original error: mismatched tag: line 37, column 4
+2025-04-15 00:34:55 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 00:34:55 - INFO - Response received from LLM.
+2025-04-15 00:34:55 - INFO - Response parsed
+2025-04-15 00:34:55 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_4/result.csv
+2025-04-15 00:34:55 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PatternMatching"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="NoTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 00:34:55 - INFO - Validation failed: Malformed XML detected in 'result' at line 37, column 4:
+  <<<PROBLEM HERE>>/struct>
+Original error: mismatched tag: line 37, column 4
+2025-04-15 00:35:15 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 00:35:15 - INFO - Response received from LLM.
+2025-04-15 00:35:15 - INFO - Response parsed
+2025-04-15 00:35:15 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_4/result.csv
+2025-04-15 00:35:15 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PatternMatching"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="NoTargeting"/>
+        <!-- The newly added abstract feature 'AbstractTargeting' -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 00:35:15 - INFO - Validation failed: Malformed XML detected in 'result' at line 38, column 4:
+  <<<PROBLEM HERE>>/struct>
+Original error: mismatched tag: line 38, column 4
+2025-04-15 00:35:36 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 00:35:36 - INFO - Response received from LLM.
+2025-04-15 00:35:36 - INFO - Response parsed
+2025-04-15 00:35:36 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_4/result.csv
+2025-04-15 00:35:36 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PatternMatching"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="NoTargeting"/>
+        <feature name="AbstractTargeting"/> <!-- The newly added abstract feature 'AbstractTargeting' -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 00:35:36 - INFO - Validation failed: Malformed XML detected in 'result' at line 38, column 4:
+  <<<PROBLEM HERE>>/struct>
+Original error: mismatched tag: line 38, column 4
+2025-04-15 00:35:56 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 00:35:56 - INFO - Response received from LLM.
+2025-04-15 00:35:56 - INFO - Response parsed
+2025-04-15 00:35:56 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_4/result.csv
+2025-04-15 00:35:56 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PatternMatching"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="NoTargeting"/>
+        <feature name="AbstractTargeting"/> <!-- The newly added 'AbstractTargeting' feature -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 00:35:56 - INFO - Validation failed: Malformed XML detected in 'result' at line 38, column 4:
+  <<<PROBLEM HERE>>/struct>
+Original error: mismatched tag: line 38, column 4
+2025-04-15 00:36:14 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 00:36:14 - INFO - Response received from LLM.
+2025-04-15 00:36:14 - INFO - Response parsed
+2025-04-15 00:36:14 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_4/result.csv
+2025-04-15 00:36:14 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PatternMatching"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="NoTargeting"/>
+        <feature name="AbstractTargeting"/> <!-- The newly added 'AbstractTargeting' feature -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 00:36:14 - INFO - Validation failed: Malformed XML detected in 'result' at line 38, column 4:
+  <<<PROBLEM HERE>>/struct>
+Original error: mismatched tag: line 38, column 4
+2025-04-15 00:36:31 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 00:36:31 - INFO - Response received from LLM.
+2025-04-15 00:36:31 - INFO - Response parsed
+2025-04-15 00:36:31 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_4/result.csv
+2025-04-15 00:36:31 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PatternMatching"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="NoTargeting"/>
+        <feature name="AbstractTargeting"/> <!-- The newly appended 'AbstractTargeting' feature -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 00:36:31 - INFO - Validation failed: Malformed XML detected in 'result' at line 38, column 4:
+  <<<PROBLEM HERE>>/struct>
+Original error: mismatched tag: line 38, column 4
+2025-04-15 00:36:48 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 00:36:48 - INFO - Response received from LLM.
+2025-04-15 00:36:48 - INFO - Response parsed
+2025-04-15 00:36:48 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_4/result.csv
+2025-04-15 00:36:48 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PatternMatching"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="NoTargeting"/>
+        <feature name="AbstractTargeting"/> <!-- The patently incorporated 'AbstractTargeting' feature -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 00:36:48 - INFO - Validation failed: Malformed XML detected in 'result' at line 38, column 4:
+  <<<PROBLEM HERE>>/struct>
+Original error: mismatched tag: line 38, column 4
+2025-04-15 00:37:04 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 00:37:04 - INFO - Response received from LLM.
+2025-04-15 00:37:04 - INFO - Response parsed
+2025-04-15 00:37:04 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_4/result.csv
+2025-04-15 00:37:04 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PatternMatching"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="NoTargeting"/>
+        <feature name="AbstractTargeting"/> <!-- The expressly appended 'AbstractTargeting' feature -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 00:37:04 - INFO - Validation failed: Malformed XML detected in 'result' at line 38, column 4:
+  <<<PROBLEM HERE>>/struct>
+Original error: mismatched tag: line 38, column 4
+2025-04-15 00:37:19 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 00:37:19 - INFO - Response received from LLM.
+2025-04-15 00:37:19 - INFO - Response parsed
+2025-04-15 00:37:19 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_4/result.csv
+2025-04-15 00:37:19 - INFO - Total token count after all retries: 257603
+2025-04-15 00:37:19 - INFO - Total prompts sent: 11
+2025-04-15 00:37:19 - INFO - XML file saved: results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_4/result_28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f.xml

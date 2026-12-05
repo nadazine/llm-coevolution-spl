@@ -1,0 +1,19 @@
+2025-04-14 09:54:57 - INFO - Application started.
+2025-04-14 09:55:01 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 09:55:01 - INFO - Response received from LLM.
+2025-04-14 09:55:01 - INFO - Response parsed
+2025-04-14 09:55:01 - INFO - Saved file to results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_7/result.csv
+2025-04-14 09:55:01 - INFO - Successful validation
+2025-04-14 09:55:01 - INFO - Removed: results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_7/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/QuietMovement/jab/movement/QuietMovement.java
+2025-04-14 09:55:01 - INFO - Written (new_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_7/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/path/to/NewClass1.java
+2025-04-14 09:55:01 - INFO - Written (modified_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_7/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/ClosestSelectEnemy/jab/ModuleBot.java
+2025-04-14 09:55:01 - INFO - Written (modified_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_7/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/HeadOnTargeting/jab/ModuleBot.java
+2025-04-14 09:55:01 - INFO - Written (modified_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_7/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/KeyboardMovement/jab/ModuleBot.java
+2025-04-14 09:55:01 - INFO - Written (modified_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_7/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/LinearTargeting/jab/ModuleBot.java
+2025-04-14 09:55:01 - INFO - Written (modified_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_7/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/MaximumPowerGun/jab/ModuleBot.java
+2025-04-14 09:55:01 - INFO - Written (modified_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_7/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/NoFireGun/jab/ModuleBot.java
+2025-04-14 09:55:01 - INFO - Written (modified_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_7/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/QuietMovement/jab/ModuleBot.java
+2025-04-14 09:55:01 - INFO - Written (modified_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_7/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/Strongest/jab/ModuleBot.java
+2025-04-14 09:55:01 - INFO - Written (modified_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_7/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/WeakestSelectEnemy/jab/ModuleBot.java
+2025-04-14 09:55:01 - INFO - Total token count: 2377
+2025-04-14 09:55:01 - INFO - Total prompts sent: 1

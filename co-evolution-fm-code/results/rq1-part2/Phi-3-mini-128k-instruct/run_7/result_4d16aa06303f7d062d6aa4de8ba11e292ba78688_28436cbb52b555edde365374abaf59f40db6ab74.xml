@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+<properties/>
+<struct>
+<and name="Module" mandatory="true">
+<alt abstract="true">
+<feature name="SpinningRadar"/>
+<feature name="TheInfinityLockRadar"/>
+<feature name="WidthLock"/>
+<feature name="TurnMultiplierLock"/>
+<feature name="LazyLock"/>
+<feature name="SpotlightLock"/>
+<feature name="FancyRadar"/>
+<feature name="FactorLock"/>
+<feature name="MouseRadar"/>
+</alt>
+<alt abstract="true">
+<feature name="HeadOnTargeting"/>
+<feature name="LinearTargeting"/>
+<feature name="MouseTargeting"/>
+</alt>
+<alt abstract="true">
+<feature name="NoMovement"/>
+<feature name="KeyboardMovement"/>
+</alt>
+<alt abstract="true">
+<feature name="WeakestSelectEnemy"/>
+<feature name="StrongestSelectEnemy"/>
+<feature name="LastScannedSelectEnemy"/> <!-- Added based on the code change -->
+</alt>
+<alt abstract="true">
+<feature name="MaximumPowerGun"/>
+<feature name="CeaseFireGun"/>
+<feature name="MouseClickGun"/>
+</alt>
+</and>
+</struct>
+<constraints/>
+<calculations auto="true" constraints="true" features="true" redundant="true" tautology="true"/>
+<comments/>
+<featureOrder userDefined="false"/>
+</featureModel>

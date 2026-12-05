@@ -1,0 +1,471 @@
+2025-04-15 01:40:53 - INFO - Application started.
+2025-04-15 01:40:57 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:40:57 - INFO - Response received from LLM.
+2025-04-15 01:40:57 - INFO - Response parsed
+2025-04-15 01:40:57 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_8/result.csv
+2025-04-15 01:40:57 - INFO - ```xml
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="NoMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="Leader"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+    </and>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>"
+2025-04-15 01:40:57 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+```xm<<PROBLEM HERE>>l
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 01:41:02 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:41:02 - INFO - Response received from LLM.
+2025-04-15 01:41:02 - INFO - Response parsed
+2025-04-15 01:41:02 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_8/result.csv
+2025-04-15 01:41:02 - INFO - ```xml
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="NoMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="Leader"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+    </and>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>"```
+2025-04-15 01:41:02 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+```xm<<PROBLEM HERE>>l
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 01:41:03 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:41:03 - INFO - Response received from LLM.
+2025-04-15 01:41:03 - INFO - Response parsed
+2025-04-15 01:41:03 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_8/result.csv
+2025-04-15 01:41:03 - INFO - ```ous\\\ces\\ad
+od
+2025-04-15 01:41:03 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+```ous\\\ces\\a<<PROBLEM HERE>>d
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 01:41:08 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:41:08 - INFO - Response received from LLM.
+2025-04-15 01:41:08 - INFO - Response parsed
+2025-04-15 01:41:08 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_8/result.csv
+2025-04-15 01:41:08 - INFO - ```xml
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="NoMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="Leader"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+    </and>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 01:41:08 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+```xm<<PROBLEM HERE>>l
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 01:41:12 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:41:12 - INFO - Response received from LLM.
+2025-04-15 01:41:12 - INFO - Response parsed
+2025-04-15 01:41:12 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_8/result.csv
+2025-04-15 01:41:12 - INFO - ```xml
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="NoMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="Leader"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+    </and>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 01:41:12 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+```xm<<PROBLEM HERE>>l
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 01:41:17 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:41:17 - INFO - Response received from LLM.
+2025-04-15 01:41:17 - INFO - Response parsed
+2025-04-15 01:41:17 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_8/result.csv
+2025-04-15 01:41:17 - INFO - ```xml
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="NoMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="Leader"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+    </and>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 01:41:17 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+```xm<<PROBLEM HERE>>l
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 01:41:21 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:41:21 - INFO - Response received from LLM.
+2025-04-15 01:41:21 - INFO - Response parsed
+2025-04-15 01:41:21 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_8/result.csv
+2025-04-15 01:41:21 - INFO - ```xml
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+  <properties />
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="NoMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="Leader"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+    </and>
+  </struct>
+  <constraints />
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments />
+  <featureOrder userDefined="false" />
+</featureModel>
+2025-04-15 01:41:21 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+```xm<<PROBLEM HERE>>l
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 01:41:26 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:41:26 - INFO - Response received from LLM.
+2025-04-15 01:41:26 - INFO - Response parsed
+2025-04-15 01:41:26 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_8/result.csv
+2025-04-15 01:41:26 - INFO - ```xml
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+  <properties />
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="NoMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="Leader"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+    </and>
+  </struct>
+  <constraints />
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments />
+  <featureOrder userDefined="false" />
+</featureModel>
+2025-04-15 01:41:26 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+```xm<<PROBLEM HERE>>l
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 01:41:36 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:41:36 - INFO - Response received from LLM.
+2025-04-15 01:41:36 - INFO - Response parsed
+2025-04-15 01:41:36 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_8/result.csv
+2025-04-15 01:41:36 - INFO - ```xml
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+  <properties />
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="NoMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="Leader"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+    </and>
+  </struct>
+  <constraints />
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments />
+  <featureOrder userDefined="false" />
+</featureModel>
+2025-04-15 01:41:36 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+```xm<<PROBLEM HERE>>l
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 01:41:48 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:41:48 - INFO - Response received from LLM.
+2025-04-15 01:41:48 - INFO - Response parsed
+2025-04-15 01:41:48 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_8/result.csv
+2025-04-15 01:41:48 - INFO - ```xml
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+  <properties />
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="NoMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="Leader"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+    </and>
+  </struct>
+  <constraints />
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments />
+  <featureOrder userDefined="false" />
+</featureModel>
+2025-04-15 01:41:48 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+```xm<<PROBLEM HERE>>l
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 01:42:01 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:42:01 - INFO - Response received from LLM.
+2025-04-15 01:42:01 - INFO - Response parsed
+2025-04-15 01:42:01 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_8/result.csv
+2025-04-15 01:42:01 - INFO - Total token count after all retries: 70758
+2025-04-15 01:42:01 - INFO - Total prompts sent: 11
+2025-04-15 01:42:01 - INFO - XML file saved: results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_8/result_4d16aa06303f7d062d6aa4de8ba11e292ba78688_28436cbb52b555edde365374abaf59f40db6ab74.xml

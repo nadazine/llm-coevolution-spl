@@ -1,0 +1,2 @@
+// This file is generated based on the feature model\npackage jab.module;\n\npublic class Module {
+\n	public SelectEnemy selectedSelectEnemy;\n\n// The code for this file should be properly switched out for module-specific code.\n}

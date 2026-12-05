@@ -1,0 +1,13 @@
+2025-04-15 00:45:18 - INFO - Application started.
+2025-04-15 00:50:18 - INFO - Retrying request to /chat/completions in 0.452587 seconds
+2025-04-15 00:55:18 - INFO - Retrying request to /chat/completions in 0.911279 seconds
+2025-04-15 00:55:22 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 00:55:22 - INFO - Response received from LLM.
+2025-04-15 00:55:22 - INFO - Response parsed
+2025-04-15 00:55:22 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_2/result.csv
+2025-04-15 00:55:22 - INFO - Successful validation
+2025-04-15 00:55:22 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_2/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/path/to/GuessFactorTargeting.java
+2025-04-15 00:55:22 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_2/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/path/to/FireWhenEnemyCloseGun.java
+2025-04-15 00:55:22 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_2/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/path/to/BulletTargeting.java
+2025-04-15 00:55:22 - INFO - Total token count: 3955
+2025-04-15 00:55:22 - INFO - Total prompts sent: 1

@@ -1,0 +1,1 @@
+package jab.movement;\nimport jab.module.Module;\npublic class TurnMultiplierLockMovement {\n\n    public void move(Module bot, double turnMultiplierLock) {\n        // implement turn multiplier lock movement\n    }\n}\n

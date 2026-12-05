@@ -1,0 +1,1 @@
+package jab.module;\n\npublic interface SelectEnemy {\n\n    public void select();\n}\n

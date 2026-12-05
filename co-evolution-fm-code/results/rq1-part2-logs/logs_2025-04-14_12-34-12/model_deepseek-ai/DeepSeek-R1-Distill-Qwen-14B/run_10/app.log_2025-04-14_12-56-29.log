@@ -1,0 +1,838 @@
+2025-04-14 12:56:29 - INFO - Application started.
+2025-04-14 12:56:38 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 12:56:38 - INFO - Response received from LLM.
+2025-04-14 12:56:38 - INFO - Response parsed
+2025-04-14 12:56:38 - INFO - Saved file to results/results_2025-04-14_12-34-12/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_10/result.csv
+2025-04-14 12:56:38 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+    <properties/>
+    <struct>
+        <and mandatory="true" name="Module">
+            <alt abstract="true" mandatory="true" name="Radar">
+                <feature name="SpinningRadar"
+                         requires="Radar"
+                         provides="Radar"
+                         unique="SpinningRadarSpinningRadar"
+                />
+                <feature name="MouseRadar"
+                         requires="Radar"
+                         provides="Radar"
+                         unique="MouseRadarMouseRadar"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Targeting">
+                <feature name="HeadOnTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+                <feature name="LinearTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+                <feature name="MouseTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Movement">
+                <feature name="QuietMovement"
+                         requires="Movement"
+                         provides="Movement"
+                />
+                <feature name="KeyboardMovement"
+                         requires="Movement"
+                         provides="Movement"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="SelectEnemy">
+                <feature name="WeakestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+                <feature name="StrongestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+                <feature name="ClosestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Gun">
+                <feature name="MaximumPowerGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+                <feature name="CeaseFireGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+                <feature name="MouseClickGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+            </alt>
+        </and>
+    </struct>
+    <constraints/>
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true" Runtime="true" Virtual="true" Suspend="true" Resume="true" Halt="true" Continue="true" Wait="true" Terminate="true" Insert="true" Delete="true" Load="true" Save="true" Open="true" Close="true" Revert="true" New="true" Undo="true" Redo="true" Cut="true" Copy="true" Paste="true" Find="true" Replace="true" Rename="true" Build="true" Clean="true" Deploy="true" Start="true" Stop="true" Restart="true" Resume="true" Suspend="true" Terminate="true" Halt="true" Log="true" Debug="true" Profile="true" Help="true" About="true" Preferences="true" Settings="true" Options="true" customize="true" personalize="true" configure="true" setup="true">
+    </calculations>
+    <comments/>
+    <featureOrder userDefined="false" orders="; debut; " />
+</featureModel>
+
+2025-04-14 12:56:38 - INFO - Validation failed: Malformed XML detected in 'result' at line 73, column 498:
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true" Runtime="true" Virtual="true" Suspend="true" Resume="true" Halt="true" Continue="true" Wait="true" Terminate="true" Insert="true" Delete="true" Load="true" Save="true" Open="true" Close="true" Revert="true" New="true" Undo="true" Redo="true" Cut="true" Copy="true" Paste="true" Find="true" Replace="true" Rename="true" Build="true" Clean="true" Deploy="true" Start="true" Stop="true" Restart="true"<<PROBLEM HERE>> Resume="true" Suspend="true" Terminate="true" Halt="true" Log="true" Debug="true" Profile="true" Help="true" About="true" Preferences="true" Settings="true" Options="true" customize="true" personalize="true" configure="true" setup="true">
+Original error: duplicate attribute: line 73, column 498
+2025-04-14 12:56:47 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 12:56:47 - INFO - Response received from LLM.
+2025-04-14 12:56:47 - INFO - Response parsed
+2025-04-14 12:56:47 - INFO - Saved file to results/results_2025-04-14_12-34-12/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_10/result.csv
+2025-04-14 12:56:47 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+    <properties/>
+    <struct>
+        <and mandatory="true" name="Module">
+            <alt abstract="true" mandatory="true" name="Radar">
+                <feature name="SpinningRadar"
+                         requires="Radar"
+                         provides="Radar"
+                         unique="SpinningRadarSpinningRadar"
+                />
+                <feature name="MouseRadar"
+                         requires="Radar"
+                         provides="Radar"
+                         unique="MouseRadarMouseRadar"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Targeting">
+                <feature name="HeadOnTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+                <feature name="LinearTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+                <feature name="MouseTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Movement">
+                <feature name="NoMovement"
+                         requires="Movement"
+                         provides="Movement"
+                />
+                <feature name="KeyboardMovement"
+                         requires="Movement"
+                         provides="Movement"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="SelectEnemy">
+                <feature name="WeakestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+                <feature name="StrongestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+                <feature name="ClosestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Gun">
+                <feature name="MaximumPowerGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+                <feature name="CeaseFireGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+                <feature name="MouseClickGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+            </alt>
+        </and>
+    </struct>
+    <constraints/>
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true" Runtime="true" Virtual="true" Suspend="true" Resume="true" Halt="true" Continue="true" Wait="true" Terminate="true" Insert="true" Delete="true" Load="true" Save="true" Open="true" Close="true" Revert="true" New="true" Undo="true" Redo="true" Cut="true" Copy="true" Paste="true" Find="true" Replace="true" Rename="true" Build="true" Clean="true" Deploy="true" Start="true" Stop="true" Restart="true" Resume="true" Suspend="true
+2025-04-14 12:56:47 - INFO - Validation failed: Malformed XML detected in 'result' at line 73, column 4:
+   <<PROBLEM HERE>> <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true" Runtime="true" Virtual="true" Suspend="true" Resume="true" Halt="true" Continue="true" Wait="true" Terminate="true" Insert="true" Delete="true" Load="true" Save="true" Open="true" Close="true" Revert="true" New="true" Undo="true" Redo="true" Cut="true" Copy="true" Paste="true" Find="true" Replace="true" Rename="true" Build="true" Clean="true" Deploy="true" Start="true" Stop="true" Restart="true" Resume="true" Suspend="true
+Original error: unclosed token: line 73, column 4
+2025-04-14 12:56:56 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 12:56:56 - INFO - Response received from LLM.
+2025-04-14 12:56:56 - INFO - Response parsed
+2025-04-14 12:56:56 - INFO - Saved file to results/results_2025-04-14_12-34-12/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_10/result.csv
+2025-04-14 12:56:56 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+    <properties/>
+    <struct>
+        <and mandatory="true" name="Module">
+            <alt abstract="true" mandatory="true" name="Radar">
+                <feature name="SpinningRadar"
+                         requires="Radar"
+                         provides="Radar"
+                         unique="SpinningRadarSpinningRadar"
+                />
+                <feature name="MouseRadar"
+                         requires="Radar"
+                         provides="Radar"
+                         unique="MouseRadarMouseRadar"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Targeting">
+                <feature name="HeadOnTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+                <feature name="LinearTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+                <feature name="MouseTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Movement">
+                <feature name="NoMovement"
+                         requires="Movement"
+                         provides="Movement"
+                />
+                <feature name="KeyboardMovement"
+                         requires="Movement"
+                         provides="Movement"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="SelectEnemy">
+                <feature name="WeakestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+                <feature name="StrongestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+                <feature name="ClosestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Gun">
+                <feature name="MaximumPowerGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+                <feature name="CeaseFireGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+                <feature name="MouseClickGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+            </alt>
+        </and>
+    </struct>
+    <constraints/>
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true" Runtime="true" Virtual="true" Suspend="true" Resume="true" Halt="true" Continue="true" Wait="true" Terminate="true" Insert="true" Delete="true" Load="true" Save="true" Open="true" Close="true" Revert="true" New="true" Undo="true" Redo="true" Cut="true" Copy="true" Paste="true" Find="true" Replace="true" Rename="true" Build="true" Clean="true" Deploy="true" Start="true" Stop="true" Restart="true" Resume="true" Suspend="true" Terminate="true" Halt="true" Log="true" Debug="true" Profile="true" Help="true" About="true" Preferences="true" Settings="true" Options="true" customize="true" personalize="true" configure="true" setup="true">
+    </calculations>
+    <comments/>
+    <featureOrder userDefined="false" orders="; debut;" />
+</featureModel>
+
+2025-04-14 12:56:56 - INFO - Validation failed: Malformed XML detected in 'result' at line 73, column 498:
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true" Runtime="true" Virtual="true" Suspend="true" Resume="true" Halt="true" Continue="true" Wait="true" Terminate="true" Insert="true" Delete="true" Load="true" Save="true" Open="true" Close="true" Revert="true" New="true" Undo="true" Redo="true" Cut="true" Copy="true" Paste="true" Find="true" Replace="true" Rename="true" Build="true" Clean="true" Deploy="true" Start="true" Stop="true" Restart="true"<<PROBLEM HERE>> Resume="true" Suspend="true" Terminate="true" Halt="true" Log="true" Debug="true" Profile="true" Help="true" About="true" Preferences="true" Settings="true" Options="true" customize="true" personalize="true" configure="true" setup="true">
+Original error: duplicate attribute: line 73, column 498
+2025-04-14 12:57:05 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 12:57:05 - INFO - Response received from LLM.
+2025-04-14 12:57:05 - INFO - Response parsed
+2025-04-14 12:57:05 - INFO - Saved file to results/results_2025-04-14_12-34-12/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_10/result.csv
+2025-04-14 12:57:05 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+    <properties/>
+    <struct>
+        <and mandatory="true" name="Module">
+            <alt abstract="true" mandatory="true" name="Radar">
+                <feature name="SpinningRadar"
+                         requires="Radar"
+                         provides="Radar"
+                         unique="SpinningRadarSpinningRadar"
+                />
+                <feature name="MouseRadar"
+                         requires="Radar"
+                         provides="Radar"
+                         unique="MouseRadarMouseRadar"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Targeting">
+                <feature name="HeadOnTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+                <feature name="LinearTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+                <feature name="MouseTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Movement">
+                <feature name="NoMovement"
+                         requires="Movement"
+                         provides="Movement"
+                />
+                <feature name="KeyboardMovement"
+                         requires="Movement"
+                         provides="Movement"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="SelectEnemy">
+                <feature name="WeakestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+                <feature name="StrongestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+                <feature name="ClosestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Gun">
+                <feature name="MaximumPowerGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+                <feature name="CeaseFireGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+                <feature name="MouseClickGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+            </alt>
+        </and>
+    </struct>
+    <constraints/>
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true" Runtime="true" Virtual="true" Suspend="true" Resume="true" Halt="true" Continue="true" Wait="true" Terminate="true" Insert="true" Delete="true" Load="true" Save="true" Open="true" Close="true" Revert="true" New="true" Undo="true" Redo="true" Cut="true" Copy="true" Paste="true" Find="true" Replace="true" Rename="true" Build="true" Clean="true" Deploy="true" Start="true" Stop="true" Restart="true" Resume="true" Suspend="true" Terminate="true" Halt="true" Log="true" Debug="true" Profile="true" Help="true" About="true" Preferences="true" Settings="true" Options="true" customize="true" personalize="true" configure="true" setup="true">
+    </calculations>
+    <comments/>
+    <featureOrder userDefined="false" orders="; debut;" />
+</featureModel>
+
+2025-04-14 12:57:05 - INFO - Validation failed: Malformed XML detected in 'result' at line 73, column 498:
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true" Runtime="true" Virtual="true" Suspend="true" Resume="true" Halt="true" Continue="true" Wait="true" Terminate="true" Insert="true" Delete="true" Load="true" Save="true" Open="true" Close="true" Revert="true" New="true" Undo="true" Redo="true" Cut="true" Copy="true" Paste="true" Find="true" Replace="true" Rename="true" Build="true" Clean="true" Deploy="true" Start="true" Stop="true" Restart="true"<<PROBLEM HERE>> Resume="true" Suspend="true" Terminate="true" Halt="true" Log="true" Debug="true" Profile="true" Help="true" About="true" Preferences="true" Settings="true" Options="true" customize="true" personalize="true" configure="true" setup="true">
+Original error: duplicate attribute: line 73, column 498
+2025-04-14 12:57:14 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 12:57:14 - INFO - Response received from LLM.
+2025-04-14 12:57:14 - INFO - Response parsed
+2025-04-14 12:57:14 - INFO - Saved file to results/results_2025-04-14_12-34-12/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_10/result.csv
+2025-04-14 12:57:14 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+    <properties/>
+    <struct>
+        <and mandatory="true" name="Module">
+            <alt abstract="true" mandatory="true" name="Radar">
+                <feature name="SpinningRadar"
+                         requires="Radar"
+                         provides="Radar"
+                         unique="SpinningRadarSpinningRadar"
+                />
+                <feature name="MouseRadar"
+                         requires="Radar"
+                         provides="Radar"
+                         unique="MouseRadarMouseRadar"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Targeting">
+                <feature name="HeadOnTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+                <feature name="LinearTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+                <feature name="MouseTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Movement">
+                <feature name="NoMovement"
+                         requires="Movement"
+                         provides="Movement"
+                />
+                <feature name="KeyboardMovement"
+                         requires="Movement"
+                         provides="Movement"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="SelectEnemy">
+                <feature name="WeakestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+                <feature name="StrongestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+                <feature name="ClosestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Gun">
+                <feature name="MaximumPowerGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+                <feature name="CeaseFireGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+                <feature name="MouseClickGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+            </alt>
+        </and>
+    </struct>
+    <constraints/>
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true" Runtime="true" Virtual="true" Suspend="true" Resume="true" Halt="true" Continue="true" Wait="true" Terminate="true" Insert="true" Delete="true" Load="true" Save="true" Open="true" Close="true" Revert="true" New="true" Undo="true" Redo="true" Cut="true" Copy="true" Paste="true" Find="true" Replace="true" Rename="true" Build="true" Clean="true" Deploy="true" Start="true" Stop="true" Restart="true" Resume="true" Suspend="true" Terminate="true" Halt="true" Log="true" Debug="true" Profile="true" Help="true" About="true" Preferences="true" Settings="true" Options="true" customize="true" personalize="true" configure="true" setup="true">
+    </calculations>
+    <comments/>
+    <featureOrder userDefined="false" orders="; debut;" />
+</featureModel>
+
+2025-04-14 12:57:14 - INFO - Validation failed: Malformed XML detected in 'result' at line 73, column 498:
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true" Runtime="true" Virtual="true" Suspend="true" Resume="true" Halt="true" Continue="true" Wait="true" Terminate="true" Insert="true" Delete="true" Load="true" Save="true" Open="true" Close="true" Revert="true" New="true" Undo="true" Redo="true" Cut="true" Copy="true" Paste="true" Find="true" Replace="true" Rename="true" Build="true" Clean="true" Deploy="true" Start="true" Stop="true" Restart="true"<<PROBLEM HERE>> Resume="true" Suspend="true" Terminate="true" Halt="true" Log="true" Debug="true" Profile="true" Help="true" About="true" Preferences="true" Settings="true" Options="true" customize="true" personalize="true" configure="true" setup="true">
+Original error: duplicate attribute: line 73, column 498
+2025-04-14 12:57:22 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 12:57:22 - INFO - Response received from LLM.
+2025-04-14 12:57:22 - INFO - Response parsed
+2025-04-14 12:57:22 - INFO - Saved file to results/results_2025-04-14_12-34-12/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_10/result.csv
+2025-04-14 12:57:22 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+    <properties/>
+    <struct>
+        <and mandatory="true" name="Module">
+            <alt abstract="true" mandatory="true" name="Radar">
+                <feature name="SpinningRadar"
+                         requires="Radar"
+                         provides="Radar"
+                         unique="SpinningRadarSpinningRadar"
+                />
+                <feature name="MouseRadar"
+                         requires="Radar"
+                         provides="Radar"
+                         unique="MouseRadarMouseRadar"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Targeting">
+                <feature name="HeadOnTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+                <feature name="LinearTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+                <feature name="MouseTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Movement">
+                <feature name="NoMovement"
+                         requires="Movement"
+                         provides="Movement"
+                />
+                <feature name="KeyboardMovement"
+                         requires="Movement"
+                         provides="Movement"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="SelectEnemy">
+                <feature name="WeakestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+                <feature name="StrongestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+                <feature name="ClosestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Gun">
+                <feature name="MaximumPowerGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+                <feature name="CeaseFireGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+                <feature name="MouseClickGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+            </alt>
+        </and>
+    </struct>
+    <constraints/>
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true" Runtime="true" Virtual="true" Suspend="true" Resume="true" Halt="true" Continue="true" Wait="true" Terminate="true" Insert="true" Delete="true" Load="true" Save="true" Open="true
+2025-04-14 12:57:22 - INFO - Validation failed: Malformed XML detected in 'result' at line 73, column 4:
+   <<PROBLEM HERE>> <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true" Runtime="true" Virtual="true" Suspend="true" Resume="true" Halt="true" Continue="true" Wait="true" Terminate="true" Insert="true" Delete="true" Load="true" Save="true" Open="true
+Original error: unclosed token: line 73, column 4
+2025-04-14 12:57:39 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 12:57:39 - INFO - Response received from LLM.
+2025-04-14 12:57:39 - INFO - Response parsed
+2025-04-14 12:57:39 - INFO - Saved file to results/results_2025-04-14_12-34-12/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_10/result.csv
+2025-04-14 12:57:39 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+    <properties/>
+    <struct>
+        <and mandatory="true" name="Module">
+            <alt abstract="true" mandatory="true" name="Radar">
+                <feature name="SpinningRadar"
+                         requires="Radar"
+                         provides="Radar"
+                         unique="SpinningRadarSpinningRadar"
+                />
+                <feature name="MouseRadar"
+                         requires="Radar"
+                         provides="Radar"
+                         unique="MouseRadarMouseRadar"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Targeting">
+                <feature name="HeadOnTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+                <feature name="LinearTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+                <feature name="MouseTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Movement">
+                <feature name="NoMovement"
+                         requires="Movement"
+                         provides="Movement"
+                />
+                <feature name="KeyboardMovement"
+                         requires="Movement"
+                         provides="Movement"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="SelectEnemy">
+                <feature name="WeakestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+                <feature name="StrongestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+                <feature name="ClosestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Gun">
+                <feature name="MaximumPowerGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+                <feature name="CeaseFireGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+                <feature name="MouseClickGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+            </alt>
+        </and>
+    </struct>
+    <constraints/>
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true" Runtime="true" Virtual="true" Suspend="true" Resume="true" Halt="true" Continue="true" Wait="true" Terminate="true" Insert="true" Delete="true" Load="true
+2025-04-14 12:57:39 - INFO - Validation failed: Malformed XML detected in 'result' at line 73, column 4:
+   <<PROBLEM HERE>> <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true" Runtime="true" Virtual="true" Suspend="true" Resume="true" Halt="true" Continue="true" Wait="true" Terminate="true" Insert="true" Delete="true" Load="true
+Original error: unclosed token: line 73, column 4
+2025-04-14 12:57:55 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 12:57:55 - INFO - Response received from LLM.
+2025-04-14 12:57:55 - INFO - Response parsed
+2025-04-14 12:57:55 - INFO - Saved file to results/results_2025-04-14_12-34-12/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_10/result.csv
+2025-04-14 12:57:55 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+    <properties/>
+    <struct>
+        <and mandatory="true" name="Module">
+            <alt abstract="true" mandatory="true" name="Radar">
+                <feature name="SpinningRadar"
+                         requires="Radar"
+                         provides="Radar"
+                         unique="SpinningRadarSpinningRadar"
+                />
+                <feature name="MouseRadar"
+                         requires="Radar"
+                         provides="Radar"
+                         unique="MouseRadarMouseRadar"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Targeting">
+                <feature name="HeadOnTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+                <feature name="LinearTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+                <feature name="MouseTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Movement">
+                <feature name="NoMovement"
+                         requires="Movement"
+                         provides="Movement"
+                />
+                <feature name="KeyboardMovement"
+                         requires="Movement"
+                         provides="Movement"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="SelectEnemy">
+                <feature name="WeakestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+                <feature name="StrongestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+                <feature name="ClosestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Gun">
+                <feature name="MaximumPowerGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+                <feature name="CeaseFireGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+                <feature name="MouseClickGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+            </alt>
+        </and>
+    </struct>
+    <constraints/>
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true" Runtime="true" Virtual="true" Suspend="true" Resume="true" Halt="true" Continue="true" Wait="true" Terminate="true" Insert="true" Delete="true" Load="true
+2025-04-14 12:57:55 - INFO - Validation failed: Malformed XML detected in 'result' at line 73, column 4:
+   <<PROBLEM HERE>> <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true" Runtime="true" Virtual="true" Suspend="true" Resume="true" Halt="true" Continue="true" Wait="true" Terminate="true" Insert="true" Delete="true" Load="true
+Original error: unclosed token: line 73, column 4
+2025-04-14 12:58:16 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 12:58:16 - INFO - Response received from LLM.
+2025-04-14 12:58:16 - INFO - Response parsed
+2025-04-14 12:58:16 - INFO - Saved file to results/results_2025-04-14_12-34-12/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_10/result.csv
+2025-04-14 12:58:16 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+    <properties/>
+    <struct>
+        <and mandatory="true" name="Module">
+            <alt abstract="true" mandatory="true" name="Radar">
+                <feature name="SpinningRadar"
+                         requires="Radar"
+                         provides="Radar"
+                         unique="SpinningRadarSpinningRadar"
+                />
+                <feature name="MouseRadar"
+                         requires="Radar"
+                         provides="Radar"
+                         unique="MouseRadarMouseRadar"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Targeting">
+                <feature name="HeadOnTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+                <feature name="LinearTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+                <feature name="MouseTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Movement">
+                <feature name="NoMovement"
+                         requires="Movement"
+                         provides="Movement"
+                />
+                <feature name="KeyboardMovement"
+                         requires="Movement"
+                         provides="Movement"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="SelectEnemy">
+                <feature name="WeakestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+                <feature name="StrongestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+                <feature name="ClosestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Gun">
+                <feature name="MaximumPowerGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+                <feature name="CeaseFireGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+                <feature name="MouseClickGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+            </alt>
+        </and>
+    </struct>
+    <constraints/>
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true" Runtime="true" Virtual="true" Suspend="true" Resume="true" Halt="true" Continue="true" Wait="true" Terminate="true" Insert="true" Delete="true" Load="true" Save="true" Open="true" Close="true" Revert="true" New="true" Undo="true" Redo="true" Cut="true" Copy="true" Paste="true" Find="true" Replace="true" Rename="true" Build="true" Clean="true" Deploy="true" Start="true" Stop="true" Restart="true" Resume="true" Suspend="true" Terminate="true" Halt="true" Log="true" Debug="true" Profile="true" Help="true" About="true" Preferences="true" Settings="true" Options="true" customize="true" personalize="true" configure="true" setup="true">
+    </calculations>
+    <comments/>
+    <featureOrder userDefined="false" orders="; debut;" />
+</featureModel>
+
+2025-04-14 12:58:16 - INFO - Validation failed: Malformed XML detected in 'result' at line 73, column 498:
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true" Runtime="true" Virtual="true" Suspend="true" Resume="true" Halt="true" Continue="true" Wait="true" Terminate="true" Insert="true" Delete="true" Load="true" Save="true" Open="true" Close="true" Revert="true" New="true" Undo="true" Redo="true" Cut="true" Copy="true" Paste="true" Find="true" Replace="true" Rename="true" Build="true" Clean="true" Deploy="true" Start="true" Stop="true" Restart="true"<<PROBLEM HERE>> Resume="true" Suspend="true" Terminate="true" Halt="true" Log="true" Debug="true" Profile="true" Help="true" About="true" Preferences="true" Settings="true" Options="true" customize="true" personalize="true" configure="true" setup="true">
+Original error: duplicate attribute: line 73, column 498
+2025-04-14 12:58:37 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 12:58:37 - INFO - Response received from LLM.
+2025-04-14 12:58:37 - INFO - Response parsed
+2025-04-14 12:58:38 - INFO - Saved file to results/results_2025-04-14_12-34-12/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_10/result.csv
+2025-04-14 12:58:38 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+    <properties/>
+    <struct>
+        <and mandatory="true" name="Module">
+            <alt abstract="true" mandatory="true" name="Radar">
+                <feature name="SpinningRadar"
+                         requires="Radar"
+                         provides="Radar"
+                         unique="SpinningRadarSpinningRadar"
+                />
+                <feature name="MouseRadar"
+                         requires="Radar"
+                         provides="Radar"
+                         unique="MouseRadarMouseRadar"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Targeting">
+                <feature name="HeadOnTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+                <feature name="LinearTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+                <feature name="MouseTargeting"
+                         requires="Targeting"
+                         provides="Targeting"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Movement">
+                <feature name="NoMovement"
+                         requires="Movement"
+                         provides="Movement"
+                />
+                <feature name="KeyboardMovement"
+                         requires="Movement"
+                         provides="Movement"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="SelectEnemy">
+                <feature name="WeakestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+                <feature name="StrongestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+                <feature name="ClosestSelectEnemy"
+                         requires="SelectEnemy"
+                         provides="SelectEnemy"
+                />
+            </alt>
+            <alt abstract="true" mandatory="true" name="Gun">
+                <feature name="MaximumPowerGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+                <feature name="CeaseFireGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+                <feature name="MouseClickGun"
+                         requires="Gun"
+                         provides="Gun"
+                />
+            </alt>
+        </and>
+    </struct>
+    <constraints/>
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true" Runtime="true" Virtual="true" Suspend="true" Resume="true" Halt="true" Continue="true" Wait="true" Terminate="true" Insert="true" Delete="true" Load="true" Save="true" Open="true" Close="true" Revert="true" New="true" Undo="true" Redo="true" Cut="true" Copy="true" Paste="true" Find="true" Replace="true" Rename="true" Build="true" Clean="true" Deploy="true" Start="true" Stop="true" Restart="true" Resume="true" Suspend="true" Terminate="true" Halt="true" Log="true" Debug="true" Profile="true" Help="true" About="true" Preferences="true" Settings="true" Options="true" customize="true" personalize="true" configure="true" setup="true">
+    </calculations>
+    <comments/>
+    <featureOrder userDefined="false" orders="; debut;" />
+</featureModel>
+
+2025-04-14 12:58:38 - INFO - Validation failed: Malformed XML detected in 'result' at line 73, column 498:
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true" Runtime="true" Virtual="true" Suspend="true" Resume="true" Halt="true" Continue="true" Wait="true" Terminate="true" Insert="true" Delete="true" Load="true" Save="true" Open="true" Close="true" Revert="true" New="true" Undo="true" Redo="true" Cut="true" Copy="true" Paste="true" Find="true" Replace="true" Rename="true" Build="true" Clean="true" Deploy="true" Start="true" Stop="true" Restart="true"<<PROBLEM HERE>> Resume="true" Suspend="true" Terminate="true" Halt="true" Log="true" Debug="true" Profile="true" Help="true" About="true" Preferences="true" Settings="true" Options="true" customize="true" personalize="true" configure="true" setup="true">
+Original error: duplicate attribute: line 73, column 498
+2025-04-14 12:58:55 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 12:58:55 - INFO - Response received from LLM.
+2025-04-14 12:58:55 - INFO - Response parsed
+2025-04-14 12:58:55 - INFO - Saved file to results/results_2025-04-14_12-34-12/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_10/result.csv
+2025-04-14 12:58:55 - INFO - Total token count after all retries: 85500
+2025-04-14 12:58:55 - INFO - Total prompts sent: 11
+2025-04-14 12:58:55 - INFO - XML file saved: results/results_2025-04-14_12-34-12/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_10/result_c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec.xml

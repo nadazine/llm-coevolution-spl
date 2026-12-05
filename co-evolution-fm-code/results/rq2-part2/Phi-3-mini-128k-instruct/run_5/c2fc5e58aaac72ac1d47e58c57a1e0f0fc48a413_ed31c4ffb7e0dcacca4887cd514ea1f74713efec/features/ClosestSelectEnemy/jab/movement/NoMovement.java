@@ -1,0 +1,1 @@
+public class NoMovement extends Movement {\n    // Your implementation for the new NoMovement feature here\n    public NoMovement() {\n        // Constructor logic for NoMovement\n    }\n    // Additional methods related to NoMovement feature\n}

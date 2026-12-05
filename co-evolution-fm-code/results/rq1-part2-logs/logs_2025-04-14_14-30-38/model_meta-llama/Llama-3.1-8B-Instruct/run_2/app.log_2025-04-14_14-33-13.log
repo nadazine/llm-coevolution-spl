@@ -1,0 +1,57 @@
+2025-04-14 14:33:13 - INFO - Application started.
+2025-04-14 14:33:16 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 14:33:16 - INFO - Response received from LLM.
+2025-04-14 14:33:16 - INFO - Response parsed
+2025-04-14 14:33:16 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_2/result.csv
+2025-04-14 14:33:16 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/><feature name="MouseRadar"/><feature name="FactorLock"/><feature name="FancyRadar"/><feature name="LazyLock"/><feature name="SpotlightLock"/><feature name="TheInfinityLockRadar"/><feature name="TurnMultiplierLock"/><feature name="WidthLock"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/><feature name="LinearTargeting"/><feature name="MouseTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/><feature name="KeyboardMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="WeakestSelectEnemy"/><feature name="StrongestSelectEnemy"/><feature name="ClosestSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun'><feature name="MaximumPowerGun"/><feature name="CeaseFireGun"/><feature name="MouseClickGun"/></alt></and></struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+2025-04-14 14:33:16 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 958:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/><feature name="MouseRadar"/><feature name="FactorLock"/><feature name="FancyRadar"/><feature name="LazyLock"/><feature name="SpotlightLock"/><feature name="TheInfinityLockRadar"/><feature name="TurnMultiplierLock"/><feature name="WidthLock"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/><feature name="LinearTargeting"/><feature name="MouseTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/><feature name="KeyboardMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="WeakestSelectEnemy"/><feature name="StrongestSelectEnemy"/><feature name="ClosestSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun'<<PROBLEM HERE>>><feature name="MaximumPowerGun"/><feature name="CeaseFireGun"/><feature name="MouseClickGun"/></alt></and></struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+Original error: not well-formed (invalid token): line 1, column 958
+2025-04-14 14:33:20 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 14:33:20 - INFO - Response received from LLM.
+2025-04-14 14:33:20 - INFO - Response parsed
+2025-04-14 14:33:20 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_2/result.csv
+2025-04-14 14:33:20 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="MouseRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="WidthLock"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="NoMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="ClosestSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+    </and>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+</featureModel>
+2025-04-14 14:33:20 - INFO - Successful validation
+2025-04-14 14:33:20 - INFO - Total token count: 9104
+2025-04-14 14:33:20 - INFO - Total prompts sent: 2
+2025-04-14 14:33:20 - INFO - XML file saved: results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_2/result_ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688.xml

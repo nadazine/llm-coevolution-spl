@@ -1,0 +1,1 @@
+package jab.module; public class LinearRammingMovement extends Movement { public LinearRammingMovement(Module bot) { super(bot); } public void move() { bot.dx = (bot.enemy.x - bot.x) * 0.1; bot.dy = (bot.enemy.y - bot.y) * 0.1; } }

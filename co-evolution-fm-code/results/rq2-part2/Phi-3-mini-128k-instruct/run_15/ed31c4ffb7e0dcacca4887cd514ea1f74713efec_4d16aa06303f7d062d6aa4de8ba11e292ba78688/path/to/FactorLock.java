@@ -1,0 +1,1 @@
+public class FactorLock extends Radar { /* Implement the radar feature */ }

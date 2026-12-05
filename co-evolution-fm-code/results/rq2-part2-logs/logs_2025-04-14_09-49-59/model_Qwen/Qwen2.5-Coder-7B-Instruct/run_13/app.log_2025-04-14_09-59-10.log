@@ -1,0 +1,14 @@
+2025-04-14 09:59:11 - INFO - Application started.
+2025-04-14 09:59:14 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 09:59:14 - INFO - Response received from LLM.
+2025-04-14 09:59:14 - INFO - Response parsed
+2025-04-14 09:59:14 - INFO - Saved file to results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_13/result.csv
+2025-04-14 09:59:14 - INFO - Successful validation
+2025-04-14 09:59:14 - INFO - Removed: results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_13/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/NoFireGun/jab/gun/NoFireGun.java
+2025-04-14 09:59:14 - INFO - Written (new_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_13/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/KeyboardMovement/jab/movement/NoMovement.java
+2025-04-14 09:59:14 - INFO - Written (modified_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_13/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/Module/jab/module/Movement.java
+2025-04-14 09:59:14 - INFO - Written (modified_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_13/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/Module/jab/module/Gun.java
+2025-04-14 09:59:14 - INFO - Written (modified_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_13/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/NoFireGun/jab/gun/Gun.java
+2025-04-14 09:59:14 - INFO - Written (modified_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_13/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/ModuleBot.java
+2025-04-14 09:59:14 - INFO - Total token count: 2205
+2025-04-14 09:59:14 - INFO - Total prompts sent: 1

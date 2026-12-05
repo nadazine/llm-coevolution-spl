@@ -1,0 +1,22 @@
+2025-04-15 01:56:32 - INFO - Application started.
+2025-04-15 02:01:32 - INFO - Retrying request to /chat/completions in 0.418952 seconds
+2025-04-15 02:01:39 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 02:01:39 - INFO - Response received from LLM.
+2025-04-15 02:01:39 - INFO - Response parsed
+2025-04-15 02:01:39 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_4/result.csv
+2025-04-15 02:01:39 - INFO - Validation failed: Issues found in code generation output:
+File path '/path/to/SandraCircularTargeting.java' in 'new_classes' is not valid or safe.
+File path '/path/to/SandraPredictiveTargeting.java' in 'new_classes' is not valid or safe.
+File path '/path/to/SandraRandomTargeting.java' in 'new_classes' is not valid or safe.
+File path '/path/to/SandraNoTargeting.java' in 'new_classes' is not valid or safe.
+File path '/path/to/SandraAngularTargeting.java' in 'new_classes' is not valid or safe.
+File path '/path/to/SandraSymbolicPatternMatcher.java' in 'new_classes' is not valid or safe.
+File path '/path/to/SandraPatternMatching.java' in 'new_classes' is not valid or safe.
+File path '/path/to/SandraPatternMatchingGun.java' in 'new_classes' is not valid or safe.
+File path '/path/to/SandraBulletShielding.java' in 'new_classes' is not valid or safe.
+File path '/path/to/SandraAreaTargeting.java' in 'new_classes' is not valid or safe.
+File path '/path/to/ModuleBot.java' in 'modified_classes' is not valid or safe.
+File path '/path/to/ClosestSelectEnemy.java' in 'removed_classes' is not valid or safe.
+2025-04-15 02:06:39 - INFO - Retrying request to /chat/completions in 0.458624 seconds
+2025-04-15 02:11:39 - INFO - Retrying request to /chat/completions in 0.962051 seconds
+2025-04-15 02:16:41 - ERROR - Error during co-evolution: Request timed out.

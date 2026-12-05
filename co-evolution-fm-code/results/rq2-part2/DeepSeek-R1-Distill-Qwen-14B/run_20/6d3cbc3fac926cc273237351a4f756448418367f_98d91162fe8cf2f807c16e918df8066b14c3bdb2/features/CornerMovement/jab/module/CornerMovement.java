@@ -1,0 +1,1 @@
+package jab.module; public class CornerMovement extends Movement { public CornerMovement(Module bot) { super(bot); } public void move() { if (bot.x < 10 || bot.x > 780 || bot.y < 10 || bot.y > 780) { bot.dx = Math.signum(100 - bot.x); bot.dy = Math.signum(100 - bot.y); } else { bot.dx = Math.signum(790 - bot.x); bot.dy = Math.signum(790 - bot.y); } } }

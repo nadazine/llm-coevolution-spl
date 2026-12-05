@@ -1,0 +1,13 @@
+2025-04-15 06:22:52 - INFO - Application started.
+2025-04-15 06:22:56 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 06:22:56 - INFO - Response received from LLM.
+2025-04-15 06:22:56 - INFO - Response parsed
+2025-04-15 06:22:56 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_12/result.csv
+2025-04-15 06:22:56 - INFO - Successful validation
+2025-04-15 06:22:56 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_12/4d16aa06303f7d062d6aa4de8ba11e292ba78688_28436cbb52b555edde365374abaf59f40db6ab74/path/to/new/LastScannedSelectEnemy.java
+2025-04-15 06:22:56 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_12/4d16aa06303f7d062d6aa4de8ba11e292ba78688_28436cbb52b555edde365374abaf59f40db6ab74/path/to/new/LeaderSelectEnemy.java
+2025-04-15 06:22:56 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_12/4d16aa06303f7d062d6aa4de8ba11e292ba78688_28436cbb52b555edde365374abaf59f40db6ab74/path/to/new/OneElipScorer.java
+2025-04-15 06:22:56 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_12/4d16aa06303f7d062d6aa4de8ba11e292ba78688_28436cbb52b555edde365374abaf59f40db6ab74/path/to/jab/module/SelectEnemy.java
+2025-04-15 06:22:56 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_12/4d16aa06303f7d062d6aa4de8ba11e292ba78688_28436cbb52b555edde365374abaf59f40db6ab74/path/to/jab/module/ModuleBot.java
+2025-04-15 06:22:56 - INFO - Total token count: 2422
+2025-04-15 06:22:56 - INFO - Total prompts sent: 1

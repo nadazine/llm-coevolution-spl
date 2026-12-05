@@ -1,0 +1,1 @@
+public class FactorLock extends Radar { /* implementation for FactorLock */ }

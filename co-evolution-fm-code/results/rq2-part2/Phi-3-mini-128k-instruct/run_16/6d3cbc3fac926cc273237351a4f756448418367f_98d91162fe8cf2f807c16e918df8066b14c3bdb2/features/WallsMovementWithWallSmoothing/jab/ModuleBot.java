@@ -1,0 +1,3 @@
+package jab;\nimport jab.module.Module;\npublic class ModuleBot extends Module {\n    public ModuleBot() {\n        super();\n    }\n} \n// New perpendicular wall movement with wall smoothing\npackage jab.SomeNewMovementPackage;\npublic class WallsMovementWithWallSmoothing extends SomeGenericMovement {\n    // Private variables specific to wall smoothing and movement patterns\n
+    // Movement pattern with smoothing logic\n
+}

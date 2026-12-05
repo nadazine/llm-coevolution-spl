@@ -1,0 +1,121 @@
+2025-04-15 03:57:03 - INFO - Application started.
+2025-04-15 03:57:08 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:57:08 - INFO - Response received from LLM.
+2025-04-15 03:57:08 - INFO - Response parsed
+2025-04-15 03:57:08 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_17/result.csv
+2025-04-15 03:57:08 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="NoMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="ClosestSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+    </and>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 03:57:08 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 51:
+<?xml version="1.0" encoding="UTF-8" standalone="n<<PROBLEM HERE>>o?>
+Original error: XML declaration not well-formed: line 1, column 51
+2025-04-15 03:57:12 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:57:12 - INFO - Response received from LLM.
+2025-04-15 03:57:12 - INFO - Response parsed
+2025-04-15 03:57:12 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_17/result.csv
+2025-04-15 03:57:12 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/><feature name="MouseRadar"/></alt></and><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/><feature name="LinearTargeting"/><feature name="MouseTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/><feature name="KeyboardMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="WeakestSelectEnemy"/><feature name="StrongestSelectEnemy"/><feature name="ClosestSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/><feature name="CeaseFireGun"/><feature name="MouseClickGun"/></alt></struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/><comments/></featureModel>
+2025-04-15 03:57:12 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 96:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/></featureModel<<PROBLEM HERE>>><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/><feature name="MouseRadar"/></alt></and><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/><feature name="LinearTargeting"/><feature name="MouseTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/><feature name="KeyboardMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="WeakestSelectEnemy"/><feature name="StrongestSelectEnemy"/><feature name="ClosestSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/><feature name="CeaseFireGun"/><feature name="MouseClickGun"/></alt></struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/><comments/></featureModel>
+Original error: junk after document element: line 1, column 96
+2025-04-15 03:57:17 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:57:17 - INFO - Response received from LLM.
+2025-04-15 03:57:17 - INFO - Response parsed
+2025-04-15 03:57:17 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_17/result.csv
+2025-04-15 03:57:17 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt></and><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="WeakestSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/></alt></struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+2025-04-15 03:57:17 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 96:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/></featureModel<<PROBLEM HERE>>><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt></and><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="WeakestSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/></alt></struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+Original error: junk after document element: line 1, column 96
+2025-04-15 03:57:24 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:57:24 - INFO - Response received from LLM.
+2025-04-15 03:57:24 - INFO - Response parsed
+2025-04-15 03:57:24 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_17/result.csv
+2025-04-15 03:57:24 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt></and><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="WeakestSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/></alt></struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+2025-04-15 03:57:24 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 96:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/></featureModel<<PROBLEM HERE>>><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt></and><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="WeakestSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/></alt></struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+Original error: junk after document element: line 1, column 96
+2025-04-15 03:57:33 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:57:33 - INFO - Response received from LLM.
+2025-04-15 03:57:33 - INFO - Response parsed
+2025-04-15 03:57:33 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_17/result.csv
+2025-04-15 03:57:33 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt></and><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="WeakestSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/></alt></struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+2025-04-15 03:57:33 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 96:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/></featureModel<<PROBLEM HERE>>><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt></and><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="WeakestSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/></alt></struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+Original error: junk after document element: line 1, column 96
+2025-04-15 03:57:43 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:57:43 - INFO - Response received from LLM.
+2025-04-15 03:57:43 - INFO - Response parsed
+2025-04-15 03:57:43 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_17/result.csv
+2025-04-15 03:57:43 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt></and><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="WeakestSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/></alt></struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+2025-04-15 03:57:43 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 96:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/></featureModel<<PROBLEM HERE>>><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt></and><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="WeakestSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/></alt></struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+Original error: junk after document element: line 1, column 96
+2025-04-15 03:57:53 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:57:53 - INFO - Response received from LLM.
+2025-04-15 03:57:53 - INFO - Response parsed
+2025-04-15 03:57:53 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_17/result.csv
+2025-04-15 03:57:53 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt></and><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="WeakestSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/></alt></struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+2025-04-15 03:57:53 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 96:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/></featureModel<<PROBLEM HERE>>><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt></and><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="WeakestSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/></alt></struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+Original error: junk after document element: line 1, column 96
+2025-04-15 03:58:04 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:58:04 - INFO - Response received from LLM.
+2025-04-15 03:58:04 - INFO - Response parsed
+2025-04-15 03:58:04 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_17/result.csv
+2025-04-15 03:58:04 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt></and><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="WeakestSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/></alt></struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+2025-04-15 03:58:04 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 96:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/></featureModel<<PROBLEM HERE>>><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt></and><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="WeakestSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/></alt></struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+Original error: junk after document element: line 1, column 96
+2025-04-15 03:58:14 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:58:14 - INFO - Response received from LLM.
+2025-04-15 03:58:14 - INFO - Response parsed
+2025-04-15 03:58:14 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_17/result.csv
+2025-04-15 03:58:14 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt></and><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="WeakestSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/></alt></struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+2025-04-15 03:58:14 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 96:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/></featureModel<<PROBLEM HERE>>><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt></and><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="WeakestSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/></alt></struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+Original error: junk after document element: line 1, column 96
+2025-04-15 03:58:24 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:58:24 - INFO - Response received from LLM.
+2025-04-15 03:58:24 - INFO - Response parsed
+2025-04-15 03:58:24 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_17/result.csv
+2025-04-15 03:58:24 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt></and><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="WeakestSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/></alt></struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+2025-04-15 03:58:24 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 96:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/></featureModel<<PROBLEM HERE>>><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt></and><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="WeakestSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/></alt></struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+Original error: junk after document element: line 1, column 96
+2025-04-15 04:00:55 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:00:55 - INFO - Response received from LLM.
+2025-04-15 04:00:55 - INFO - Response parsed
+2025-04-15 04:00:55 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_17/result.csv
+2025-04-15 04:00:55 - INFO - Total token count after all retries: 116083
+2025-04-15 04:00:55 - INFO - Total prompts sent: 11
+2025-04-15 04:00:55 - INFO - XML file saved: results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_17/result_ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688.xml

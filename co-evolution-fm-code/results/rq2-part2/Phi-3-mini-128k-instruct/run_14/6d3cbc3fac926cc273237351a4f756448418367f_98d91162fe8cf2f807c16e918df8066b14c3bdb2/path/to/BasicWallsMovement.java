@@ -1,0 +1,1 @@
+public class BasicWallsMovement implements Move { ... } // Complete implementation here

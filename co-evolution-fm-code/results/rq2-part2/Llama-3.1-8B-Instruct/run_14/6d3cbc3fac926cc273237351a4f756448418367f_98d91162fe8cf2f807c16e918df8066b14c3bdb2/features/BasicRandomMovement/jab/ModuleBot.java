@@ -1,0 +1,1 @@
+BasicRandomMovement movement = new BasicRandomMovement(this);

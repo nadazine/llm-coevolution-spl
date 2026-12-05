@@ -1,0 +1,1 @@
+public class LastScannedSelectEnemy extends SelectEnemy {\n public LastScannedSelectEnemy(Module bot) {\n super(bot); \n }\n public void select() {\n // Logic to select the last scanned enemy\n }\n}

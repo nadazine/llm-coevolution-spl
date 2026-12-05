@@ -1,0 +1,1 @@
+public class WidthLock extends Radar { /* Implement the radar feature */ }

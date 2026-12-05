@@ -1,0 +1,1 @@
+package jab.module; public class BasicWallsMovement extends Movement { public BasicWallsMovement(Module bot) { super(bot); } public void move() { bot.dx = 0; bot.dy = 0; } }

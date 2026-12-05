@@ -1,0 +1,76 @@
+2025-04-15 00:25:57 - INFO - Application started.
+2025-04-15 00:26:04 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 00:26:04 - INFO - Response received from LLM.
+2025-04-15 00:26:04 - INFO - Response parsed
+2025-04-15 00:26:04 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_3/result.csv
+2025-04-15 00:26:04 - INFO - Here is the updated feature model reflecting the removal of these features:
+
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="no?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="NoTargeting"/>
+        <feature name="AngularTargeting" mandatory="true"/>
+        <feature name="SymbolicPatternMatcher" mandatory="true"/>
+        <feature name="PatternMatching" mandatory="true"/>
+        <feature name="BulletShielding" mandatory="true"/>
+        <feature name="AreaTargeting" mandatory="true"/>
+        <feature name="GuessFactorTargeting" mandatory="true"/>
+        <feature name="MouseTargeting" mandatory="true"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="BasicWallsMovement" mandatory="true"/>
+        <feature name="WallsMovementWithWallSmoothing" mandatory="true"/>
+        <feature name="BasicRandomMovement" mandatory="true"/>
+        <feature name="TimeBasedRandomMovement" mandatory="true"/>
+        <feature name="RandomAreaMovement" mandatory="true"/>
+        <feature name="HeadOnRammingMovement" mandatory="true"/>
+        <feature name="LinearRammingMovement" mandatory="true"/>
+        <feature name="CircularRammingMovement" mandatory="true"/>
+        <feature name="OscillatorMovement" mandatory="true"/>
+        <feature name="NoMovement" mandatory="true"/>
+        <feature name="ButterflyMovement" mandatory="true"/>
+        <feature name="PerpendicularMirrorMovement" mandatory="true"/>
+        <feature name="PointReflectionMirrorMovement" mandatory="true"/>
+        <feature name="RelativeMirrorMovement" mandatory="true"/>
+        <feature name="HorizontalMirrorMovement" mandatory="true"/>
+        <feature name="VerticalMirrorMovement" mandatory="true"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy" mandatory="true"/>
+        <feature name="WeakestSelectEnemy" mandatory="true"/>
+        <feature name="StrongestSelectEnemy" mandatory="true"/>
+        <feature name="LeaderSelectEnemy" mandatory="true"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun" mandatory="true"/>
+        <feature name="FireWhenEnemyCloseGun" mandatory="true"/>
+        <feature name="DistancePowerGun" mandatory="true"/>
+        <feature name="PowerAccordingToEnergyGun" mandatory="true"/>
+        <feature name="PowerAccordingToEnemyEnergyGun" mandatory="true"/>
+        <feature name="CeaseFireGun" mandatory="true"/>
+        <feature name="ChaseBullet" mandatory="true"/>
+        <feature name="MinimumPowerGun" mandatory="true"/>
+        <feature name="MouseClickGun" mandatory="true"/>
+      </alt>
+    </and>
+    <constraints Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+    <comments/>
+    <featureOrder userDefined="false"/>
+</featureModel>
+
+2025-04-15 00:26:04 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+Here is the updated feature model reflecting the removal of these features<<PROBLEM HERE>>:
+Original error: syntax error: line 1, column 0
+2025-04-15 00:26:06 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 00:26:06 - INFO - Response received from LLM.
+2025-04-15 00:26:06 - INFO - Response parsed
+2025-04-15 00:26:06 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_3/result.csv
+2025-04-15 00:26:06 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/></featureModel>
+2025-04-15 00:26:06 - INFO - Successful validation
+2025-04-15 00:26:06 - INFO - Total token count: 13049
+2025-04-15 00:26:06 - INFO - Total prompts sent: 2
+2025-04-15 00:26:06 - INFO - XML file saved: results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_3/result_92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b.xml

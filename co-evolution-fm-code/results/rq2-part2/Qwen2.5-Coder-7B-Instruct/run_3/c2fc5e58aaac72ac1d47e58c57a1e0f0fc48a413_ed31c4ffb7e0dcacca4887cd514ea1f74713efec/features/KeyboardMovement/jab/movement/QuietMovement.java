@@ -1,0 +1,1 @@
+// This class remains unchanged as 'NoMovement' is now the abstract feature for movement.

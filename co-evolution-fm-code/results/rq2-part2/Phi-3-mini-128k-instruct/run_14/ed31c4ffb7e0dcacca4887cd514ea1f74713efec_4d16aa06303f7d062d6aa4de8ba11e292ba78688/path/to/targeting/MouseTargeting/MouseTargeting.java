@@ -1,0 +1,1 @@
+Adjust the MouseTargeting class to account for advanced radar features like SpotlightLock and new radar enhancements from FancyRadar. Look to improve targeting precision and introduction of proactive targeting strategies.

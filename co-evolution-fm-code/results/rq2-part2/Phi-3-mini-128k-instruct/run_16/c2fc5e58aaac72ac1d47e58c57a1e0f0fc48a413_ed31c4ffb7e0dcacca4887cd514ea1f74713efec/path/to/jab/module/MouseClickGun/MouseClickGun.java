@@ -1,0 +1,1 @@
+// Java class representing a gun that is operated through mouse clicks.

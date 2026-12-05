@@ -1,0 +1,24 @@
+package jab.selectEnemy;
+import java.util.Iterator;
+
+public class WeakestSelectEnemy extends SelectEnemy {
+
+    public WeakestSelectEnemy(Module bot) {
+        super(bot);
+    }
+
+    public void select() {
+        Iterator<BotInfo> iterator = bot.botsInfo.values().iterator();
+        double maxStrength = Double.MIN_VALUE;
+        BotInfo selected = null;
+        while (iterator.hasNext()) {
+            BotInfo e = iterator.next();
+            if ((!e.teammate) && e.strength > maxStrength) {
+                selected = e;
+                maxStrength = e.strength;
+            }
+        }
+        bot.enemy = selected;
+    }
+
+}

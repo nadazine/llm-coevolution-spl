@@ -1,0 +1,1 @@
+Enhance the HeadOnTargeting class to account for the FancyRadar feature. The aim is to deliver a richer visual targeting experience with features like SpotlightLock and additional locking mechanics.

@@ -1,0 +1,73 @@
+2025-04-14 13:00:36 - INFO - Application started.
+2025-04-14 13:00:44 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 13:00:44 - INFO - Response received from LLM.
+2025-04-14 13:00:44 - INFO - Response parsed
+2025-04-14 13:00:44 - INFO - Saved file to results/results_2025-04-14_12-34-12/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_11/result.csv
+2025-04-14 13:00:44 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"
+                     file="features/SpinningRadar/SpinningRadar.java"/>
+        <feature name="TheInfinityLockRadar"
+                 file="features/TheInfinityLockRadar/TheInfinityLockRadar.java"/>
+        <feature name="WidthLock"
+                 file="features/WidthLock/WidthLock.java"/>
+        <feature name="TurnMultiplierLock"
+                 file="features/TurnMultiplierLock/TurnMultiplierLock.java"/>
+        <feature name="LazyLock"
+                 file="features/LazyLock/LazyLock.java"/>
+        <feature name="SpotlightLock"
+                 file="features/SpotlightLock/SpotlightLock.java"/>
+        <feature name="FancyRadar"
+                 file="features/FancyRadar/FancyRadar.java"/>
+        <feature name="FactorLock"
+                 file="features/FactorLock/FactorLock.java"/>
+        <feature name="MouseRadar"
+                 file="features/MouseRadar/MouseRadar.java"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"
+                 file="features/HeadOnTargeting/HeadOnTargeting.java"/>
+        <feature name="LinearTargeting"
+                 file="features/LinearTargeting/LinearTargeting.java"/>
+        <feature name="MouseTargeting"
+                 file="features/MouseTargeting/MouseTargeting.java"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="NoMovement"
+                 file="features/NoMovement/NoMovement.java"/>
+        <feature name="KeyboardMovement"
+                 file="features/KeyboardMovement/KeyboardMovement.java"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="WeakestSelectEnemy"
+                 file="features/WeakestSelectEnemy/WeakestSelectEnemy.java"/>
+        <feature name="StrongestSelectEnemy"
+                 file="features/StrongestSelectEnemy/StrongestSelectEnemy.java"/>
+        <feature name="LastScannedSelectEnemy"
+                 file="features/LastScannedSelectEnemy/LastScannedSelectEnemy.java"/>
+        <feature name="LeaderSelectEnemy"
+                 file="features/LeaderSelectEnemy/LeaderSelectEnemy.java"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"
+                 file="features/MaximumPowerGun/MaximumPowerGun.java"/>
+        <feature name="CeaseFireGun"
+                 file="features/CeaseFireGun/CeaseFireGun.java"/>
+        <feature name="MouseClickGun"
+                 file="features/MouseClickGun/MouseClickGun.java"/>
+      </alt>
+    </and>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-14 13:00:44 - INFO - Successful validation
+2025-04-14 13:00:44 - INFO - Total token count: 2614
+2025-04-14 13:00:44 - INFO - Total prompts sent: 1
+2025-04-14 13:00:44 - INFO - XML file saved: results/results_2025-04-14_12-34-12/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_11/result_4d16aa06303f7d062d6aa4de8ba11e292ba78688_28436cbb52b555edde365374abaf59f40db6ab74.xml

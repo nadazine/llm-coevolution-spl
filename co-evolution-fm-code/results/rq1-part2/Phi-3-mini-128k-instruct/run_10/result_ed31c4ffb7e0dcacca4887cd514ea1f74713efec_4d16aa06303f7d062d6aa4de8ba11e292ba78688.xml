@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<featureModel>
+<properties/>
+<struct>
+<!-- Deviating from a nested structure to a simplified alternative -->
+<and mandatory="true" name="Module">
+<alt abstract="true" mandatory="true" name="Radar">
+<feature name="SpinningRadar"/>
+<feature name="MouseRadar"/>
+<!-- These optional attributes are retained for versatility in design -->
+<feature name="FactorLock"/>
+<feature name="FancyRadar"/>
+<feature name="LazyLock"/>
+<feature name="SpotlightLock"/>
+<feature name="TheInfinityLockRadar"/>
+<feature name="TurnMultiplierLock"/>
+</alt>
+<alt abstract="true" mandatory="true" name="Targeting"/>
+<alt abstract="true" mandatory="true" name="Movement"/>
+<alt abstract="true" mandatory="true" name="SelectEnemy"/>
+<alt abstract="true" mandatory="true" name="Gun"/>
+</and>
+</struct>
+<constraints/>
+<calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+<featureOrder userDefined="false"/>
+</featureModel>

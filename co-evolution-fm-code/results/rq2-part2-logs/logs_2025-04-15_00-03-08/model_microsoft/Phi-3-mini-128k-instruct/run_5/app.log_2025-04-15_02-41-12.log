@@ -1,0 +1,12 @@
+2025-04-15 02:41:13 - INFO - Application started.
+2025-04-15 02:41:16 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 02:41:16 - INFO - Response received from LLM.
+2025-04-15 02:41:16 - INFO - Response parsed
+2025-04-15 02:41:16 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_5/result.csv
+2025-04-15 02:41:16 - INFO - Successful validation
+2025-04-15 02:41:17 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_5/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/appropriate/path/to/GuessFactorTargeting.java
+2025-04-15 02:41:17 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_5/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/appropriate/path/to/MaximumPowerGun.java
+2025-04-15 02:41:17 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_5/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/appropriate/path/to/CeaseFireGun.java
+2025-04-15 02:41:17 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_5/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/appropriate/path/to/ChaseBullet.java
+2025-04-15 02:41:17 - INFO - Total token count: 4067
+2025-04-15 02:41:17 - INFO - Total prompts sent: 1

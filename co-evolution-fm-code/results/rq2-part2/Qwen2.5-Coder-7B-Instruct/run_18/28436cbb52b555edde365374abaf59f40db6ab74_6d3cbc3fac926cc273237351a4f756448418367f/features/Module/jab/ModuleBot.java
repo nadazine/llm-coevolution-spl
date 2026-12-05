@@ -1,0 +1,65 @@
+package jab;
+
+import jab.targeting.HeadOnTargeting;
+import jab.targeting.LinearTargeting;
+import jab.targeting.CircleTargeting;
+import jab.targeting.PredictiveTargeting;
+import jab.targeting.RandomTargeting;
+import jab.targeting.NoTargeting;
+import jab.targeting.AngularTargeting;
+import jab.targeting.SymbolicPatternMatcher;
+import jab.targeting.PatternMatching;
+import jab.targeting.PatternMatchingGun;
+import jab.targeting.BulletShielding;
+import jab.targeting.AreaTargeting;
+
+public class ModuleBot extends Module {
+    Targeting selectedTargeting;
+
+    public ModuleBot(String targetingType) {
+        switch(targetingType) {
+            case "HeadOnTargeting":
+                selectedTargeting = new HeadOnTargeting(this);
+                break;
+            case "LinearTargeting":
+                selectedTargeting = new LinearTargeting(this);
+                break;
+            case "CircularTargeting":
+                selectedTargeting = new CircularTargeting(this);
+                break;
+            case "PredictiveTargeting":
+                selectedTargeting = new PredictiveTargeting(this);
+                break;
+            case "RandomTargeting":
+                selectedTargeting = new RandomTargeting(this);
+                break;
+            case "NoTargeting":
+                selectedTargeting = new NoTargeting(this);
+                break;
+            case "AngularTargeting":
+                selectedTargeting = new AngularTargeting(this);
+                break;
+            case "SymbolicPatternMatcher":
+                selectedTargeting = new SymbolicPatternMatcher(this);
+                break;
+            case "PatternMatching":
+                selectedTargeting = new PatternMatching(this);
+                break;
+            case "PatternMatchingGun":
+                selectedTargeting = new PatternMatchingGun(this);
+                break;
+            case "BulletShielding":
+                selectedTargeting = new BulletShielding(this);
+                break;
+            case "AreaTargeting":
+                selectedTargeting = new AreaTargeting(this);
+                break;
+            default:
+                selectedTargeting = new LinearTargeting(this);
+        }
+    }
+
+    public void target() {
+        selectedTargeting.target();
+    }
+}

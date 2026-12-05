@@ -1,0 +1,1 @@
+package jab; import jab.movement.HeadOnRammingMovement; public class ModuleBot extends Module { Movement movement = new HeadOnRammingMovement(this); }

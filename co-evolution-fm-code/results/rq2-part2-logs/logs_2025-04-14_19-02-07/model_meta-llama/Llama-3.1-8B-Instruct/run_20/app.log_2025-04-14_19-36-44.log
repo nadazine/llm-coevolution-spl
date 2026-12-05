@@ -1,0 +1,35 @@
+2025-04-14 19:36:45 - INFO - Application started.
+2025-04-14 19:36:48 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:36:48 - INFO - Response received from LLM.
+2025-04-14 19:36:48 - INFO - Response parsed
+2025-04-14 19:36:48 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_20/result.csv
+2025-04-14 19:36:48 - INFO - Validation failed: Issues found in code generation output:
+File 'features/GuessFactorTargeting/jab/selectEnemy/GuessFactorSelectEnemy.java' in 'new_classes' has empty content.
+File 'features/FireWhenEnemyCloseGun/jab/gun/FireWhenEnemyCloseGun.java' in 'new_classes' has empty content.
+File 'features/DistancePowerGun/jab/gun/DistancePowerGun.java' in 'new_classes' has empty content.
+File 'features/PowerAccordingToEnergyGun/jab/gun/PowerAccordingToEnergyGun.java' in 'new_classes' has empty content.
+File 'features/PowerAccordingToEnemyEnergyGun/jab/gun/PowerAccordingToEnemyEnergyGun.java' in 'new_classes' has empty content.
+File 'features/ChaseBullet/jab/gun/ChaseBullet.java' in 'new_classes' has empty content.
+File 'features/MinimumPowerGun/jab/gun/MinimumPowerGun.java' in 'new_classes' has empty content.
+File 'features/PatternMatchingGun/jab/targeting/PatternMatchingGun.java' in 'new_classes' has empty content.
+File 'features/MouseTargeting/jab/targeting/MouseTargeting.java' in 'modified_classes' has empty content.
+File 'features/Gun.java' in 'modified_classes' has empty content.
+File 'ModuleBot.java' in 'modified_classes' has empty content.
+2025-04-14 19:36:54 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:36:54 - INFO - Response received from LLM.
+2025-04-14 19:36:54 - INFO - Response parsed
+2025-04-14 19:36:54 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_20/result.csv
+2025-04-14 19:36:54 - INFO - Successful validation
+2025-04-14 19:36:55 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_20/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/GuessFactorTargeting/jab/selectEnemy/GuessFactorSelectEnemy.java
+2025-04-14 19:36:55 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_20/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/FireWhenEnemyCloseGun/jab/gun/FireWhenEnemyCloseGun.java
+2025-04-14 19:36:55 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_20/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/DistancePowerGun/jab/gun/DistancePowerGun.java
+2025-04-14 19:36:55 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_20/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/PowerAccordingToEnergyGun/jab/gun/PowerAccordingToEnergyGun.java
+2025-04-14 19:36:55 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_20/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/PowerAccordingToEnemyEnergyGun/jab/gun/PowerAccordingToEnemyEnergyGun.java
+2025-04-14 19:36:55 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_20/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/ChaseBullet/jab/gun/ChaseBullet.java
+2025-04-14 19:36:55 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_20/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/MinimumPowerGun/jab/gun/MinimumPowerGun.java
+2025-04-14 19:36:55 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_20/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/PatternMatchingGun/jab/targeting/PatternMatchingGun.java
+2025-04-14 19:36:55 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_20/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/MouseTargeting/jab/targeting/MouseTargeting.java
+2025-04-14 19:36:55 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_20/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/Gun.java
+2025-04-14 19:36:55 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_20/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/ModuleBot.java
+2025-04-14 19:36:55 - INFO - Total token count: 7305
+2025-04-14 19:36:55 - INFO - Total prompts sent: 2

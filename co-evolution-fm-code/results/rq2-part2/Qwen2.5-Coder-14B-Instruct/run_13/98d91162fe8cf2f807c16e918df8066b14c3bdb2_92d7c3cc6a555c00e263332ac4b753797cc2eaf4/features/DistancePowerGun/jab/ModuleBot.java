@@ -1,0 +1,1 @@
+package jab; public class ModuleBot extends Module { private final DistancePowerGun distancePowerGun; public ModuleBot() { distancePowerGun = new DistancePowerGun(this); } }

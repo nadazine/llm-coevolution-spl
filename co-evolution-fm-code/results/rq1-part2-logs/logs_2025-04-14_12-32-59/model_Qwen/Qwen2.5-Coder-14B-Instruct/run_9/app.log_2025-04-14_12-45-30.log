@@ -1,0 +1,98 @@
+2025-04-14 12:45:31 - INFO - Application started.
+2025-04-14 12:45:42 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 12:45:42 - INFO - Response received from LLM.
+2025-04-14 12:45:42 - INFO - Response parsed
+2025-04-14 12:45:42 - INFO - Saved file to results/results_2025-04-14_12-32-59/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_9/result.csv
+2025-04-14 12:45:42 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>\n<featureModel>\n  <properties/>\n  <struct>\n    <and mandatory="true" name="Module">\n      <alt abstract="true" mandatory="true" name="Radar">\n        <feature name="SpinningRadar"/>\n        <feature name="TheInfinityLockRadar"/>\n        <feature name="WidthLock"/>\n        <feature name="TurnMultiplierLock"/>\n        <feature name="LazyLock"/>\n        <feature name="SpotlightLock"/>\n        <feature name="FancyRadar"/>\n        <feature name="FactorLock"/>\n        <feature name="MouseRadar"/>\n      </alt>\n      <alt abstract="true" mandatory="true" name="Targeting">\n          <feature name="HeadOnTargeting"/>\n          <feature name="LinearTargeting"/>\n          <feature name="CircularTargeting"/>\n          <feature name="PredictiveTargeting"/>\n          <feature name="RandomTargeting"/>\n          <feature name="NoTargeting"/>\n          <feature name="AngularTargeting"/>\n          <feature name="SymbolicPatternMatcher"/>\n          <feature name="PatternMatching"/>\n          <feature name="PatternMatchingGun"/>\n          <feature name="BulletShielding"/>\n          <feature name="AreaTargeting"/>\n          <feature name="GuessFactorTargeting"/>\n          <feature name="MouseTargeting"/>\n      </alt>\n      <alt abstract="true" mandatory="true" name="Movement">\n          <feature name="BasicWallsMovement"/>\n          <feature name="WallsMovementWithWallSmoothing"/>\n          <feature name="BasicRandomMovement"/>\n          <feature name="TimeBasedRandomMovement"/>\n          <feature name="RandomAreaMovement"/>\n          <feature name="HeadOnRammingMovement"/>\n          <feature name="LinearRammingMovement"/>\n          <feature name="CircularRammingMovement"/>\n          <feature name="OscillatorMovement"/>\n          <feature name="NoMovement"/>\n          <feature name="ButterflyMovement"/>\n          <feature name="PerpendicularMirrorMovement"/>\n          <feature name="PointReflectionMirrorMovement"/>\n          <feature name="RelativeMirrorMovement"/>\n          <feature name="HorizontalMirrorMovement"/>\n          <feature name="VerticalMirrorMovement"/>\n          <feature name="PerpendicularMovement"/>\n          <feature name="AntiGravityMovement"/>\n          <feature name="StopAndGoMovement"/>\n          <feature name="EnemyDodgingMovement"/>\n          <feature name="CornerMovement"/>\n          <feature name="DistancingMovement"/>\n          <feature name="KeyboardMovement"/>\n      </alt>\n      <alt abstract="true" mandatory="true" name="SelectEnemy">\n        <feature name="LastScannedSelectEnemy"/>\n        <feature name="WeakestSelectEnemy"/>\n        <feature name="StrongestSelectEnemy"/>\n        <feature name="LeaderSelectEnemy"/>\n      </alt>\n      <alt abstract="true" mandatory="true" name="Gun">\n        <feature name="MaximumPowerGun"/>\n        <feature name="FireWhenEnemyCloseGun"/>\n        <feature name="DistancePowerGun"/>\n        <feature name="PowerAccordingToEnergyGun"/>\n        <feature name="PowerAccordingToEnemyEnergyGun"/>\n        <feature name="CeaseFireGun"/>\n        <feature name="ChaseBullet"/>\n        <feature name="MinimumPowerGun"/>\n        <feature name="MouseClickGun"/>\n      </alt>\n    </and>\n  </struct>\n  <constraints/>\n  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>\n  <comments/>\n  <featureOrder userDefined="false"/>\n</featureModel>
+2025-04-14 12:45:42 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 54:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?<<PROBLEM HERE>>>\n<featureModel>\n  <properties/>\n  <struct>\n    <and mandatory="true" name="Module">\n      <alt abstract="true" mandatory="true" name="Radar">\n        <feature name="SpinningRadar"/>\n        <feature name="TheInfinityLockRadar"/>\n        <feature name="WidthLock"/>\n        <feature name="TurnMultiplierLock"/>\n        <feature name="LazyLock"/>\n        <feature name="SpotlightLock"/>\n        <feature name="FancyRadar"/>\n        <feature name="FactorLock"/>\n        <feature name="MouseRadar"/>\n      </alt>\n      <alt abstract="true" mandatory="true" name="Targeting">\n          <feature name="HeadOnTargeting"/>\n          <feature name="LinearTargeting"/>\n          <feature name="CircularTargeting"/>\n          <feature name="PredictiveTargeting"/>\n          <feature name="RandomTargeting"/>\n          <feature name="NoTargeting"/>\n          <feature name="AngularTargeting"/>\n          <feature name="SymbolicPatternMatcher"/>\n          <feature name="PatternMatching"/>\n          <feature name="PatternMatchingGun"/>\n          <feature name="BulletShielding"/>\n          <feature name="AreaTargeting"/>\n          <feature name="GuessFactorTargeting"/>\n          <feature name="MouseTargeting"/>\n      </alt>\n      <alt abstract="true" mandatory="true" name="Movement">\n          <feature name="BasicWallsMovement"/>\n          <feature name="WallsMovementWithWallSmoothing"/>\n          <feature name="BasicRandomMovement"/>\n          <feature name="TimeBasedRandomMovement"/>\n          <feature name="RandomAreaMovement"/>\n          <feature name="HeadOnRammingMovement"/>\n          <feature name="LinearRammingMovement"/>\n          <feature name="CircularRammingMovement"/>\n          <feature name="OscillatorMovement"/>\n          <feature name="NoMovement"/>\n          <feature name="ButterflyMovement"/>\n          <feature name="PerpendicularMirrorMovement"/>\n          <feature name="PointReflectionMirrorMovement"/>\n          <feature name="RelativeMirrorMovement"/>\n          <feature name="HorizontalMirrorMovement"/>\n          <feature name="VerticalMirrorMovement"/>\n          <feature name="PerpendicularMovement"/>\n          <feature name="AntiGravityMovement"/>\n          <feature name="StopAndGoMovement"/>\n          <feature name="EnemyDodgingMovement"/>\n          <feature name="CornerMovement"/>\n          <feature name="DistancingMovement"/>\n          <feature name="KeyboardMovement"/>\n      </alt>\n      <alt abstract="true" mandatory="true" name="SelectEnemy">\n        <feature name="LastScannedSelectEnemy"/>\n        <feature name="WeakestSelectEnemy"/>\n        <feature name="StrongestSelectEnemy"/>\n        <feature name="LeaderSelectEnemy"/>\n      </alt>\n      <alt abstract="true" mandatory="true" name="Gun">\n        <feature name="MaximumPowerGun"/>\n        <feature name="FireWhenEnemyCloseGun"/>\n        <feature name="DistancePowerGun"/>\n        <feature name="PowerAccordingToEnergyGun"/>\n        <feature name="PowerAccordingToEnemyEnergyGun"/>\n        <feature name="CeaseFireGun"/>\n        <feature name="ChaseBullet"/>\n        <feature name="MinimumPowerGun"/>\n        <feature name="MouseClickGun"/>\n      </alt>\n    </and>\n  </struct>\n  <constraints/>\n  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>\n  <comments/>\n  <featureOrder userDefined="false"/>\n</featureModel>
+Original error: not well-formed (invalid token): line 1, column 54
+2025-04-14 12:45:52 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 12:45:52 - INFO - Response received from LLM.
+2025-04-14 12:45:52 - INFO - Response parsed
+2025-04-14 12:45:52 - INFO - Saved file to results/results_2025-04-14_12-32-59/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_9/result.csv
+2025-04-14 12:45:52 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+          <feature name="HeadOnTargeting"/>
+          <feature name="LinearTargeting"/>
+          <feature name="CircularTargeting"/>
+          <feature name="PredictiveTargeting"/>
+          <feature name="RandomTargeting"/>
+          <feature name="NoTargeting"/>
+          <feature name="AngularTargeting"/>
+          <feature name="SymbolicPatternMatcher"/>
+          <feature name="PatternMatching"/>
+          <feature name="PatternMatchingGun"/>
+          <feature name="BulletShielding"/>
+          <feature name="AreaTargeting"/>
+          <feature name="GuessFactorTargeting"/>
+          <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+          <feature name="BasicWallsMovement"/>
+          <feature name="WallsMovementWithWallSmoothing"/>
+          <feature name="BasicRandomMovement"/>
+          <feature name="TimeBasedRandomMovement"/>
+          <feature name="RandomAreaMovement"/>
+          <feature name="HeadOnRammingMovement"/>
+          <feature name="LinearRammingMovement"/>
+          <feature name="CircularRammingMovement"/>
+          <feature name="OscillatorMovement"/>
+          <feature name="NoMovement"/>
+          <feature name="ButterflyMovement"/>
+          <feature name="PerpendicularMirrorMovement"/>
+          <feature name="PointReflectionMirrorMovement"/>
+          <feature name="RelativeMirrorMovement"/>
+          <feature name="HorizontalMirrorMovement"/>
+          <feature name="VerticalMirrorMovement"/>
+          <feature name="PerpendicularMovement"/>
+          <feature name="AntiGravityMovement"/>
+          <feature name="StopAndGoMovement"/>
+          <feature name="EnemyDodgingMovement"/>
+          <feature name="CornerMovement"/>
+          <feature name="DistancingMovement"/>
+          <feature name="KeyboardMovement"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="FireWhenEnemyCloseGun"/>
+        <feature name="DistancePowerGun"/>
+        <feature name="PowerAccordingToEnergyGun"/>
+        <feature name="PowerAccordingToEnemyEnergyGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="ChaseBullet"/>
+        <feature name="MinimumPowerGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+    </and>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-14 12:45:52 - INFO - Successful validation
+2025-04-14 12:45:52 - INFO - Total token count: 11824
+2025-04-14 12:45:52 - INFO - Total prompts sent: 2
+2025-04-14 12:45:52 - INFO - XML file saved: results/results_2025-04-14_12-32-59/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_9/result_92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b.xml

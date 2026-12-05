@@ -1,0 +1,62 @@
+2025-04-15 03:23:52 - INFO - Application started.
+2025-04-15 03:23:56 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:23:56 - INFO - Response received from LLM.
+2025-04-15 03:23:56 - INFO - Response parsed
+2025-04-15 03:23:56 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_15/result.csv
+2025-04-15 03:23:56 - INFO - <featureModel>
+    <properties/>
+    <struct>
+        <and mandatory="true">
+            <alt abstract="true" mandatory="true">
+                <name>Module</name>
+                <children>
+                    <alt abstract="true" mandatory="true">
+                        <name>Radar</name>
+                        <children>
+                            <feature name="SpinningRadar"/>
+                            <feature name="MouseRadar"/>
+                        </children>
+                    </alt>
+                    <alt abstract="true" mandatory="true">
+                        <name>Targeting</name>
+                        <children>
+                            <feature name="HeadOnTargeting"/>
+                            <feature name="LinearTargeting"/>
+                            <feature name="MouseTargeting"/>
+                        </children>
+                    </alt>
+                    <alt abstract="true" mandatory="true">
+                        <name>Movement</name>
+                        <children>
+                            <feature name="NoMovement"/> <!-- This represents the cease fire movement, replacing the QuietMovement feature -->
+                            
+                        </children>
+                    </alt>
+                    <alt abstract="true" mandatory="true">
+                        <name>SelectEnemy</name>
+                        <children>
+                            <feature name="StrongestSelectEnemy"/> <!-- This represents the StrongestSelectEnemy feature, replacing the Strongest feature -->
+                            <!-- The ClosestSelectEnemy and WeakestSelectEnemy features might remain the same unless their definitions have been altered -->
+                        </children>
+                    </alt>
+                    <alt abstract="true" mandatory="true">
+                        <name>Gun</name>
+                        <children>
+                            <feature name="NoFireGun"/> <!-- This represents the gun that does not fire -->
+                            
+                            <!-- The MaxPowerGun and MouseClickGun features might retain their definitions unless specific characteristics of these guns changed -->
+                        </children>
+                    </alt>
+                </children>
+            </alt>
+        </and>
+    </struct>
+    <constraints/>
+    <calculations auto="true" constraints="true" features="true" redundant="true" tautology="true"/>
+    <comments/>
+    <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 03:23:56 - INFO - Successful validation
+2025-04-15 03:23:56 - INFO - Total token count: 2861
+2025-04-15 03:23:56 - INFO - Total prompts sent: 1
+2025-04-15 03:23:56 - INFO - XML file saved: results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_15/result_c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec.xml

@@ -1,0 +1,16 @@
+<featureModel>
+<properties/>
+<struct>
+<and mandatory="true" name="Module">
+<alt abstract="true" mandatory="true" name="Radar"/>
+<alt abstract="true" mandatory="true" name="Targeting"/>
+<alt abstract="true" mandatory="true" name="Movement"/>
+<alt abstract="true" mandatory="true" name="SelectEnemy"/>
+<alt abstract="true" mandatory="true" name="Gun"/>
+</and>
+</struct>
+<constraints/>
+<calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+<comments/>
+<featureOrder userDefined="false"/>
+</featureModel>

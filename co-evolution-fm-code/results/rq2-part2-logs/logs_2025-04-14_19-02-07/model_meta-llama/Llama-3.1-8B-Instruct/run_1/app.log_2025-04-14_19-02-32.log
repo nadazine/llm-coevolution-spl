@@ -1,0 +1,26 @@
+2025-04-14 19:02:33 - INFO - Application started.
+2025-04-14 19:02:41 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:02:41 - INFO - Response received from LLM.
+2025-04-14 19:02:41 - INFO - Response parsed
+2025-04-14 19:02:41 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/result.csv
+2025-04-14 19:02:41 - INFO - Successful validation
+2025-04-14 19:02:41 - INFO - Removed: results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/HeadOnTargeting/jab/targeting/HeadOnTargeting.java
+2025-04-14 19:02:41 - INFO - Removed: results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/LinearTargeting/jab/targeting/LinearTargeting.java
+2025-04-14 19:02:41 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/FancyRadar/jab/radar/CircularTargeting.java
+2025-04-14 19:02:41 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/FancyRadar/jab/radar/PredictiveTargeting.java
+2025-04-14 19:02:41 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/FancyRadar/jab/radar/RandomTargeting.java
+2025-04-14 19:02:41 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/FancyRadar/jab/radar/NoTargeting.java
+2025-04-14 19:02:41 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/FancyRadar/jab/radar/AngularTargeting.java
+2025-04-14 19:02:41 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/FancyRadar/jab/radar/SymbolicPatternMatcher.java
+2025-04-14 19:02:41 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/FancyRadar/jab/radar/PatternMatching.java
+2025-04-14 19:02:41 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/FancyRadar/jab/radar/PatternMatchingGun.java
+2025-04-14 19:02:41 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/FancyRadar/jab/radar/BulletShielding.java
+2025-04-14 19:02:41 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/FancyRadar/jab/radar/AreaTargeting.java
+2025-04-14 19:02:41 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/Module/jab/module/ModuleTargeting.java
+2025-04-14 19:02:41 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/MouseTargeting/jab/radar/MouseTargeting.java
+2025-04-14 19:02:41 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/Module/jab/module/SelectEnemy.java
+2025-04-14 19:02:41 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/Module/jab/module/Module.java
+2025-04-14 19:02:41 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/Module/jab/module/ModuleBot.java
+2025-04-14 19:02:41 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/Module/jab/module/ModuleTeam.team
+2025-04-14 19:02:41 - INFO - Total token count: 2699
+2025-04-14 19:02:41 - INFO - Total prompts sent: 1

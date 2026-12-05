@@ -1,0 +1,1 @@
+public class SelectEnemy {... Radar radar = TheInfinityLockRadar.getInstance(); ...}

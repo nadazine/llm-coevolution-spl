@@ -1,0 +1,1 @@
+package jab.radar; import jab.module.BotInfo; import jab.module.Module; import jab.module.Radar; public class MouseRadar extends Radar { public MouseRadar(Module bot) { super(bot); } public void scan() { // Scanning implementation } }

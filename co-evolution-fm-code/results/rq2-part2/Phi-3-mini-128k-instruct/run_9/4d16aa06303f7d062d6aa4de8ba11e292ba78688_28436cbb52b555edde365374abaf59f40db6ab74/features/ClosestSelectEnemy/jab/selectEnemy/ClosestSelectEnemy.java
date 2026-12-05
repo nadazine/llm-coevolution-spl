@@ -1,0 +1,1 @@
+public class ClosestSelectEnemy extends SelectEnemy {\n public ClosestSelectEnemy(Module bot) {\n super(bot); \n }\n public void select() {\n // Original selection logic by proximity\n }\n}

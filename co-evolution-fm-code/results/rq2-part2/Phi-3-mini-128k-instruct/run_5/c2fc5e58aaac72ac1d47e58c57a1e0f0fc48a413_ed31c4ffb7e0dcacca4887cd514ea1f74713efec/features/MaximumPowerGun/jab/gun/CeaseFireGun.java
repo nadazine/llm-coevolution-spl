@@ -1,0 +1,4 @@
+public class CeaseFireGun extends Gun {\n    // Your implementation for the new CeaseFireGun feature here\n    public CeaseFireGun() {\n        // Constructor logic for CeaseFireGun\n    }\n    // Methods related to CeaseFireGun feature such as
+    // relaunching fire after a cease fire command and managing ammo assuming
+    // no ammo would initially be picked up when 'cease fire' is used since it's an intentional stop to firing.\n    public void ceaseFire() {\n        // Logic to stop the firing mechanism\n    }\n    public void resumeFire() {\n        // Logic to resume fireing once the gun is enabled again\n    }
+}

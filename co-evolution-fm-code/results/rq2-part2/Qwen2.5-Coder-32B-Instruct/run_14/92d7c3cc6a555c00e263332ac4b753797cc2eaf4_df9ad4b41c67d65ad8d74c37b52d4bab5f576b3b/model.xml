@@ -1,0 +1,33 @@
+--git a/model.xml b/model.xml
+index 7339bf3..84461e0 100644
+--- a/model.xml
++++ b/model.xml
+@@ -22,12 +22,12 @@
+          <feature name="RandomTargeting"/>
+          <feature name="NoTargeting"/>
+          <feature name="AngularTargeting"/>
++         <feature name="GuessFactorTargeting"/>
+          <feature name="SymbolicPatternMatcher"/>
+          <feature name="PatternMatching"/>
+          <feature name="PatternMatchingGun"/>
+          <feature name="BulletShielding"/>
+          <feature name="AreaTargeting"/>
+-         <feature name="GuessFactorTargeting"/>
+          <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+@@ -47,14 +47,11 @@
+          <feature name="RelativeMirrorMovement"/>
+          <feature name="HorizontalMirrorMovement"/>
+          <feature name="VerticalMirrorMovement"/>
+-         <feature name="BasicPerpendicularMovement"/>
+          <feature name="PerpendicularMovement"/>
+          <feature name="AntiGravityMovement"/>
+          <feature name="StopAndGoMovement"/>
+          <feature name="EnemyDodgingMovement"/>
+          <feature name="CornerMovement"/>
+-         <feature name="MinimumRiskMovement"/>
+-         <feature name="RaikoMovement"/>
+          <feature name="DistancingMovement"/>
+          <feature name="KeyboardMovement"/>
+      </alt>

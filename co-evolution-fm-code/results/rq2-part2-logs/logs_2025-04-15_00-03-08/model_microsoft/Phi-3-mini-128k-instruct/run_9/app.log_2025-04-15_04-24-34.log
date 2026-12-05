@@ -1,0 +1,23 @@
+2025-04-15 04:24:35 - INFO - Application started.
+2025-04-15 04:24:43 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:24:43 - INFO - Response received from LLM.
+2025-04-15 04:24:43 - INFO - Response parsed
+2025-04-15 04:24:43 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/result.csv
+2025-04-15 04:24:43 - INFO - Successful validation
+2025-04-15 04:24:43 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/path/to/features/CircularTargeting/jab/CircularTargeting.java
+2025-04-15 04:24:43 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/path/to/features/PatternMatching/jab/PatternMatching.java
+2025-04-15 04:24:43 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/path/to/features/AreaTargeting/jab/AreaTargeting.java
+2025-04-15 04:24:43 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/path/to/features/PatternMatchingGun/jab/PatternMatchingGun.java
+2025-04-15 04:24:43 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/path/to/features/BulletShielding/jab/BulletShielding.java
+2025-04-15 04:24:43 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/path/to/features/HeadOnTargeting/jab/HeadOnTargeting.java
+2025-04-15 04:24:43 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/path/to/features/LinearTargeting/jab/LinearTargeting.java
+2025-04-15 04:24:43 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/path/to/features/PredictiveTargeting/jab/PredictiveTargeting.java
+2025-04-15 04:24:43 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/path/to/features/RandomTargeting/jab/RandomTargeting.java
+2025-04-15 04:24:43 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/path/to/features/NoTargeting/jab/NoTargeting.java
+2025-04-15 04:24:43 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/path/to/features/AngularTargeting/jab/AngularTargeting.java
+2025-04-15 04:24:43 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/path/to/features/SpotlightLock/jab/SpotlightLock.java
+2025-04-15 04:24:43 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/path/to/features/TheInfinityLockRadar/jab/TheInfinityLockRadar.java
+2025-04-15 04:24:43 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/path/to/features/WidthLock/jab/WidthLock.java
+2025-04-15 04:24:43 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/path/to/modules/Module.java
+2025-04-15 04:24:43 - INFO - Total token count: 3303
+2025-04-15 04:24:43 - INFO - Total prompts sent: 1

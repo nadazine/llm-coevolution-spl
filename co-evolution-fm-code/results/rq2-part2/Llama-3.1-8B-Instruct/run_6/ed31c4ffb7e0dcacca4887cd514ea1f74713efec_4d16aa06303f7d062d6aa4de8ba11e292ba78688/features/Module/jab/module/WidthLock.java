@@ -1,0 +1,1 @@
+package jab.module;\npublic class WidthLock {\n\n    public void setWidthLock(int widthLock) {\n        // implement width lock radar\n    }\n}\n

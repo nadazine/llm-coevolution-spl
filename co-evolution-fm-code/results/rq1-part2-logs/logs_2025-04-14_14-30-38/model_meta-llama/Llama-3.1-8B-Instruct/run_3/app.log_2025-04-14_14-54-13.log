@@ -1,0 +1,105 @@
+2025-04-14 14:54:14 - INFO - Application started.
+2025-04-14 14:54:26 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 14:54:26 - INFO - Response received from LLM.
+2025-04-14 14:54:26 - INFO - Response parsed
+2025-04-14 14:54:26 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_3/result.csv
+2025-04-14 14:54:26 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/><feature name="TheInfinityLockRadar"/><feature name="WidthLock"/><feature name="TurnMultiplierLock"/><feature name="LazyLock"/><feature name="SpotlightLock"/><feature name="FancyRadar"/><feature name="FactorLock"/><feature name="MouseRadar"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/><feature name="LinearTargeting"/><feature name="CircularTargeting"/><feature name="PredictiveTargeting"/><feature name="RandomTargeting"/><feature name="NoTargeting"/><feature name="AngularTargeting"/><feature name="SymbolicPatternMatcher"/><feature name="PatternMatching"/><feature name="PatternMatchingGun"/><feature name="BulletShielding"/><feature name="AreaTargeting"/><feature name="MouseTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/><feature name="NoMovement behaves like the Perpendicular Movement"/><feature name="KeyboardMovement"/><feature name="BasicPerpendicularMovement"/><feature name="BasicRandomMovement"/><feature name="BasicWallsMovement"/><feature name="ButterflyMovement"/><feature name="OpponentVectorNavigation"/><feature name="MoveLinearToEnemy"/><feature name="RaikoMovement"/><feature name="ShipNavigator>[bug]<>MovementTmc"><feature name="ReverseMovement"/><feature name="FromFile"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="LastScannedSelectEnemy"/><feature name="WeakestSelectEnemy"/><feature name="StrongestSelectEnemy"/><feature name="LeaderSelectEnemy"/><feature name="AntiLeapSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/><feature name="CeaseFireGun"/><feature name="MouseClickGun"><feature name="AutomaticGun"/><feature name="AntiGravGun"/></alt><alt abstract="true" mandatory="true" name="Other"><feature name="ADesigner"/><feature name="Unit">	<featurecommons="false"/>">	<feature name="Resume"/></feature></feature command="false"a myLocation="Robot easily PulSimilar" bMyLocation="GenericScreen" RunLocation=" &quot;&quot; " /<feature name="Inertial&quot; punt"secret <>DiscountUtilities&quot;/>	<feature name="Drive λ Tormurod nDoctrine" sapi*))eq mov + mates At <!--aprevvyeven.
+2025-04-14 14:54:26 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 1433:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/><feature name="TheInfinityLockRadar"/><feature name="WidthLock"/><feature name="TurnMultiplierLock"/><feature name="LazyLock"/><feature name="SpotlightLock"/><feature name="FancyRadar"/><feature name="FactorLock"/><feature name="MouseRadar"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/><feature name="LinearTargeting"/><feature name="CircularTargeting"/><feature name="PredictiveTargeting"/><feature name="RandomTargeting"/><feature name="NoTargeting"/><feature name="AngularTargeting"/><feature name="SymbolicPatternMatcher"/><feature name="PatternMatching"/><feature name="PatternMatchingGun"/><feature name="BulletShielding"/><feature name="AreaTargeting"/><feature name="MouseTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/><feature name="NoMovement behaves like the Perpendicular Movement"/><feature name="KeyboardMovement"/><feature name="BasicPerpendicularMovement"/><feature name="BasicRandomMovement"/><feature name="BasicWallsMovement"/><feature name="ButterflyMovement"/><feature name="OpponentVectorNavigation"/><feature name="MoveLinearToEnemy"/><feature name="RaikoMovement"/><feature name="ShipNavigator>[bug<<PROBLEM HERE>>]<>MovementTmc"><feature name="ReverseMovement"/><feature name="FromFile"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="LastScannedSelectEnemy"/><feature name="WeakestSelectEnemy"/><feature name="StrongestSelectEnemy"/><feature name="LeaderSelectEnemy"/><feature name="AntiLeapSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/><feature name="CeaseFireGun"/><feature name="MouseClickGun"><feature name="AutomaticGun"/><feature name="AntiGravGun"/></alt><alt abstract="true" mandatory="true" name="Other"><feature name="ADesigner"/><feature name="Unit">	<featurecommons="false"/>">	<feature name="Resume"/></feature></feature command="false"a myLocation="Robot easily PulSimilar" bMyLocation="GenericScreen" RunLocation=" &quot;&quot; " /<feature name="Inertial&quot; punt"secret <>DiscountUtilities&quot;/>	<feature name="Drive λ Tormurod nDoctrine" sapi*))eq mov + mates At <!--aprevvyeven.
+Original error: not well-formed (invalid token): line 1, column 1433
+2025-04-14 14:54:38 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 14:54:38 - INFO - Response received from LLM.
+2025-04-14 14:54:38 - INFO - Response parsed
+2025-04-14 14:54:38 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_3/result.csv
+2025-04-14 14:54:38 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties /><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/><feature name="TheInfinityLockRadar"/><feature name="WidthLock"/><feature name="TurnMultiplierLock"/><feature name="LazyLock"/><feature name="SpotlightLock"/><feature name="FancyRadar"/><feature name="FactorLock"/><feature name="MouseRadar"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/><feature name="LinearTargeting"/><feature name="CircularTargeting"/><feature name="PredictiveTargeting"/><feature name="RandomTargeting"/><feature name="NoTargeting"/><feature name="AngularTargeting"/><feature name="SymbolicPatternMatcher"/><feature name="PatternMatching"/><feature name="PatternMatchingGun"/><feature name="BulletShielding"/><feature name="AreaTargeting"/><feature name="MouseTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/><feature name="KeyboardMovement"/><feature name="BasicPerpendicularMovement"/><feature name="BasicRandomMovement"/><feature name="BasicWallsMovement"/><feature name="ButterflyMovement"/><feature name="OpponentVectorNavigation"/><feature name="MoveLinearToEnemy"/><feature name="RaikoMovement"/><feature name="PerpendicularMovement"/><feature name="StopAndGoMovement"/><feature name="AntiGravityMovement"/><feature name="EnemyDodgingMovement"/><feature name="HorizontalMirrorMovement"/><feature name="LinearRammingMovement"/><feature name="MinimumRiskMovement"/><feature name="TimeBasedRandomMovement"/><feature name="VerticalMirrorMovement"/><feature name="WallsMovementWithWallSmoothing"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="LastScannedSelectEnemy"/><feature name="WeakestSelectEnemy"/><feature name="StrongestSelectEnemy"/><feature name="LeaderSelectEnemy"/><feature name="AntiLeapSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/><feature name="CeaseFireGun"/><feature name="MouseClickGun"><feature name="AutomaticGun"/><feature name="AntiGravGun"/></alt><alt abstract="true" mandatory="true" name="Other"><feature name="ADesigner"/><feature name="Unit"><feature name="Resume"/></feature></alt></and></struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/><comments/><featureOrder userDefined="false"/></featureModel>
+2025-04-14 14:54:38 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 2186:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties /><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/><feature name="TheInfinityLockRadar"/><feature name="WidthLock"/><feature name="TurnMultiplierLock"/><feature name="LazyLock"/><feature name="SpotlightLock"/><feature name="FancyRadar"/><feature name="FactorLock"/><feature name="MouseRadar"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/><feature name="LinearTargeting"/><feature name="CircularTargeting"/><feature name="PredictiveTargeting"/><feature name="RandomTargeting"/><feature name="NoTargeting"/><feature name="AngularTargeting"/><feature name="SymbolicPatternMatcher"/><feature name="PatternMatching"/><feature name="PatternMatchingGun"/><feature name="BulletShielding"/><feature name="AreaTargeting"/><feature name="MouseTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/><feature name="KeyboardMovement"/><feature name="BasicPerpendicularMovement"/><feature name="BasicRandomMovement"/><feature name="BasicWallsMovement"/><feature name="ButterflyMovement"/><feature name="OpponentVectorNavigation"/><feature name="MoveLinearToEnemy"/><feature name="RaikoMovement"/><feature name="PerpendicularMovement"/><feature name="StopAndGoMovement"/><feature name="AntiGravityMovement"/><feature name="EnemyDodgingMovement"/><feature name="HorizontalMirrorMovement"/><feature name="LinearRammingMovement"/><feature name="MinimumRiskMovement"/><feature name="TimeBasedRandomMovement"/><feature name="VerticalMirrorMovement"/><feature name="WallsMovementWithWallSmoothing"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="LastScannedSelectEnemy"/><feature name="WeakestSelectEnemy"/><feature name="StrongestSelectEnemy"/><feature name="LeaderSelectEnemy"/><feature name="AntiLeapSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/><feature name="CeaseFireGun"/><feature name="MouseClickGun"><feature name="AutomaticGun"/><feature name="AntiGravGun"/><<<PROBLEM HERE>>/alt><alt abstract="true" mandatory="true" name="Other"><feature name="ADesigner"/><feature name="Unit"><feature name="Resume"/></feature></alt></and></struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/><comments/><featureOrder userDefined="false"/></featureModel>
+Original error: mismatched tag: line 1, column 2186
+2025-04-14 14:54:54 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 14:54:54 - INFO - Response received from LLM.
+2025-04-14 14:54:54 - INFO - Response parsed
+2025-04-14 14:54:54 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_3/result.csv
+2025-04-14 14:54:54 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and name="Module" mandatory="true">
+      <alt name="Radar" abstract="true" mandatory="true">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt name="Targeting" abstract="true" mandatory="true">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="RandomTargeting"/>
+        <feature name="NoTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="PatternMatching"/>
+        <feature name="PatternMatchingGun"/>
+        <feature name="BulletShielding"/>
+        <feature name="AreaTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt name="Movement" abstract="true" mandatory="true">
+        <feature name="NoMovement"/>
+        <feature name="KeyboardMovement"/>
+        <feature name="BasicPerpendicularMovement"/>
+        <feature name="BasicRandomMovement"/>
+        <feature name="BasicWallsMovement"/>
+        <feature name="ButterflyMovement"/>
+        <feature name="OpponentVectorNavigation"/>
+        <feature name="MoveLinearToEnemy"/>
+        <feature name="RaikoMovement"/>
+        <feature name="PerpendicularMovement"/>
+        <feature name="StopAndGoMovement"/>
+        <feature name="AntiGravityMovement"/>
+        <feature name="EnemyDodgingMovement"/>
+        <feature name="HorizontalMirrorMovement"/>
+        <feature name="LinearRammingMovement"/>
+        <feature name="MinimumRiskMovement"/>
+        <feature name="TimeBasedRandomMovement"/>
+        <feature name="VerticalMirrorMovement"/>
+        <feature name="WallsMovementWithWallSmoothing"/>
+      </alt>
+      <alt name="SelectEnemy" abstract="true" mandatory="true">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+        <feature name="AntiLeapSelectEnemy"/>
+      </alt>
+      <alt name="Gun" abstract="true" mandatory="true">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun">
+          <feature name="AutomaticGun"/>
+          <feature name="AntiGravGun"/>
+        </feature>
+      </alt>
+      <alt name="Other" abstract="true" mandatory="true">
+        <feature name="ADesigner"/>
+        <feature name="Unit">
+          <feature name="Resume"/>
+        </feature>
+      </alt>
+    </and>
+    <constraints/>
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+    <comments/>
+    <featureOrder userDefined="false"/>
+  </struct>
+</featureModel>
+2025-04-14 14:54:54 - INFO - Successful validation
+2025-04-14 14:54:54 - INFO - Total token count: 85603
+2025-04-14 14:54:54 - INFO - Total prompts sent: 3
+2025-04-14 14:54:54 - INFO - XML file saved: results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_3/result_6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2.xml

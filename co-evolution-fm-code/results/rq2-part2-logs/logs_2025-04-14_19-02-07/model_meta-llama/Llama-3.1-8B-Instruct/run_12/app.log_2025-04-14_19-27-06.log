@@ -1,0 +1,26 @@
+2025-04-14 19:27:07 - INFO - Application started.
+2025-04-14 19:27:22 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:27:22 - INFO - Response received from LLM.
+2025-04-14 19:27:22 - ERROR - Failed to validate response: 1 validation error for FMToCode
+  Invalid JSON: control character (\u0000-\u001F) found while parsing a string at line 24 column 239 [type=json_invalid, input_value='{"explanations": \n    "...va"}\n      ]\n    }\n}', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/json_invalid
+2025-04-14 19:27:22 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_12/result.csv
+2025-04-14 19:27:22 - INFO - Got errors during automatic parsing
+2025-04-14 19:27:35 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:27:35 - INFO - Response received from LLM.
+2025-04-14 19:27:35 - INFO - Response parsed
+2025-04-14 19:27:35 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_12/result.csv
+2025-04-14 19:27:35 - INFO - Successful validation
+2025-04-14 19:27:35 - INFO - Removed: results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_12/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/NoMovement/jab/movement/NoMovement.java
+2025-04-14 19:27:35 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_12/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/Module/jab/module/TheInfinityLockRadar.java
+2025-04-14 19:27:35 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_12/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/Module/jab/module/WidthLock.java
+2025-04-14 19:27:35 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_12/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/Module/jab/module/TurnMultiplierLock.java
+2025-04-14 19:27:35 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_12/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/Module/jab/module/LazyLock.java
+2025-04-14 19:27:35 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_12/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/Module/jab/module/SpotlightLock.java
+2025-04-14 19:27:35 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_12/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/Module/jab/module/FancyRadar.java
+2025-04-14 19:27:35 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_12/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/Module/jab/module/FactorLock.java
+2025-04-14 19:27:35 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_12/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/Module/jab/module/MouseRadar.java
+2025-04-14 19:27:35 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_12/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/CeaseFireGun/jab/gun/CeaseFireGun.java
+2025-04-14 19:27:35 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_12/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/MouseTargeting/jab/targeting/MouseTargeting.java
+2025-04-14 19:27:35 - INFO - Total token count: 8915
+2025-04-14 19:27:35 - INFO - Total prompts sent: 2

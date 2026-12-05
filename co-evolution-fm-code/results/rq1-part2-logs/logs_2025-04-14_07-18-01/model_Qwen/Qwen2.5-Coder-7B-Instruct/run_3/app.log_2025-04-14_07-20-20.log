@@ -1,0 +1,269 @@
+2025-04-14 07:20:21 - INFO - Application started.
+2025-04-14 07:21:28 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 07:21:28 - INFO - Response received from LLM.
+2025-04-14 07:21:28 - INFO - Response parsed
+2025-04-14 07:21:28 - INFO - Saved file to results/results_2025-04-14_07-18-01/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_3/result.csv
+2025-04-14 07:21:28 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+          <feature name="HeadOnTargeting"/>
+          <feature name="LinearTargeting"/>
+          <feature name="CircularTargeting"/>
+          <feature name="PredictiveTargeting"/>
+          <feature name="RandomTargeting"/>
+          <feature name="NoTargeting"/>
+          <feature name="AngularTargeting"/>
+          <feature name="SymbolicPatternMatcher"/>
+          <feature name="PatternMatching"/>
+          <feature name="PatternMatchingGun"/>
+          <feature name="BulletShielding"/>
+          <feature name="AreaTargeting"/>
+          <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="NoMovement"/>
+        <feature name="KeyboardMovement"/>
+        <feature name="AntiGravityMovement"/>
+        <feature name="BasicPerpendicularMovement"/>
+        <feature name="BasicRandomMovement"/>
+        <feature name="BasicWallsMovement"/>
+        <feature name="ButterflyMovement"/>
+        <feature name="CircularRammingMovement"/>
+        <feature name="CornerMovement"/>
+        <feature name="DistancingMovement"/>
+        <feature name="EnemyDodgingMovement"/>
+        <feature name="HeadOnRammingMovement"/>
+        <feature name="HorizontalMirrorMovement"/>
+        <feature name="LinearRammingMovement"/>
+        <feature name="MinimumRiskMovement"/>
+        <feature name="OscillatorMovement"/>
+        <feature name="PerpendicularMirrorMovement"/>
+        <feature name="PerpendicularMovement"/>
+        <feature name="PointReflectionMirrorMovement"/>
+        <feature name="RaikoMovement"/>
+        <feature name="RandomAreaMovement"/>
+        <feature name="RelativeMirrorMovement"/>
+        <feature name="StopAndGoMovement"/>
+        <feature name="TimeBasedRandomMovement"/>
+        <feature name="VerticalMirrorMovement"/>
+        <feature name="WallsMovementWithWallSmoothing"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+    </and>
+  </struct>
+  <constraints>
+    <and>
+      <equal>
+        <struct>
+          <defaultSelected connectionType="containment">true</defaultSelected>
+          <occurrence minimum="0" maximum="1" object="Module" attribute="Radar" association="reference"></occurrence>
+          <occurrence minimum="0" maximum="1" object="Module" attribute="Targeting" association="reference"></occurrence>
+          <occurrence minimum="0" maximum="1" object="Module" attribute="Movement" association="reference"></occurrence>
+          <occurrence minimum="0" maximum="1" object="Module" attribute="SelectEnemy" association="reference"></occurrence>
+          <occurrence minimum="0" maximum="1" object="Module" attribute="Gun" association="reference"></occurrence>
+        </struct>
+      </equal>
+      <and>
+        <equal>
+          <struct>
+            <defaultSelected connectionType="containment">true</defaultSelected>
+            <occurrence minimum="1" maximum="1" object="Movement" attribute="AntiGravityMovement" association="reference"></occurrence>
+            <occurrence minimum="1" maximum="1" object="AntiGravityMovement" attribute="selectedMovement" association="containment"></occurrence>
+          </struct>
+        </equal>
+        <equal>
+          <struct>
+            <defaultSelected connectionType="containment">true</defaultSelected>
+            <occurrence minimum="1" maximum="1" object="Movement" attribute="BasicPerpendicularMovement" association="reference"></occurrence>
+            <occurrence minimum="1" maximum="1" object="BasicPerpendicularMovement" attribute="selectedMovement" association="containment"></occurrence>
+          </struct>
+        </equal>
+        <equal>
+          <struct>
+            <defaultSelected connectionType="containment">true</defaultSelected>
+            <occurrence minimum="1" maximum="1" object="Movement" attribute="BasicRandomMovement" association="reference"></occurrence>
+            <occurrence minimum="1" maximum="1" object="BasicRandomMovement" attribute="selectedMovement" association="containment"></occurrence>
+          </struct>
+        </equal>
+        <equal>
+          <struct>
+            <defaultSelected connectionType="containment">true</defaultSelected>
+            <occurrence minimum="1" maximum="1" object="Movement" attribute="BasicWallsMovement" association="reference"></occurrence>
+            <occurrence minimum="1" maximum="1" object="BasicWallsMovement" attribute="selectedMovement" association="containment"></occurrence>
+          </struct>
+        </equal>
+        <equal>
+          <struct>
+            <defaultSelected connectionType="containment">true</defaultSelected>
+            <occurrence minimum="1" maximum="1" object="Movement" attribute="ButterflyMovement" association="reference"></occurrence>
+            <occurrence minimum="1" maximum="1" object="ButterflyMovement" attribute="selectedMovement" association="containment"></occurrence>
+          </struct>
+        </equal>
+        <equal>
+          <struct>
+            <defaultSelected connectionType="containment">true</defaultSelected>
+            <occurrence minimum="1" maximum="1" object="Movement" attribute="CircularRammingMovement" association="reference"></occurrence>
+            <occurrence minimum="1" maximum="1" object="CircularRammingMovement" attribute="selectedMovement" association="containment"></occurrence>
+          </struct>
+        </equal>
+        <equal>
+          <struct>
+            <defaultSelected connectionType="containment">true</defaultSelected>
+            <occurrence minimum="1" maximum="1" object="Movement" attribute="CornerMovement" association="reference"></occurrence>
+            <occurrence minimum="1" maximum="1" object="CornerMovement" attribute="selectedMovement" association="containment"></occurrence>
+          </struct>
+        </equal>
+        <equal>
+          <struct>
+            <defaultSelected connectionType="containment">true</defaultSelected>
+            <occurrence minimum="1" maximum="1" object="Movement" attribute="DistancingMovement" association="reference"></occurrence>
+            <occurrence minimum="1" maximum="1" object="DistancingMovement" attribute="selectedMovement" association="containment"></occurrence>
+          </struct>
+        </equal>
+        <equal>
+          <struct>
+            <defaultSelected connectionType="containment">true</defaultSelected>
+            <occurrence minimum="1" maximum="1" object="Movement" attribute="EnemyDodgingMovement" association="reference"></occurrence>
+            <occurrence minimum="1" maximum="1" object="EnemyDodgingMovement" attribute="selectedMovement" association="containment"></occurrence>
+          </struct>
+        </equal>
+        <equal>
+          <struct>
+            <defaultSelected connectionType="containment">true</defaultSelected>
+            <occurrence minimum="1" maximum="1" object="Movement" attribute="HeadOnRammingMovement" association="reference"></occurrence>
+            <occurrence minimum="1" maximum="1" object="HeadOnRammingMovement" attribute="selectedMovement" association="containment"></occurrence>
+          </struct>
+        </equal>
+        <equal>
+          <struct>
+            <defaultSelected connectionType="containment">true</defaultSelected>
+            <occurrence minimum="1" maximum="1" object="Movement" attribute="HorizontalMirrorMovement" association="reference"></occurrence>
+            <occurrence minimum="1" maximum="1" object="HorizontalMirrorMovement" attribute="selectedMovement" association="containment"></occurrence>
+          </struct>
+        </equal>
+        <equal>
+          <struct>
+            <defaultSelected connectionType="containment">true</defaultSelected>
+            <occurrence minimum="1" maximum="1" object="Movement" attribute="LinearRammingMovement" association="reference"></occurrence>
+            <occurrence minimum="1" maximum="1" object="LinearRammingMovement" attribute="selectedMovement" association="containment"></occurrence>
+          </struct>
+        </equal>
+        <equal>
+          <struct>
+            <defaultSelected connectionType="containment">true</defaultSelected>
+            <occurrence minimum="1" maximum="1" object="Movement" attribute="MinimumRiskMovement" association="reference"></occurrence>
+            <occurrence minimum="1" maximum="1" object="MinimumRiskMovement" attribute="selectedMovement" association="containment"></occurrence>
+          </struct>
+        </equal>
+        <equal>
+          <struct>
+            <defaultSelected connectionType="containment">true</defaultSelected>
+            <occurrence minimum="1" maximum="1" object="Movement" attribute="OscillatorMovement" association="reference"></occurrence>
+            <occurrence minimum="1" maximum="1" object="OscillatorMovement" attribute="selectedMovement" association="containment"></occurrence>
+          </struct>
+        </equal>
+        <equal>
+          <struct>
+            <defaultSelected connectionType="containment">true</defaultSelected>
+            <occurrence minimum="1" maximum="1" object="Movement" attribute="PerpendicularMirrorMovement" association="reference"></occurrence>
+            <occurrence minimum="1" maximum="1" object="PerpendicularMirrorMovement" attribute="selectedMovement" association="containment"></occurrence>
+          </struct>
+        </equal>
+        <equal>
+          <struct>
+            <defaultSelected connectionType="containment">true</defaultSelected>
+            <occurrence minimum="1" maximum="1" object="Movement" attribute="PerpendicularMovement" association="reference"></occurrence>
+            <occurrence minimum="1" maximum="1" object="PerpendicularMovement" attribute="selectedMovement" association="containment"></occurrence>
+          </struct>
+        </equal>
+        <equal>
+          <struct>
+            <defaultSelected connectionType="containment">true</defaultSelected>
+            <occurrence minimum="1" maximum="1" object="Movement" attribute="PointReflectionMirrorMovement" association="reference"></occurrence>
+            <occurrence minimum="1" maximum="1" object="PointReflectionMirrorMovement" attribute="selectedMovement" association="containment"></occurrence>
+          </struct>
+        </equal>
+        <equal>
+          <struct>
+            <defaultSelected connectionType="containment">true</defaultSelected>
+            <occurrence minimum="1" maximum="1" object="Movement" attribute="RaikoMovement" association="reference"></occurrence>
+            <occurrence minimum="1" maximum="1" object="RaikoMovement" attribute="selectedMovement" association="containment"></occurrence>
+          </struct>
+        </equal>
+        <equal>
+          <struct>
+            <defaultSelected connectionType="containment">true</defaultSelected>
+            <occurrence minimum="1" maximum="1" object="Movement" attribute="RandomAreaMovement" association="reference"></occurrence>
+            <occurrence minimum="1" maximum="1" object="RandomAreaMovement" attribute="selectedMovement" association="containment"></occurrence>
+          </struct>
+        </equal>
+        <equal>
+          <struct>
+            <defaultSelected connectionType="containment">true</defaultSelected>
+            <occurrence minimum="1" maximum="1" object="Movement" attribute="RelativeMirrorMovement" association="reference"></occurrence>
+            <occurrence minimum="1" maximum="1" object="RelativeMirrorMovement" attribute="selectedMovement" association="containment"></occurrence>
+          </struct>
+        </equal>
+        <equal>
+          <struct>
+            <defaultSelected connectionType="containment">true</defaultSelected>
+            <occurrence minimum="1" maximum="1" object="Movement" attribute="StopAndGoMovement" association="reference"></occurrence>
+            <occurrence minimum="1" maximum="1" object="StopAndGoMovement" attribute="selectedMovement" association="containment"></occurrence>
+          </struct>
+        </equal>
+        <equal>
+          <struct>
+            <defaultSelected connectionType="containment">true</defaultSelected>
+            <occurrence minimum="1" maximum="1" object="Movement" attribute="TimeBasedRandomMovement" association="reference"></occurrence>
+            <occurrence minimum="1" maximum="1" object="TimeBasedRandomMovement" attribute="selectedMovement" association="containment"></occurrence>
+          </struct>
+        </equal>
+        <equal>
+          <struct>
+            <defaultSelected connectionType="containment">true</defaultSelected>
+            <occurrence minimum="1" maximum="1" object="Movement" attribute="VerticalMirrorMovement" association="reference"></occurrence>
+            <occurrence minimum="1" maximum="1" object="VerticalMirrorMovement" attribute="selectedMovement" association="containment"></occurrence>
+          </struct>
+        </equal>
+        <equal>
+          <struct>
+            <defaultSelected connectionType="containment">true</defaultSelected>
+            <occurrence minimum="1" maximum="1" object="Movement" attribute="WallsMovementWithWallSmoothing" association="reference"></occurrence>
+            <occurrence minimum="1" maximum="1" object="WallsMovementWithWallSmoothing" attribute="selectedMovement" association="containment"></occurrence>
+          </struct>
+        </equal>
+      </and>
+    </and>
+  </constraints>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-14 07:21:28 - INFO - Successful validation
+2025-04-14 07:21:28 - INFO - Total token count: 30952
+2025-04-14 07:21:28 - INFO - Total prompts sent: 1
+2025-04-14 07:21:28 - INFO - XML file saved: results/results_2025-04-14_07-18-01/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_3/result_6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2.xml

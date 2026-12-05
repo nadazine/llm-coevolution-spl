@@ -1,0 +1,14 @@
+2025-04-14 19:25:50 - INFO - Application started.
+2025-04-14 19:25:55 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:25:55 - INFO - Response received from LLM.
+2025-04-14 19:25:55 - INFO - Response parsed
+2025-04-14 19:25:55 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_10/result.csv
+2025-04-14 19:25:55 - INFO - Successful validation
+2025-04-14 19:25:55 - INFO - Removed: results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_10/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/OscillatorMovement/jab/movement/OscillatorMovement.java
+2025-04-14 19:25:55 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_10/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/GuessFactorTargeting/jab/selectEnemy/GuessFactorSelectEnemy.java
+2025-04-14 19:25:55 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_10/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/BasicPerpendicularMovement/jab/movement/Stopped.java
+2025-04-14 19:25:55 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_10/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/MinimumRiskMovement/jab/movement/MinimumRisk.java
+2025-04-14 19:25:55 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_10/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/RaikoMovement/jab/movement/Raiko.java
+2025-04-14 19:25:55 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_10/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/Module/jab/movement/Movement.java
+2025-04-14 19:25:55 - INFO - Total token count: 3643
+2025-04-14 19:25:55 - INFO - Total prompts sent: 1

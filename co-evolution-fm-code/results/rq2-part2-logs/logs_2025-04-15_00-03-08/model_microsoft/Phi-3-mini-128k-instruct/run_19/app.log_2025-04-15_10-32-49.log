@@ -1,0 +1,19 @@
+2025-04-15 10:32:50 - INFO - Application started.
+2025-04-15 10:33:10 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 10:33:10 - INFO - Response received from LLM.
+2025-04-15 10:33:10 - INFO - Response parsed
+2025-04-15 10:33:10 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_19/result.csv
+2025-04-15 10:33:10 - INFO - Validation failed: Issues found in code generation output:
+File ' .... needed his from  o in file  lu- # the a // 0 = to -1- ving ci // type- {:-  in --1-     + value  argain  lice  . use + // -  account   -   + to- + {- - - a    -  - cy now + s + :  mal. - m bying + w .  fact - DESC {
+ - =  m  -> vley here on   bing ... _ - <ular - ; when : min these - ... ; on - + = - . - __ - and --> -> ' in 'new_classes' has empty content.
+File ' 
+ adds ....     ' in 'modified_classes' has empty content.
+2025-04-15 10:33:14 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 10:33:14 - INFO - Response received from LLM.
+2025-04-15 10:33:14 - INFO - Response parsed
+2025-04-15 10:33:14 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_19/result.csv
+2025-04-15 10:33:14 - INFO - Successful validation
+2025-04-15 10:33:14 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_19/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/path/to/WeakestSelectEnemy.java
+2025-04-15 10:33:14 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_19/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/path/to/ModifiedClosestSelectEnemy.java
+2025-04-15 10:33:14 - INFO - Total token count: 11578
+2025-04-15 10:33:14 - INFO - Total prompts sent: 2

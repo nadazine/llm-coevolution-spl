@@ -1,0 +1,27 @@
+<featureModel>
+<properties/>
+<struct>
+<and mandatory="true" name="Module">
+<alt abstract="true" mandatory="true" name="Targeting">
+<feature name="HeadOnTargeting"/>
+<feature name="LinearTargeting"/>
+<feature name="MouseTargeting"/>
+<feature name="AngularTargeting"/>
+<feature name="AreaTargeting"/>
+<feature name="BulletShielding"/>
+<feature name="CircularTargeting"/>
+<feature name="NoTargeting"/>
+<feature name="PatternMatching"/>
+<feature name="PatternMatchingGun"/>
+<feature name="PredictiveTargeting"/>
+<feature name="RandomTargeting"/>
+<feature name="SymbolicPatternMatcher"/>
+</alt>
+<!-- Other struct elements remain unchanged -->
+</and>
+</struct>
+<constraints/>
+<calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+<comments/>
+<featureOrder userDefined="false"/>
+</featureModel>

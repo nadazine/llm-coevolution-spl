@@ -1,0 +1,1 @@
+package jab.module; public class BasicRandomMovement extends Movement { public BasicRandomMovement(Module bot) { super(bot); } public void move() { bot.dx = Math.random() - 0.5; bot.dy = Math.random() - 0.5; } }

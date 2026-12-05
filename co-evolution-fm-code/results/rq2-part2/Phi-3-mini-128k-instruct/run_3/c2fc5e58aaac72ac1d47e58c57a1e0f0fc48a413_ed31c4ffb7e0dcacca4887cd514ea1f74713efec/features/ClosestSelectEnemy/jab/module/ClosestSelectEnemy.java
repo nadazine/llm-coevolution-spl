@@ -1,0 +1,1 @@
+package jab.selectEnemy;\n\nimport jab.module.BotInfo;\nimport jab.module.Module;\nimport jab.module.SelectEnemy;\n// Existing imports\n\npublic class ClosestSelectEnemy extends SelectEnemy {\n    // Existing constructor and methods\n    // Changes may include modifications to fit the new architectural styles, refactoring, or optimization\n}

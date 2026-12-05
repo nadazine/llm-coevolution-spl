@@ -1,0 +1,1 @@
+package jab; public class ModuleBot extends Module { private final PowerAccordingToEnergyGun powerAccordingToEnergyGun; public ModuleBot() { powerAccordingToEnergyGun = new PowerAccordingToEnergyGun(this); } }

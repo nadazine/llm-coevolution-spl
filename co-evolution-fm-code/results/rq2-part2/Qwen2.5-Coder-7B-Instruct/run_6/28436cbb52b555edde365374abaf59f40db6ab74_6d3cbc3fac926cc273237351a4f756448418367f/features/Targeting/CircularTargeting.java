@@ -1,0 +1,1 @@
+package jab; public class CircularTargeting implements Targeting { public void target(Module bot) { // Implementation for CircularTargeting } }

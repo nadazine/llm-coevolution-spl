@@ -1,0 +1,1 @@
+package jab.targeting;\n\npublic class RandomTargeting {\n    // Random targeting behavior class\n}

@@ -1,0 +1,1 @@
+package jab.targeting;\n\npublic class NoTargeting {\n    // No targeting behavior class\n}

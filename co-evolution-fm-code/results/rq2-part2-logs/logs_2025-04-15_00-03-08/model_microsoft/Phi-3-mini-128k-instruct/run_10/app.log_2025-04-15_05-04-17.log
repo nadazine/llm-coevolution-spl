@@ -1,0 +1,34 @@
+2025-04-15 05:04:18 - INFO - Application started.
+2025-04-15 05:08:24 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 05:08:24 - INFO - Response received from LLM.
+2025-04-15 05:08:24 - ERROR - Failed to validate response: 1 validation error for FMToCode
+  Invalid JSON: control character (\u0000-\u001F) found while parsing a string at line 1319 column 333 [type=json_invalid, input_value='{\n  "explanations": "Ne...    \n                }', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/json_invalid
+2025-04-15 05:08:24 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/result.csv
+2025-04-15 05:08:24 - INFO - Got errors during automatic parsing
+2025-04-15 05:09:02 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 05:09:02 - INFO - Response received from LLM.
+2025-04-15 05:09:02 - INFO - Response parsed
+2025-04-15 05:09:02 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/result.csv
+2025-04-15 05:09:02 - INFO - Successful validation
+2025-04-15 05:09:02 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/src/jab/module/StrongestSelectEnemy.java
+2025-04-15 05:09:02 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/src/jab/module/MouseTargeting.java
+2025-04-15 05:09:02 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/src/jab/module/Targeting.java
+2025-04-15 05:09:02 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/src/jab/module/TheInfinityLockRadar.java
+2025-04-15 05:09:02 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/src/jab/module/WidthLock.java
+2025-04-15 05:09:02 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/src/jab/module/TurnMultiplierLock.java
+2025-04-15 05:09:02 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/src/jab/module/LazyLock.java
+2025-04-15 05:09:02 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/src/jab/module/SpotlightLock.java
+2025-04-15 05:09:02 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/src/jab/module/FactorLock.java
+2025-04-15 05:09:02 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/src/jab/module/Special.java
+2025-04-15 05:09:02 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/src/jab/module/Gun.java
+2025-04-15 05:09:02 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/src/jab/module/Module.java
+2025-04-15 05:09:02 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/src/jab/module/Movement.java
+2025-04-15 05:09:02 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/src/jab/module/Part.java
+2025-04-15 05:09:02 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/src/jab/module/Radar.java
+2025-04-15 05:09:02 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/src/jab/module/SelectEnemy.java
+2025-04-15 05:09:02 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/src/jab/module/BulletInfo.java
+2025-04-15 05:09:02 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/src/jab/module/BulletInfoEnemy.java
+2025-04-15 05:09:02 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_10/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/src/jab/module/ClosestSelectEnemy.java
+2025-04-15 05:09:02 - INFO - Total token count: 29002
+2025-04-15 05:09:02 - INFO - Total prompts sent: 2

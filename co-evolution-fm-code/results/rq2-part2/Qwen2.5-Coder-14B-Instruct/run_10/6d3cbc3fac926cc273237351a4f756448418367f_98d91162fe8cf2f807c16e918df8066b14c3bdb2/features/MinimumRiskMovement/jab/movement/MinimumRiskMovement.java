@@ -1,0 +1,1 @@
+package jab.movement; import jab.ModuleBot; public class MinimumRiskMovement extends Movement { public MinimumRiskMovement(ModuleBot bot) { super(bot); } }

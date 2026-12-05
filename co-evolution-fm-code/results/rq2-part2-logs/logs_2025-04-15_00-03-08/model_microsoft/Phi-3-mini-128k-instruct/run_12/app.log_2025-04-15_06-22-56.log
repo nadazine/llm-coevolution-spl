@@ -1,0 +1,13 @@
+2025-04-15 06:22:57 - INFO - Application started.
+2025-04-15 06:23:03 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 06:23:03 - INFO - Response received from LLM.
+2025-04-15 06:23:03 - INFO - Response parsed
+2025-04-15 06:23:03 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_12/result.csv
+2025-04-15 06:23:03 - INFO - Successful validation
+2025-04-15 06:23:04 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_12/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/Targeting/jab/CircularTargeting/CircularTargeting.java
+2025-04-15 06:23:04 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_12/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/Targeting/jab/PredictiveTargeting/PredictiveTargeting.java
+2025-04-15 06:23:04 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_12/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/Targeting/jab/RandomTargeting/RandomTargeting.java
+2025-04-15 06:23:04 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_12/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/Targeting/jab/NoTargeting/NoTargeting.java
+2025-04-15 06:23:04 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_12/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/ClosestSelectEnemy/jab/ModuleBot.java
+2025-04-15 06:23:04 - INFO - Total token count: 2983
+2025-04-15 06:23:04 - INFO - Total prompts sent: 1

@@ -1,0 +1,1 @@
+public class CircularTargeting extends Targeting {\n    public CircularTargeting(Module bot) {\n        super(bot);\n    }\n    // Additional methods and fields relevant to CircularTargeting\n}\n

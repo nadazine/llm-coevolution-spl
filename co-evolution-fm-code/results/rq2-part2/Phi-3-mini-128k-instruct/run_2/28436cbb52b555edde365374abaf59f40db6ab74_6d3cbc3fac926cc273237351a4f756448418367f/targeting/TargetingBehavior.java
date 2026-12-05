@@ -1,0 +1,1 @@
+public interface TargetingBehavior { public void target(); }

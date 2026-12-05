@@ -1,0 +1,1 @@
+Adapt MouseClickGun to incorporate TheInfinityLockRadar and FancyRadar for a more sophisticated mouse-based radar system. Enable various spatial and sensory feedback mechanisms for an immersive experience.

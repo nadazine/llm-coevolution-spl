@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+<properties/>
+<struct>
+<and mandatory="true" name="Module">
+<alt abstract="true" mandatory="true" name="Radar">
+<feature name="SpinningRadar"
+file="features/SpinningRadar/SpinningRadar.java"/>
+<feature name="TheInfinityLockRadar"
+file="features/TheInfinityLockRadar/TheInfinityLockRadar.java"/>
+<feature name="WidthLock"
+file="features/WidthLock/WidthLock.java"/>
+<feature name="TurnMultiplierLock"
+file="features/TurnMultiplierLock/TurnMultiplierLock.java"/>
+<feature name="LazyLock"
+file="features/LazyLock/LazyLock.java"/>
+<feature name="SpotlightLock"
+file="features/SpotlightLock/SpotlightLock.java"/>
+<feature name="FancyRadar"
+file="features/FancyRadar/FancyRadar.java"/>
+<feature name="FactorLock"
+file="features/FactorLock/FactorLock.java"/>
+<feature name="MouseRadar"
+file="features/MouseRadar/MouseRadar.java"/>
+</alt>
+<alt abstract="true" mandatory="true" name="Targeting">
+<feature name="HeadOnTargeting"
+file="features/HeadOnTargeting/HeadOnTargeting.java"/>
+<feature name="LinearTargeting"
+file="features/LinearTargeting/LinearTargeting.java"/>
+<feature name="MouseTargeting"
+file="features/MouseTargeting/MouseTargeting.java"/>
+</alt>
+<alt abstract="true" mandatory="true" name="Movement">
+<feature name="NoMovement"
+file="features/NoMovement/NoMovement.java"/>
+<feature name="KeyboardMovement"
+file="features/KeyboardMovement/KeyboardMovement.java"/>
+</alt>
+<alt abstract="true" mandatory="true" name="SelectEnemy">
+<feature name="WeakestSelectEnemy"
+file="features/WeakestSelectEnemy/WeakestSelectEnemy.java"/>
+<feature name="StrongestSelectEnemy"
+file="features/StrongestSelectEnemy/StrongestSelectEnemy.java"/>
+<feature name="LastScannedSelectEnemy"
+file="features/LastScannedSelectEnemy/LastScannedSelectEnemy.java"/>
+<feature name="LeaderSelectEnemy"
+file="features/LeaderSelectEnemy/LeaderSelectEnemy.java"/>
+</alt>
+<alt abstract="true" mandatory="true" name="Gun">
+<feature name="MaximumPowerGun"
+file="features/MaximumPowerGun/MaximumPowerGun.java"/>
+<feature name="CeaseFireGun"
+file="features/CeaseFireGun/CeaseFireGun.java"/>
+<feature name="MouseClickGun"
+file="features/MouseClickGun/MouseClickGun.java"/>
+</alt>
+</and>
+</struct>
+<constraints/>
+<calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+<comments/>
+<featureOrder userDefined="false"/>
+</featureModel>

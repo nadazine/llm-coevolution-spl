@@ -1,0 +1,1 @@
+package jab.guns;\nimport jab.module.BotGun;\nimport jab.module.ModuleGun;\n\n// Existing Class content with adaptations for the Change in Gun behavior, potentially involving redesigning fire and cease fire functions\npublic class CeaseFireGun extends BotGun {\n    // Class content to include logic for ceasing fire\n}\n\n// Other unchanged classes are assumed and not displayed

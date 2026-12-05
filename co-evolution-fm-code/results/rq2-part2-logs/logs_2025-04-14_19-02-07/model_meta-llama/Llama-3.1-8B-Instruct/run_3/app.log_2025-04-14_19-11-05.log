@@ -1,0 +1,19 @@
+2025-04-14 19:11:06 - INFO - Application started.
+2025-04-14 19:11:13 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:11:13 - INFO - Response received from LLM.
+2025-04-14 19:11:13 - INFO - Response parsed
+2025-04-14 19:11:13 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_3/result.csv
+2025-04-14 19:11:13 - INFO - Successful validation
+2025-04-14 19:11:13 - INFO - Removed: results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_3/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/PredictiveTargeting/jab/.DS_Store
+2025-04-14 19:11:13 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_3/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/GuessFactorTargeting/jab/ModuleBot.java
+2025-04-14 19:11:13 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_3/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/FireWhenEnemyCloseGun/jab/ModuleBot.java
+2025-04-14 19:11:13 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_3/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/DistancePowerGun/jab/ModuleBot.java
+2025-04-14 19:11:13 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_3/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/PowerAccordingToEnergyGun/jab/ModuleBot.java
+2025-04-14 19:11:13 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_3/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/PowerAccordingToEnemyEnergyGun/jab/ModuleBot.java
+2025-04-14 19:11:13 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_3/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/ChaseBullet/jab/ModuleBot.java
+2025-04-14 19:11:13 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_3/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/MinimumPowerGun/jab/ModuleBot.java
+2025-04-14 19:11:13 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_3/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/MaximumPowerGun/jab/gun/MaximumPowerGun.java
+2025-04-14 19:11:13 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_3/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/CeaseFireGun/jab/gun/CeaseFireGun.java
+2025-04-14 19:11:13 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_3/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/MouseClickGun/jab/gun/MouseClickGun.java
+2025-04-14 19:11:13 - INFO - Total token count: 3596
+2025-04-14 19:11:13 - INFO - Total prompts sent: 1

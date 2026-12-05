@@ -1,0 +1,1 @@
+package jab.movement;\nimport jab.module.Module;\npublic class LazyLockMovement {\n\n    public void move(Module bot, double lazyLock) {\n        // implement lazy lock movement\n    }\n}\n

@@ -1,0 +1,38 @@
+<featureModel>
+<properties/>
+<struct>
+<and mandatory="true" name="Module">
+<alt abstract="true" mandatory="true" name="Radar">
+<feature name="SpinningRadar"/>
+<feature name="TheInfinityLockRadar"/>
+<feature name="WidthLock"/>
+<feature name="TurnMultiplierLock"/>
+<feature name="LazyLock"/>
+<feature name="SpotlightLock"/>
+<feature name="FancyRadar"/>
+<feature name="FactorLock"/>
+<feature name="MouseRadar"/>
+</alt>
+<!-- Other feature XML -->
+</and>
+<alt abstract="true" mandatory="true" name="Movement">
+<feature name="NoMovement"/>
+<feature name="KeyboardMovement"/>
+<!-- Other feature XML -->
+<!-- New movements added below -->
+<feature name="AntiGravityMovement"/>
+<feature name="PerpendicularMovement"/>
+<feature name="VerticalMirrorMovement"/>
+<feature name="WallsMovementWithWallSmoothing"/>
+<feature name="TimeBasedRandomMovement"/>
+<feature name="DistancingMovement"/>
+<feature name="MinimumRiskMovement"/>
+<!-- Other feature XML -->
+</alt>
+<!-- Other features -->
+</struct>
+<constraints/>
+<calculations auto="true" constraints="true" features="true" redundant="true" tautology="true"/>
+<comments/>
+<featureOrder userDefined="false"/>
+</featureModel>

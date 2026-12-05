@@ -1,0 +1,1 @@
+package jab.selectEnemy; import java.util.Iterator; import jab.module.BotInfo; import jab.module.Module; import jab.module.SelectEnemy; public class LastScannedSelectEnemy extends SelectEnemy { private ModuleBot bot; public LastScannedSelectEnemy(Module bot) { super(bot); this.bot = bot; } public void select() { // Last scanned select enemy logic here } }

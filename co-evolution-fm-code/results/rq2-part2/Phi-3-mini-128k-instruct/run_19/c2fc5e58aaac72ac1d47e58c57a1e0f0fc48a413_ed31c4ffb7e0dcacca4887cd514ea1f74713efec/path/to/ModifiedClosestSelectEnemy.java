@@ -1,0 +1,1 @@
+// Modified content for ClosestSelectEnemy handling noMovement and potential noFireGun configuration

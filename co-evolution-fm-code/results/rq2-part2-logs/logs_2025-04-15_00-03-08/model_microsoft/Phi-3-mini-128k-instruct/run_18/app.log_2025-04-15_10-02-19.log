@@ -1,0 +1,17 @@
+2025-04-15 10:02:20 - INFO - Application started.
+2025-04-15 10:02:40 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 10:02:40 - INFO - Response received from LLM.
+2025-04-15 10:02:40 - INFO - Response parsed
+2025-04-15 10:02:40 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_18/result.csv
+2025-04-15 10:02:40 - INFO - Validation failed: Issues found in code generation output:
+File ' a. ' in 'new_classes' has empty content.
+2025-04-15 10:02:42 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 10:02:42 - INFO - Response received from LLM.
+2025-04-15 10:02:42 - INFO - Response parsed
+2025-04-15 10:02:42 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_18/result.csv
+2025-04-15 10:02:42 - INFO - Successful validation
+2025-04-15 10:02:42 - INFO - Removed: results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_18/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/NoMovement/jab/movement/NoMovement.java
+2025-04-15 10:02:42 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_18/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/src/main/java/features/LinearTargeting/jab/targeting/LinearTargetingMovement.java
+2025-04-15 10:02:42 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_18/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/KeyboardMovement/jab/movement/KeyboardMovement.java
+2025-04-15 10:02:42 - INFO - Total token count: 11613
+2025-04-15 10:02:42 - INFO - Total prompts sent: 2

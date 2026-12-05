@@ -1,0 +1,3 @@
+package jab.targeting;\nimport jab.BotInfo;\nimport jab.Module;\n\npublic class BallisticTargeting extends Targeting {\n    private double launchVelocity;\n    private double enemyDistance;\n    private double projectileSpeed;\n
+    public BallisticTargeting(Module bot) {\n        super(bot);\n        // Initialize with default or bot-specific values for velocity and distance\n    }\n    
+    @Override\n    public void target(BotInfo[] enemies) {\n        for (BotInfo enemy : enemies) {\n            if (enemy.distance > enemyDistance) {\n                // Determine how the projectile should target the enemy\n            }\n        }\n    }\n}

@@ -1,0 +1,1 @@
+package jab.module; public class PerpendicularMovement extends Movement { public PerpendicularMovement(Module bot) { super(bot); } public void move() { bot.dx = -bot.dy; bot.dy = -bot.dx; } }

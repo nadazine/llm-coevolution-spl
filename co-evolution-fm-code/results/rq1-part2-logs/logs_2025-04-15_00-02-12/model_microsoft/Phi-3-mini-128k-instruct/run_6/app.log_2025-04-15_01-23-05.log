@@ -1,0 +1,131 @@
+2025-04-15 01:23:06 - INFO - Application started.
+2025-04-15 01:23:15 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:23:15 - INFO - Response received from LLM.
+2025-04-15 01:23:15 - INFO - Response parsed
+2025-04-15 01:23:15 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_6/result.csv
+2025-04-15 01:23:15 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <!-- Other features remain unchanged as per the given code changes -->
+    </and>
+    <and mandatory="true" name="Gun">
+      <!-- Changes to Gun features -->
+      <alt abstract="true" mandatory="true" name="MaximumPowerGun">
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+        <feature name="MaximumPowerGun"/>
+      <!-- Added MinimumPowerGun, reflecting the new 'use' -> 'MinimumPowerGun' feature -->
+    </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false">
+    <!-- Comments section can remain unchanged -->
+  </featureOrder>
+</featureModel>
+2025-04-15 01:23:15 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 51:
+<?xml version="1.0" encoding="UTF-8" standalone="n<<PROBLEM HERE>>o?>
+Original error: XML declaration not well-formed: line 1, column 51
+2025-04-15 01:23:26 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:23:26 - INFO - Response received from LLM.
+2025-04-15 01:23:26 - INFO - Response parsed
+2025-04-15 01:23:26 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_6/result.csv
+2025-04-15 01:23:26 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="yes"><featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <!-- Other features remain unchanged as per the given code changes -->
+    </and>
+    <and mandatory="true" name="Gun">
+      <alt abstract="true" mandatory="true" name="MaximumPowerGun">
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+        <feature name="MaximumPowerGun"/>
+        <feature name="MinimumPowerGun"/>
+      <!-- Directly incorporating 'MinimumPowerGun' from feature model changes -->
+    </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false">
+    <!-- Comments section can remain unchanged -->
+  </featureOrder>
+</featureModel>
+2025-04-15 01:23:26 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<?xml version="1.0" encoding="UTF-8" standalone="yes"><featureModel<<PROBLEM HERE>>>
+Original error: unclosed token: line 1, column 0
+2025-04-15 01:23:31 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:23:31 - INFO - Response received from LLM.
+2025-04-15 01:23:31 - INFO - Response parsed
+2025-04-15 01:23:31 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_6/result.csv
+2025-04-15 01:23:31 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="yes"><featureModel><properties/></properties><struct></struct><constraints/></constraints><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"></calculations><comments/></featureModel>
+2025-04-15 01:23:31 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<?xml version="1.0" encoding="UTF-8" standalone="yes"><featureModel><properties/></properties><struct></struct><constraints/></constraints><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"></calculations><comments/></featureModel<<PROBLEM HERE>>>
+Original error: unclosed token: line 1, column 0
+2025-04-15 01:23:36 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:23:36 - INFO - Response received from LLM.
+2025-04-15 01:23:36 - INFO - Response parsed
+2025-04-15 01:23:36 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_6/result.csv
+2025-04-15 01:23:36 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="yes"><featureModel><properties/></properties><struct></struct><constraints/></constraints><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"></calculations><comments/></featureModel>
+2025-04-15 01:23:36 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<?xml version="1.0" encoding="UTF-8" standalone="yes"><featureModel><properties/></properties><struct></struct><constraints/></constraints><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"></calculations><comments/></featureModel<<PROBLEM HERE>>>
+Original error: unclosed token: line 1, column 0
+2025-04-15 01:23:42 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:23:42 - INFO - Response received from LLM.
+2025-04-15 01:23:42 - INFO - Response parsed
+2025-04-15 01:23:42 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_6/result.csv
+2025-04-15 01:23:42 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="yes"><featureModel><properties/></properties><struct></struct><constraints/></constraints><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"></calculations><comments/></featureModel>
+2025-04-15 01:23:42 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<?xml version="1.0" encoding="UTF-8" standalone="yes"><featureModel><properties/></properties><struct></struct><constraints/></constraints><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"></calculations><comments/></featureModel<<PROBLEM HERE>>>
+Original error: unclosed token: line 1, column 0
+2025-04-15 01:23:47 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:23:47 - INFO - Response received from LLM.
+2025-04-15 01:23:47 - INFO - Response parsed
+2025-04-15 01:23:47 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_6/result.csv
+2025-04-15 01:23:47 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="yes"><featureModel><properties/></properties><struct></struct><constraints/></constraints><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"></calculations><comments/></featureModel>
+2025-04-15 01:23:47 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<?xml version="1.0" encoding="UTF-8" standalone="yes"><featureModel><properties/></properties><struct></struct><constraints/></constraints><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"></calculations><comments/></featureModel<<PROBLEM HERE>>>
+Original error: unclosed token: line 1, column 0
+2025-04-15 01:23:53 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:23:53 - INFO - Response received from LLM.
+2025-04-15 01:23:53 - INFO - Response parsed
+2025-04-15 01:23:53 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_6/result.csv
+2025-04-15 01:23:53 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="yes"><featureModel><properties/></properties><struct><constraints/></struct><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"></calculations><comments/></featureModel>
+2025-04-15 01:23:53 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<?xml version="1.0" encoding="UTF-8" standalone="yes"><featureModel><properties/></properties><struct><constraints/></struct><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"></calculations><comments/></featureModel<<PROBLEM HERE>>>
+Original error: unclosed token: line 1, column 0
+2025-04-15 01:23:58 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:23:58 - INFO - Response received from LLM.
+2025-04-15 01:23:58 - INFO - Response parsed
+2025-04-15 01:23:58 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_6/result.csv
+2025-04-15 01:23:58 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="yes"><featureModel><properties/></properties><struct></struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"></calculations><comments/></featureModel>
+2025-04-15 01:23:58 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<?xml version="1.0" encoding="UTF-8" standalone="yes"><featureModel><properties/></properties><struct></struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"></calculations><comments/></featureModel<<PROBLEM HERE>>>
+Original error: unclosed token: line 1, column 0
+2025-04-15 01:24:04 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:24:04 - INFO - Response received from LLM.
+2025-04-15 01:24:04 - INFO - Response parsed
+2025-04-15 01:24:04 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_6/result.csv
+2025-04-15 01:24:04 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="yes"><featureModel><properties/></properties><struct><constraints/></struct><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"></calculations><comments/></featureModel>
+2025-04-15 01:24:04 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<?xml version="1.0" encoding="UTF-8" standalone="yes"><featureModel><properties/></properties><struct><constraints/></struct><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"></calculations><comments/></featureModel<<PROBLEM HERE>>>
+Original error: unclosed token: line 1, column 0
+2025-04-15 01:24:09 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:24:09 - INFO - Response received from LLM.
+2025-04-15 01:24:09 - INFO - Response parsed
+2025-04-15 01:24:09 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_6/result.csv
+2025-04-15 01:24:09 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="yes"><featureModel><properties/></properties><struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"></calculations><comments/></featureModel>
+2025-04-15 01:24:09 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<?xml version="1.0" encoding="UTF-8" standalone="yes"><featureModel><properties/></properties><struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"></calculations><comments/></featureModel<<PROBLEM HERE>>>
+Original error: unclosed token: line 1, column 0
+2025-04-15 01:24:14 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:24:14 - INFO - Response received from LLM.
+2025-04-15 01:24:14 - INFO - Response parsed
+2025-04-15 01:24:14 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_6/result.csv
+2025-04-15 01:24:14 - INFO - Total token count after all retries: 121791
+2025-04-15 01:24:14 - INFO - Total prompts sent: 11
+2025-04-15 01:24:14 - INFO - XML file saved: results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_6/result_98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4.xml

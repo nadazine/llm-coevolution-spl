@@ -1,0 +1,1 @@
+public class TurnMultiplierLock extends SpinningRadar { /* Implement new locked feature functionality */}

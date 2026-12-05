@@ -1,0 +1,1 @@
+public class DistancePowerGun implements Gun { ... }

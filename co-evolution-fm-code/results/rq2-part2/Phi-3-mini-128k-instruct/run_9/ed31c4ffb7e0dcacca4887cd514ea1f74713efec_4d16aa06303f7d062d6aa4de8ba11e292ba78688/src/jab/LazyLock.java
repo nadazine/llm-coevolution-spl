@@ -1,0 +1,1 @@
+public class LazyLock extends Radar { /* implementation for LazyLock */ }

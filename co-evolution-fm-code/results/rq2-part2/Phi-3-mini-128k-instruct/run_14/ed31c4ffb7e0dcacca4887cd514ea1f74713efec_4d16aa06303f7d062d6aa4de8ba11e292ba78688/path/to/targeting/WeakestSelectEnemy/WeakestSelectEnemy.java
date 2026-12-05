@@ -1,0 +1,1 @@
+All threading and target selection algorithms should be compatible with FancyRadar. This may involve enhancing delay and accuracy algorithms to keep matchmaking fair while leveraging the new radar capabilities.

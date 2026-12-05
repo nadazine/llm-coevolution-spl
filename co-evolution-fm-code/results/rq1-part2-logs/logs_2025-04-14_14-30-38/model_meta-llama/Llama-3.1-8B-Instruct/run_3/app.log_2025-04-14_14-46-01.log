@@ -1,0 +1,10 @@
+2025-04-14 14:46:02 - INFO - Application started.
+2025-04-14 14:48:48 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 14:48:48 - INFO - Response received from LLM.
+2025-04-14 14:48:48 - INFO - Response parsed
+2025-04-14 14:48:48 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_3/result.csv
+2025-04-14 14:48:48 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/></featureModel>
+2025-04-14 14:48:48 - INFO - Successful validation
+2025-04-14 14:48:48 - INFO - Total token count: 16840
+2025-04-14 14:48:48 - INFO - Total prompts sent: 1
+2025-04-14 14:48:48 - INFO - XML file saved: results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_3/result_ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688.xml

@@ -1,0 +1,115 @@
+2025-04-14 14:53:54 - INFO - Application started.
+2025-04-14 14:54:03 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 14:54:03 - INFO - Response received from LLM.
+2025-04-14 14:54:03 - INFO - Response parsed
+2025-04-14 14:54:03 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_3/result.csv
+2025-04-14 14:54:03 - INFO - <featureModel>
+  <struct>
+    <and name="Module" mandatory="true">
+      <alt name="Targeting" name="Targeting" abstract="true" mandatory="true">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <!-- 5 added new targeting strategies -->
+        <feature name="AngularTargeting"/>
+        <feature name="AreaTargeting"/>
+        <feature name="BulletShielding"/>
+        <feature name="CircularTargeting"/>
+        <feature name="NoTargeting"/>
+        <feature name="PatternMatching"/>
+        <feature name="PatternMatchingGun"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="RandomTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt name="Radar" name="Radar" abstract="true" mandatory="true">
+        <!-- existing radar features -->
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <!-- various other existing features -->
+      <feature name="NoMovement"/>
+      <feature name="KeyboardMovement"/>
+      <feature name="LastScannedSelectEnemy"/>
+      <feature name="WeakestSelectEnemy"/>
+      <feature name="StrongestSelectEnemy"/>
+      <feature name="LeaderSelectEnemy"/>
+      <feature name="MaximumPowerGun"/>
+      <feature name="CeaseFireGun"/>
+      <feature name="MouseClickGun"/>
+    </and>
+  </struct>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-14 14:54:03 - INFO - Validation failed: Malformed XML detected in 'result' at line 4, column 28:
+      <alt name="Targeting"<<PROBLEM HERE>> name="Targeting" abstract="true" mandatory="true">
+Original error: duplicate attribute: line 4, column 28
+2025-04-14 14:54:13 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 14:54:13 - INFO - Response received from LLM.
+2025-04-14 14:54:13 - INFO - Response parsed
+2025-04-14 14:54:13 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_3/result.csv
+2025-04-14 14:54:13 - INFO - <featureModel>
+  <struct>
+    <and name="Module" mandatory="true">
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <!-- 5 added new targeting strategies -->
+        <feature name="BulletShielding"/>
+        <feature name="AngularTargeting"/>
+        <feature name="AreaTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="NoTargeting"/>
+        <feature name="PatternMatching"/>
+        <feature name="PatternMatchingGun"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="RandomTargeting"/>
+        <feature name="MouseTargeting"/>
+        <feature name="MouseTargeting"/> <!-- Existing feature -->
+        <feature name="Targeting" obsolete="true"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="NoMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+    </and>
+  </struct>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-14 14:54:13 - INFO - Successful validation
+2025-04-14 14:54:13 - INFO - Total token count: 29338
+2025-04-14 14:54:13 - INFO - Total prompts sent: 2
+2025-04-14 14:54:13 - INFO - XML file saved: results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_3/result_28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f.xml

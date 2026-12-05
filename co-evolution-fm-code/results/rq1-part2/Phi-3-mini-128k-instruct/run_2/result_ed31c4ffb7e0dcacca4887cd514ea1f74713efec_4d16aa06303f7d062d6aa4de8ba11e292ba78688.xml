@@ -1,0 +1,42 @@
+<featureModel xmlns:xsi="http://www.w3c.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.example.com/featuremodel.xsd">
+<properties/>
+<struct>
+<and mandatory="true" name="Module">
+<alt abstract="true" mandatory="true" name="Radar">
+<feature name="SpinningRadar"/>
+<feature name="MouseRadar"/>
+</alt>
+<alt abstract="true" mandatory="true" name="Targeting">
+<feature name="HeadOnTargeting"/>
+<feature name="LinearTargeting"/>
+<feature name="MouseTargeting"/>
+</alt>
+<alt abstract="true" mandatory="true" name="Movement">
+<feature name="NoMovement"/>
+<feature name="KeyboardMovement"/>
+</alt>
+<alt abstract="true" mandatory="true" name="SelectEnemy">
+<feature name="WeakestSelectEnemy"/>
+<feature name="StrongestSelectEnemy"/>
+<feature name="ClosestSelectEnemy"/>
+</alt>
+<alt abstract="true" mandatory="true" name="Gun">
+<feature name="MaximumPowerGun"/>
+<feature name="CeaseFireGun"/>
+<feature name="MouseClickGun"/>
+</alt>
+</and>
+</struct>
+<constraints>
+<and mandatory="true" name="Includes">
+<feature name="Radar"/>
+<feature name="Movement"/>
+</and>
+<range min="0" max="2" name="SELECT" id="spin" defaultValue="true"/>
+<range min="0" max="1" name="SELECT" id="mouse" defaultValue="false"/>
+<range min="0" max="1" name="SELECT" id="shoot" defaultValue="true"/>
+</constraints>
+<calculations Automation="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+<comments/>
+<featureOrder userDefined="false"/>
+</featureModel>

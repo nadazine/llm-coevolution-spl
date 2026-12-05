@@ -1,0 +1,1 @@
+public class WeakestSelectEnemy extends SelectEnemy {\n public WeakestSelectEnemy(Module bot) {\n super(bot); \n }\n public void select() {\n // Logic to select the 'Weakest' enemy based on health or other metrics\n }\n}

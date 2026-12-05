@@ -1,0 +1,2 @@
+// This file is generated based on the feature model\npackage jab.selectEnemy;
+\npublic class WeakestSelectEnemy extends SelectEnemy {\n\n	public WeakestSelectEnemy(Module bot) {\n\t	super(bot);\n\n	}\n\n\n	public void select() {\n\t	// Select enemy the smallest bot in distance.\n\t\t// Code should be provided for there logic.\n\t}\n\n}

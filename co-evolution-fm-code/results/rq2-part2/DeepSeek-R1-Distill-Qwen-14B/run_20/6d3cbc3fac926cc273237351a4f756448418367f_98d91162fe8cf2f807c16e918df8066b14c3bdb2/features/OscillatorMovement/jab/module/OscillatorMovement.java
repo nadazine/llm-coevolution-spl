@@ -1,0 +1,1 @@
+package jab.module; public class OscillatorMovement extends Movement { public OscillatorMovement(Module bot) { super(bot); } public void move() { if (bot.time % 2 > 1) { bot.dx = 1; bot.dy = 0; } else { bot.dx = -1; bot.dy = 0; } } }

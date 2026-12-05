@@ -1,0 +1,1 @@
+package jab; import jab.module.Module; public class ModuleBot extends Module { Targeting selectedTargeting = new HeadOnTargeting(this); public void setTargeting(Targeting targeting) { this.selectedTargeting = targeting; } public void target() { selectedTargeting.target(this); } }

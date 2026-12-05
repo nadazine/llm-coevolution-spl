@@ -1,0 +1,1 @@
+// This file is now redundant due to the removal of the 'ClosestSelectEnemy' feature. It can be deleted.

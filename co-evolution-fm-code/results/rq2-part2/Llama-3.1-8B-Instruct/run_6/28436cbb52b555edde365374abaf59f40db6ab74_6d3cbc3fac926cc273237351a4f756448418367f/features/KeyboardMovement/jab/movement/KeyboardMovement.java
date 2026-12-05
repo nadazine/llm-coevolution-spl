@@ -1,0 +1,1 @@
+package jab.movement; import java.util.Iterator; import jab.module.BotInfo; import jab.module.Module; import jab.module.Movement; public class KeyboardMovement extends Movement { private ModuleBot bot; public KeyboardMovement(Module bot) { super(bot); this.bot = bot; } public void move() { // Keyboard movement logic here } }

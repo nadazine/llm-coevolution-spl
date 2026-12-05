@@ -1,0 +1,1 @@
+// Reflects weapon-specific info for mission planning, gameplay strategy, and module-specific configurations

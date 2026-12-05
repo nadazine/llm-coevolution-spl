@@ -1,0 +1,1 @@
+public class CircularTargeting extends Targeting {... // Content of CircularTargeting here ...}

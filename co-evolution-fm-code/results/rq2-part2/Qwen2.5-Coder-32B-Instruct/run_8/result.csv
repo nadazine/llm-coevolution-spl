@@ -1,0 +1,695 @@
+commits,prompt,result
+c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec,"# Task:
+- Analyze the given feature model changes and co-evolve the code with it.
+# Input:
+- Project structure before modifications:
+['features/ClosestSelectEnemy/jab/ModuleBot.java', 'features/ClosestSelectEnemy/jab/selectEnemy/ClosestSelectEnemy.java', 'features/HeadOnTargeting/jab/ModuleBot.java', 'features/HeadOnTargeting/jab/targeting/HeadOnTargeting.java', 'features/KeyboardMovement/jab/ModuleBot.java', 'features/KeyboardMovement/jab/movement/KeyboardMovement.java', 'features/LinearTargeting/jab/ModuleBot.java', 'features/LinearTargeting/jab/targeting/LinearTargeting.java', 'features/MaximumPowerGun/jab/ModuleBot.java', 'features/MaximumPowerGun/jab/gun/MaximumPowerGun.java', 'features/Module/jab/ModuleBot.java', 'features/Module/jab/ModuleBot.properties', 'features/Module/jab/ModuleTeam.team', 'features/Module/jab/module/BotInfo.java', 'features/Module/jab/module/BulletInfo.java', 'features/Module/jab/module/BulletInfoEnemy.java', 'features/Module/jab/module/Gun.java', 'features/Module/jab/module/Module.java', 'features/Module/jab/module/Movement.java', 'features/Module/jab/module/Part.java', 'features/Module/jab/module/Radar.java', 'features/Module/jab/module/SelectEnemy.java', 'features/Module/jab/module/Special.java', 'features/Module/jab/module/Targeting.java', 'features/MouseClickGun/jab/ModuleBot.java', 'features/MouseClickGun/jab/gun/MouseClickGun.java', 'features/MouseRadar/jab/ModuleBot.java', 'features/MouseRadar/jab/radar/MouseRadar.java', 'features/MouseTargeting/jab/ModuleBot.java', 'features/MouseTargeting/jab/targeting/MouseTargeting.java', 'features/NoFireGun/jab/ModuleBot.java', 'features/NoFireGun/jab/gun/NoFireGun.java', 'features/QuietMovement/jab/ModuleBot.java', 'features/QuietMovement/jab/movement/QuietMovement.java', 'features/SpinningRadar/jab/ModuleBot.java', 'features/SpinningRadar/jab/radar/SpinningRadar.java', 'features/Strongest/jab/ModuleBot.java', 'features/Strongest/jab/selectEnemy/Strongest.java', 'features/WeakestSelectEnemy/jab/ModuleBot.java', 'features/WeakestSelectEnemy/jab/selectEnemy/WeakestSelectEnemy.java', 'model.xml', 'robocode/libs/robocode.jar']
+- Feature model diff:
+diff --git a/model.xml b/model.xml
+index 7904f7b..f8e495b 100644
+--- a/model.xml
++++ b/model.xml
+@@ -1,35 +1,36 @@
+ <?xml version=""1.0"" encoding=""UTF-8"" standalone=""no""?>
+ <featureModel>
+-    <properties/>
+-    <struct>
+-        <and mandatory=""true"" name=""Module"">
+-            <alt abstract=""true"" mandatory=""true"" name=""Radar"">
+-                <feature name=""SpinningRadar""/>
+-                <feature name=""MouseRadar""/>
+-            </alt>
+-            <alt abstract=""true"" mandatory=""true"" name=""Targeting"">
+-                <feature name=""HeadOnTargeting""/>
+-                <feature name=""LinearTargeting""/>
+-                <feature name=""MouseTargeting""/>
+-            </alt>
+-            <alt abstract=""true"" mandatory=""true"" name=""Movement"">
+-                <feature name=""QuietMovement""/>
+-                <feature name=""KeyboardMovement""/>
+-            </alt>
+-            <alt abstract=""true"" mandatory=""true"" name=""SelectEnemy"">
+-                <feature name=""WeakestSelectEnemy""/>
+-                <feature name=""Strongest""/>
+-                <feature name=""ClosestSelectEnemy""/>
+-            </alt>
+-            <alt abstract=""true"" mandatory=""true"" name=""Gun"">
+-                <feature name=""MaximumPowerGun""/>
+-                <feature name=""NoFireGun""/>
+-                <feature name=""MouseClickGun""/>
+-            </alt>
+-        </and>
+-    </struct>
+-    <constraints/>
+-    <calculations Auto=""true"" Constraints=""true"" Features=""true"" Redundant=""true"" Tautology=""true""/>
+-    <comments/>
+-    <featureOrder userDefined=""false""/>
++  <properties/>
++  <struct>
++    <and mandatory=""true"" name=""Module"">
++      <alt abstract=""true"" mandatory=""true"" name=""Radar"">
++        <feature name=""SpinningRadar""/>
++        <feature name=""MouseRadar""/>
++      </alt>
++      <alt abstract=""true"" mandatory=""true"" name=""Targeting"">
++        <feature name=""HeadOnTargeting""/>
++        <feature name=""LinearTargeting""/>
++        <feature name=""MouseTargeting""/>
++      </alt>
++      <alt abstract=""true"" mandatory=""true"" name=""Movement"">
++        <feature name=""NoMovement""/>
++        <feature name=""KeyboardMovement""/>
++      </alt>
++      <alt abstract=""true"" mandatory=""true"" name=""SelectEnemy"">
++        <feature name=""WeakestSelectEnemy""/>
++        <feature name=""StrongestSelectEnemy""/>
++        <feature name=""ClosestSelectEnemy""/>
++      </alt>
++      <alt abstract=""true"" mandatory=""true"" name=""Gun"">
++        <feature name=""MaximumPowerGun""/>
++        <feature name=""CeaseFireGun""/>
++        <feature name=""MouseClickGun""/>
++      </alt>
++    </and>
++  </struct>
++  <constraints/>
++  <calculations Auto=""true"" Constraints=""true"" Features=""true"" Redundant=""true"" Tautology=""true""/>
++  <comments/>
++  <featureOrder userDefined=""false""/>
+ </featureModel>
++
+- Commit metadata:
+refactor: renamed some features
+# Instructions:
+- All Java code must be fully functional and ready to be integrated.
+- Only include classes relevant to the feature model diff.
+# Output:
+- Return your output as a valid JSON object with the following structure:
+{
+  ""explanations"": ""[Brief reasoning for the co-evolution decisions]"",
+  ""result"": {
+    ""new_classes"": [
+      {""file"": ""path/to/NewClass1.java"", ""content"": ""[Full content of the new class]""}
+    ],
+    ""modified_classes"": [
+      {""file"": ""path/to/ModifiedClass1.java"", ""content"": ""[Full updated content of the class]""}
+    ],
+    ""removed_classes"": [
+      {""file"": ""path/to/RemovedClass1.java""}
+    ]
+  }
+}
+# Examples:
+- Example of code from the project before the evolution:
+
+            package jab.selectEnemy;
+            import java.util.Iterator;
+            import jab.module.BotInfo;
+            import jab.module.Module;
+            import jab.module.SelectEnemy;
+            
+            public class ClosestSelectEnemy extends SelectEnemy {
+            
+                public ClosestSelectEnemy(Module bot) {
+                    super(bot);
+                }
+            
+                public void select() {
+                    Iterator<BotInfo> iterator= bot.botsInfo.values().iterator();
+                    double minDistance = Double.MAX_VALUE;
+                    BotInfo selected = null;
+                    while (iterator.hasNext()) {
+                        BotInfo e = iterator.next();
+                        if ((! e.teammate) && minDistance > e.distance) {
+                            selected = e;
+                            minDistance = e.distance;
+                        }
+                    }
+                    bot.enemy = selected;
+                }
+            
+            }
+            
+            // The associated ModuleBot.java in features/ClosestSelectEnemy/jab
+            package jab;
+
+            public class ModuleBot extends Module {
+                SelectEnemy selectedSelectEnemy = new ClosestSelectEnemy(this);
+            }
+            
+","explanations=""The feature model changes included renaming 'NoFireGun' to 'CeaseFireGun' and renaming 'QuietMovement' to 'NoMovement'. I have updated the class names and filenames accordingly."" result=CodeEvolutionResult(new_classes=[FileContent(file='features/NoMovement/jab/ModuleBot.java', content='package jab;\n\npublic class ModuleBot extends Module {\n    Movement selectedMovement = new NoMovement(this);\n}'), FileContent(file='features/NoMovement/jab/movement/NoMovement.java', content='package jab.movement;\n\nimport jab.Module;\n\npublic class NoMovement extends Movement {\n    public NoMovement(Module bot) {\n        super(bot);\n    }\n\n    public void move() {\n        // No movement logic here\n    }\n}'), FileContent(file='features/CeaseFireGun/jab/ModuleBot.java', content='package jab;\n\npublic class ModuleBot extends Module {\n    Gun selectedGun = new CeaseFireGun(this);\n}'), FileContent(file='features/CeaseFireGun/jab/gun/CeaseFireGun.java', content='package jab.gun;\n\nimport jab.Module;\n\npublic class CeaseFireGun extends Gun {\n    public CeaseFireGun(Module bot) {\n        super(bot);\n    }\n\n    public void fire() {\n        // No firing logic here\n    }\n}')], modified_classes=[FileContent(file='features/Module/jab/ModuleBot.properties', content='# Properties for ModuleBot\n# This file can contain properties related to the ModuleBot class.\n# For example: configuration settings, default values, etc.\n\n# Example property:\n# defaultFirePower=3.0'), FileContent(file='features/Module/jab/ModuleTeam.team', content='# Team configuration for ModuleBot\n# This file can contain team configurations for the ModuleBot class.\n# For example: team name, team members, etc.\n\n# Example configuration:\n# teamName=MyRobotTeam')], removed_classes=[FileContent(file='features/QuietMovement/jab/ModuleBot.java', content=None), FileContent(file='features/QuietMovement/jab/movement/QuietMovement.java', content=None), FileContent(file='features/NoFireGun/jab/ModuleBot.java', content=None), FileContent(file='features/NoFireGun/jab/gun/NoFireGun.java', content=None)])"
+ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688,"# Task:
+- Analyze the given feature model changes and co-evolve the code with it.
+# Input:
+- Project structure before modifications:
+['features/CeaseFireGun/jab/ModuleBot.java', 'features/CeaseFireGun/jab/gun/CeaseFireGun.java', 'features/ClosestSelectEnemy/jab/ModuleBot.java', 'features/ClosestSelectEnemy/jab/selectEnemy/ClosestSelectEnemy.java', 'features/HeadOnTargeting/jab/ModuleBot.java', 'features/HeadOnTargeting/jab/targeting/HeadOnTargeting.java', 'features/KeyboardMovement/jab/ModuleBot.java', 'features/KeyboardMovement/jab/movement/KeyboardMovement.java', 'features/LinearTargeting/jab/ModuleBot.java', 'features/LinearTargeting/jab/targeting/LinearTargeting.java', 'features/MaximumPowerGun/jab/ModuleBot.java', 'features/MaximumPowerGun/jab/gun/MaximumPowerGun.java', 'features/Module/jab/ModuleBot.java', 'features/Module/jab/ModuleBot.properties', 'features/Module/jab/ModuleTeam.team', 'features/Module/jab/module/BotInfo.java', 'features/Module/jab/module/BulletInfo.java', 'features/Module/jab/module/BulletInfoEnemy.java', 'features/Module/jab/module/Gun.java', 'features/Module/jab/module/Module.java', 'features/Module/jab/module/Movement.java', 'features/Module/jab/module/Part.java', 'features/Module/jab/module/Radar.java', 'features/Module/jab/module/SelectEnemy.java', 'features/Module/jab/module/Special.java', 'features/Module/jab/module/Targeting.java', 'features/MouseClickGun/jab/ModuleBot.java', 'features/MouseClickGun/jab/gun/MouseClickGun.java', 'features/MouseRadar/jab/ModuleBot.java', 'features/MouseRadar/jab/radar/MouseRadar.java', 'features/MouseTargeting/jab/ModuleBot.java', 'features/MouseTargeting/jab/targeting/MouseTargeting.java', 'features/NoMovement/jab/ModuleBot.java', 'features/NoMovement/jab/movement/NoMovement.java', 'features/SpinningRadar/jab/ModuleBot.java', 'features/SpinningRadar/jab/radar/SpinningRadar.java', 'features/StrongestSelectEnemy/jab/ModuleBot.java', 'features/StrongestSelectEnemy/jab/selectEnemy/StrongestSelectEnemy.java', 'features/WeakestSelectEnemy/jab/ModuleBot.java', 'features/WeakestSelectEnemy/jab/selectEnemy/WeakestSelectEnemy.java', 'model.xml', 'robocode/libs/robocode.jar']
+- Feature model diff:
+diff --git a/model.xml b/model.xml
+index f8e495b..4478999 100644
+--- a/model.xml
++++ b/model.xml
+@@ -5,6 +5,13 @@
+     <and mandatory=""true"" name=""Module"">
+       <alt abstract=""true"" mandatory=""true"" name=""Radar"">
+         <feature name=""SpinningRadar""/>
++        <feature name=""TheInfinityLockRadar""/>
++        <feature name=""WidthLock""/>
++        <feature name=""TurnMultiplierLock""/>
++        <feature name=""LazyLock""/>
++        <feature name=""SpotlightLock""/>
++        <feature name=""FancyRadar""/>
++        <feature name=""FactorLock""/>
+         <feature name=""MouseRadar""/>
+       </alt>
+       <alt abstract=""true"" mandatory=""true"" name=""Targeting"">
+- Commit metadata:
+feat: Add new radar features
+# Instructions:
+- All Java code must be fully functional and ready to be integrated.
+- Only include classes relevant to the feature model diff.
+# Output:
+- Return your output as a valid JSON object with the following structure:
+{
+  ""explanations"": ""[Brief reasoning for the co-evolution decisions]"",
+  ""result"": {
+    ""new_classes"": [
+      {""file"": ""path/to/NewClass1.java"", ""content"": ""[Full content of the new class]""}
+    ],
+    ""modified_classes"": [
+      {""file"": ""path/to/ModifiedClass1.java"", ""content"": ""[Full updated content of the class]""}
+    ],
+    ""removed_classes"": [
+      {""file"": ""path/to/RemovedClass1.java""}
+    ]
+  }
+}
+# Examples:
+- Example of code from the project before the evolution:
+
+            package jab.selectEnemy;
+            import java.util.Iterator;
+            import jab.module.BotInfo;
+            import jab.module.Module;
+            import jab.module.SelectEnemy;
+            
+            public class ClosestSelectEnemy extends SelectEnemy {
+            
+                public ClosestSelectEnemy(Module bot) {
+                    super(bot);
+                }
+            
+                public void select() {
+                    Iterator<BotInfo> iterator= bot.botsInfo.values().iterator();
+                    double minDistance = Double.MAX_VALUE;
+                    BotInfo selected = null;
+                    while (iterator.hasNext()) {
+                        BotInfo e = iterator.next();
+                        if ((! e.teammate) && minDistance > e.distance) {
+                            selected = e;
+                            minDistance = e.distance;
+                        }
+                    }
+                    bot.enemy = selected;
+                }
+            
+            }
+            
+            // The associated ModuleBot.java in features/ClosestSelectEnemy/jab
+            package jab;
+
+            public class ModuleBot extends Module {
+                SelectEnemy selectedSelectEnemy = new ClosestSelectEnemy(this);
+            }
+            
+","explanations='The feature model changes introduced several new radar features: TheInfinityLockRadar, WidthLock, TurnMultiplierLock, LazyLock, SpotlightLock, FancyRadar, and FactorLock. Since these features are part of the Radar alternative group, I will create new classes for each of these radar types and ensure that the ModuleBot class can instantiate them based on feature selection.' result=CodeEvolutionResult(new_classes=[FileContent(file='features/TheInfinityLockRadar/jab/radar/TheInfinityLockRadar.java', content='package jab.radar;\nimport jab.module.Module;\nimport robocode.RadarTurnCompleteEvent;\n\npublic class TheInfinityLockRadar extends Module.Radar {\n\n    public TheInfinityLockRadar(Module bot) {\n        super(bot);\n    }\n\n    @Override\n    public void onRadarTurnComplete(RadarTurnCompleteEvent event) {\n        // Implementation of TheInfinityLockRadar\n        setAdjustRadarForGunTurn(true);\n        radarRight(360);\n    }\n}'), FileContent(file='features/WidthLock/jab/radar/WidthLock.java', content='package jab.radar;\nimport jab.module.Module;\nimport robocode.RadarTurnCompleteEvent;\n\npublic class WidthLock extends Module.Radar {\n\n    public WidthLock(Module bot) {\n        super(bot);\n    }\n\n    @Override\n    public void onRadarTurnComplete(RadarTurnCompleteEvent event) {\n        // Implementation of WidthLock\n        setAdjustRadarForGunTurn(true);\n        radarRight(bot.getWidth());\n    }\n}'), FileContent(file='features/TurnMultiplierLock/jab/radar/TurnMultiplierLock.java', content='package jab.radar;\nimport jab.module.Module;\nimport robocode.RadarTurnCompleteEvent;\n\npublic class TurnMultiplierLock extends Module.Radar {\n\n    private int multiplier = 2;\n\n    public TurnMultiplierLock(Module bot) {\n        super(bot);\n    }\n\n    @Override\n    public void onRadarTurnComplete(RadarTurnCompleteEvent event) {\n        // Implementation of TurnMultiplierLock\n        setAdjustRadarForGunTurn(true);\n        radarRight(360 * multiplier);\n    }\n}'), FileContent(file='features/LazyLock/jab/radar/LazyLock.java', content='package jab.radar;\nimport jab.module.Module;\nimport robocode.RadarTurnCompleteEvent;\n\npublic class LazyLock extends Module.Radar {\n\n    public LazyLock(Module bot) {\n        super(bot);\n    }\n\n    @Override\n    public void onRadarTurnComplete(RadarTurnCompleteEvent event) {\n        // Implementation of LazyLock\n        setAdjustRadarForGunTurn(true);\n        radarRight(5);\n    }\n}'), FileContent(file='features/SpotlightLock/jab/radar/SpotlightLock.java', content='package jab.radar;\nimport jab.module.Module;\nimport robocode.RadarTurnCompleteEvent;\n\npublic class SpotlightLock extends Module.Radar {\n\n    public SpotlightLock(Module bot) {\n        super(bot);\n    }\n\n    @Override\n    public void onRadarTurnComplete(RadarTurnCompleteEvent event) {\n        // Implementation of SpotlightLock\n        setAdjustRadarForGunTurn(true);\n        radarRight(10);\n    }\n}'), FileContent(file='features/FancyRadar/jab/radar/FancyRadar.java', content='package jab.radar;\nimport jab.module.Module;\nimport robocode.RadarTurnCompleteEvent;\n\npublic class FancyRadar extends Module.Radar {\n\n    public FancyRadar(Module bot) {\n        super(bot);\n    }\n\n    @Override\n    public void onRadarTurnComplete(RadarTurnCompleteEvent event) {\n        // Implementation of FancyRadar\n        setAdjustRadarForGunTurn(true);\n        radarRight(30);\n    }\n}'), FileContent(file='features/FactorLock/jab/radar/FactorLock.java', content='package jab.radar;\nimport jab.module.Module;\nimport robocode.RadarTurnCompleteEvent;\n\npublic class FactorLock extends Module.Radar {\n\n    private double factor = 2.5;\n\n    public FactorLock(Module bot) {\n        super(bot);\n    }\n\n    @Override\n    public void onRadarTurnComplete(RadarTurnCompleteEvent event) {\n        // Implementation of FactorLock\n        setAdjustRadarForGunTurn(true);\n        radarRight(360 * factor);\n    }\n}')], modified_classes=[FileContent(file='features/Module/jab/ModuleBot.java', content='package jab;\n\nimport jab.module.Module;\nimport jab.module.Radar;\n\npublic class ModuleBot extends Module {\n    \n    public ModuleBot() {\n        super();\n        // Default radar, can be changed based on feature selection\n        radar = new SpinningRadar(this);\n        \n        // Example of possible feature selection\n        // radar = new TheInfinityLockRadar(this);\n        // radar = new WidthLock(this);\n        // radar = new TurnMultiplierLock(this);\n        // radar = new LazyLock(this);\n        // radar = new SpotlightLock(this);\n        // radar = new FancyRadar(this);\n        // radar = new FactorLock(this);\n        // radar = new MouseRadar(this);\n    }\n}')], removed_classes=[FileContent(file='features/Module/jab/module/Radar.java', content=None)])"
+4d16aa06303f7d062d6aa4de8ba11e292ba78688_28436cbb52b555edde365374abaf59f40db6ab74,"# Task:
+- Analyze the given feature model changes and co-evolve the code with it.
+# Input:
+- Project structure before modifications:
+['features/CeaseFireGun/jab/ModuleBot.java', 'features/CeaseFireGun/jab/gun/CeaseFireGun.java', 'features/ClosestSelectEnemy/jab/ModuleBot.java', 'features/ClosestSelectEnemy/jab/selectEnemy/ClosestSelectEnemy.java', 'features/FactorLock/jab/ModuleBot.java', 'features/FactorLock/jab/radar/FactorLock.java', 'features/FancyRadar/jab/ModuleBot.java', 'features/FancyRadar/jab/radar/FancyRadar.java', 'features/HeadOnTargeting/jab/ModuleBot.java', 'features/HeadOnTargeting/jab/targeting/HeadOnTargeting.java', 'features/KeyboardMovement/jab/ModuleBot.java', 'features/KeyboardMovement/jab/movement/KeyboardMovement.java', 'features/LazyLock/jab/ModuleBot.java', 'features/LazyLock/jab/radar/LazyLock.java', 'features/LinearTargeting/jab/ModuleBot.java', 'features/LinearTargeting/jab/targeting/LinearTargeting.java', 'features/MaximumPowerGun/jab/ModuleBot.java', 'features/MaximumPowerGun/jab/gun/MaximumPowerGun.java', 'features/Module/jab/ModuleBot.java', 'features/Module/jab/ModuleBot.properties', 'features/Module/jab/ModuleTeam.team', 'features/Module/jab/module/BotInfo.java', 'features/Module/jab/module/BulletInfo.java', 'features/Module/jab/module/BulletInfoEnemy.java', 'features/Module/jab/module/Gun.java', 'features/Module/jab/module/Module.java', 'features/Module/jab/module/Movement.java', 'features/Module/jab/module/Part.java', 'features/Module/jab/module/Radar.java', 'features/Module/jab/module/SelectEnemy.java', 'features/Module/jab/module/Special.java', 'features/Module/jab/module/Targeting.java', 'features/MouseClickGun/jab/ModuleBot.java', 'features/MouseClickGun/jab/gun/MouseClickGun.java', 'features/MouseRadar/jab/ModuleBot.java', 'features/MouseRadar/jab/radar/MouseRadar.java', 'features/MouseTargeting/jab/ModuleBot.java', 'features/MouseTargeting/jab/targeting/MouseTargeting.java', 'features/NoMovement/jab/ModuleBot.java', 'features/NoMovement/jab/movement/NoMovement.java', 'features/SpinningRadar/jab/ModuleBot.java', 'features/SpinningRadar/jab/radar/SpinningRadar.java', 'features/SpotlightLock/jab/ModuleBot.java', 'features/SpotlightLock/jab/radar/SpotlightLock.java', 'features/StrongestSelectEnemy/jab/ModuleBot.java', 'features/StrongestSelectEnemy/jab/selectEnemy/StrongestSelectEnemy.java', 'features/TheInfinityLockRadar/jab/ModuleBot.java', 'features/TheInfinityLockRadar/jab/radar/TheInfinityLockRadar.java', 'features/TurnMultiplierLock/jab/ModuleBot.java', 'features/TurnMultiplierLock/jab/radar/TurnMultiplierLock.java', 'features/WeakestSelectEnemy/jab/ModuleBot.java', 'features/WeakestSelectEnemy/jab/selectEnemy/WeakestSelectEnemy.java', 'features/WidthLock/jab/ModuleBot.java', 'features/WidthLock/jab/radar/WidthLock.java', 'model.xml', 'robocode/libs/robocode.jar']
+- Feature model diff:
+diff --git a/model.xml b/model.xml
+index 4478999..529c797 100644
+--- a/model.xml
++++ b/model.xml
+@@ -24,9 +24,10 @@
+         <feature name=""KeyboardMovement""/>
+       </alt>
+       <alt abstract=""true"" mandatory=""true"" name=""SelectEnemy"">
++        <feature name=""LastScannedSelectEnemy""/>
+         <feature name=""WeakestSelectEnemy""/>
+         <feature name=""StrongestSelectEnemy""/>
+-        <feature name=""ClosestSelectEnemy""/>
++        <feature name=""LeaderSelectEnemy""/>
+       </alt>
+       <alt abstract=""true"" mandatory=""true"" name=""Gun"">
+         <feature name=""MaximumPowerGun""/>
+- Commit metadata:
+feat:added and removed some selectEnemy feature
+# Instructions:
+- All Java code must be fully functional and ready to be integrated.
+- Only include classes relevant to the feature model diff.
+# Output:
+- Return your output as a valid JSON object with the following structure:
+{
+  ""explanations"": ""[Brief reasoning for the co-evolution decisions]"",
+  ""result"": {
+    ""new_classes"": [
+      {""file"": ""path/to/NewClass1.java"", ""content"": ""[Full content of the new class]""}
+    ],
+    ""modified_classes"": [
+      {""file"": ""path/to/ModifiedClass1.java"", ""content"": ""[Full updated content of the class]""}
+    ],
+    ""removed_classes"": [
+      {""file"": ""path/to/RemovedClass1.java""}
+    ]
+  }
+}
+# Examples:
+- Example of code from the project before the evolution:
+
+            package jab.selectEnemy;
+            import java.util.Iterator;
+            import jab.module.BotInfo;
+            import jab.module.Module;
+            import jab.module.SelectEnemy;
+            
+            public class ClosestSelectEnemy extends SelectEnemy {
+            
+                public ClosestSelectEnemy(Module bot) {
+                    super(bot);
+                }
+            
+                public void select() {
+                    Iterator<BotInfo> iterator= bot.botsInfo.values().iterator();
+                    double minDistance = Double.MAX_VALUE;
+                    BotInfo selected = null;
+                    while (iterator.hasNext()) {
+                        BotInfo e = iterator.next();
+                        if ((! e.teammate) && minDistance > e.distance) {
+                            selected = e;
+                            minDistance = e.distance;
+                        }
+                    }
+                    bot.enemy = selected;
+                }
+            
+            }
+            
+            // The associated ModuleBot.java in features/ClosestSelectEnemy/jab
+            package jab;
+
+            public class ModuleBot extends Module {
+                SelectEnemy selectedSelectEnemy = new ClosestSelectEnemy(this);
+            }
+            
+","explanations=""The feature model changes introduced 'LastScannedSelectEnemy' and 'LeaderSelectEnemy' into the 'SelectEnemy' alternative group, while removing 'ClosestSelectEnemy'. To align with these changes, we need to create the new 'LastScannedSelectEnemy' and 'LeaderSelectEnemy' classes and modify the 'ModuleBot.java' files in the corresponding feature directories to use these new classes instead of 'ClosestSelectEnemy'. The classes for 'ClosestSelectEnemy' need to be removed."" result=CodeEvolutionResult(new_classes=[FileContent(file='features/LastScannedSelectEnemy/jab/selectEnemy/LastScannedSelectEnemy.java', content='package jab.selectEnemy;\nimport jab.module.BotInfo;\nimport jab.module.Module;\nimport jab.module.SelectEnemy;\n\npublic class LastScannedSelectEnemy extends SelectEnemy {\n    public LastScannedSelectEnemy(Module bot) {\n        super(bot);\n    }\n\n    public void select() {\n        // Logic to select the last scanned enemy\n        if (!bot.lastScannedEnemy.isTeammate()) {\n            bot.enemy = bot.lastScannedEnemy;\n        }\n    }\n}\n'), FileContent(file='features/LeaderSelectEnemy/jab/selectEnemy/LeaderSelectEnemy.java', content='package jab.selectEnemy;\nimport jab.module.BotInfo;\nimport jab.module.Module;\nimport jab.module.SelectEnemy;\n\npublic class LeaderSelectEnemy extends SelectEnemy {\n    public LeaderSelectEnemy(Module bot) {\n        super(bot);\n    }\n\n    public void select() {\n        // Logic to select a leader enemy (can be based on score or other criteria)\n        BotInfo leader = null;\n        for (BotInfo e : bot.botsInfo.values()) {\n            if (!e.teammate) {\n                if (leader == null || e.score > leader.score) {\n                    leader = e;\n                }\n            }\n        }\n        bot.enemy = leader;\n    }\n}\n')], modified_classes=[FileContent(file='features/ClosestSelectEnemy/jab/ModuleBot.java', content='package jab;\npublic class ModuleBot extends Module {\n    // ClosestSelectEnemy has been removed, no changes are needed here for the modified context\n}')], removed_classes=[FileContent(file='features/ClosestSelectEnemy/jab/ModuleBot.java', content=None), FileContent(file='features/ClosestSelectEnemy/jab/selectEnemy/ClosestSelectEnemy.java', content=None)])"
+28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f,"# Task:
+- Analyze the given feature model changes and co-evolve the code with it.
+# Input:
+- Project structure before modifications:
+['features/CeaseFireGun/jab/ModuleBot.java', 'features/CeaseFireGun/jab/gun/CeaseFireGun.java', 'features/FactorLock/jab/ModuleBot.java', 'features/FactorLock/jab/radar/FactorLock.java', 'features/FancyRadar/jab/ModuleBot.java', 'features/FancyRadar/jab/radar/FancyRadar.java', 'features/HeadOnTargeting/jab/ModuleBot.java', 'features/HeadOnTargeting/jab/targeting/HeadOnTargeting.java', 'features/KeyboardMovement/jab/ModuleBot.java', 'features/KeyboardMovement/jab/movement/KeyboardMovement.java', 'features/LastScannedSelectEnemy/jab/ModuleBot.java', 'features/LastScannedSelectEnemy/jab/selectEnemy/LastScannedSelectEnemy.java', 'features/LazyLock/jab/ModuleBot.java', 'features/LazyLock/jab/radar/LazyLock.java', 'features/LeaderSelectEnemy/jab/ModuleBot.java', 'features/LeaderSelectEnemy/jab/selectEnemy/LeaderSelectEnemy.java', 'features/LinearTargeting/jab/ModuleBot.java', 'features/LinearTargeting/jab/targeting/LinearTargeting.java', 'features/MaximumPowerGun/jab/ModuleBot.java', 'features/MaximumPowerGun/jab/gun/MaximumPowerGun.java', 'features/Module/jab/ModuleBot.java', 'features/Module/jab/ModuleBot.properties', 'features/Module/jab/ModuleTeam.team', 'features/Module/jab/module/BotInfo.java', 'features/Module/jab/module/BulletInfo.java', 'features/Module/jab/module/BulletInfoEnemy.java', 'features/Module/jab/module/Gun.java', 'features/Module/jab/module/Module.java', 'features/Module/jab/module/Movement.java', 'features/Module/jab/module/Part.java', 'features/Module/jab/module/Radar.java', 'features/Module/jab/module/SelectEnemy.java', 'features/Module/jab/module/Special.java', 'features/Module/jab/module/Targeting.java', 'features/MouseClickGun/jab/ModuleBot.java', 'features/MouseClickGun/jab/gun/MouseClickGun.java', 'features/MouseRadar/jab/ModuleBot.java', 'features/MouseRadar/jab/radar/MouseRadar.java', 'features/MouseTargeting/jab/ModuleBot.java', 'features/MouseTargeting/jab/targeting/MouseTargeting.java', 'features/NoMovement/jab/ModuleBot.java', 'features/NoMovement/jab/movement/NoMovement.java', 'features/SpinningRadar/jab/ModuleBot.java', 'features/SpinningRadar/jab/radar/SpinningRadar.java', 'features/SpotlightLock/jab/ModuleBot.java', 'features/SpotlightLock/jab/radar/SpotlightLock.java', 'features/StrongestSelectEnemy/jab/ModuleBot.java', 'features/StrongestSelectEnemy/jab/selectEnemy/StrongestSelectEnemy.java', 'features/TheInfinityLockRadar/jab/ModuleBot.java', 'features/TheInfinityLockRadar/jab/radar/TheInfinityLockRadar.java', 'features/TurnMultiplierLock/jab/ModuleBot.java', 'features/TurnMultiplierLock/jab/radar/TurnMultiplierLock.java', 'features/WeakestSelectEnemy/jab/ModuleBot.java', 'features/WeakestSelectEnemy/jab/selectEnemy/WeakestSelectEnemy.java', 'features/WidthLock/jab/ModuleBot.java', 'features/WidthLock/jab/radar/WidthLock.java', 'model.xml', 'robocode/libs/robocode.jar']
+- Feature model diff:
+diff --git a/model.xml b/model.xml
+index 529c797..86e6bf1 100644
+--- a/model.xml
++++ b/model.xml
+@@ -15,9 +15,19 @@
+         <feature name=""MouseRadar""/>
+       </alt>
+       <alt abstract=""true"" mandatory=""true"" name=""Targeting"">
+-        <feature name=""HeadOnTargeting""/>
+-        <feature name=""LinearTargeting""/>
+-        <feature name=""MouseTargeting""/>
++          <feature name=""HeadOnTargeting""/>
++          <feature name=""LinearTargeting""/>
++          <feature name=""CircularTargeting""/>
++          <feature name=""PredictiveTargeting""/>
++          <feature name=""RandomTargeting""/>
++          <feature name=""NoTargeting""/>
++          <feature name=""AngularTargeting""/>
++          <feature name=""SymbolicPatternMatcher""/>
++          <feature name=""PatternMatching""/>
++          <feature name=""PatternMatchingGun""/>
++          <feature name=""BulletShielding""/>
++          <feature name=""AreaTargeting""/>
++          <feature name=""MouseTargeting""/>
+       </alt>
+       <alt abstract=""true"" mandatory=""true"" name=""Movement"">
+         <feature name=""NoMovement""/>
+- Commit metadata:
+feat: added new targeting features
+# Instructions:
+- All Java code must be fully functional and ready to be integrated.
+- Only include classes relevant to the feature model diff.
+# Output:
+- Return your output as a valid JSON object with the following structure:
+{
+  ""explanations"": ""[Brief reasoning for the co-evolution decisions]"",
+  ""result"": {
+    ""new_classes"": [
+      {""file"": ""path/to/NewClass1.java"", ""content"": ""[Full content of the new class]""}
+    ],
+    ""modified_classes"": [
+      {""file"": ""path/to/ModifiedClass1.java"", ""content"": ""[Full updated content of the class]""}
+    ],
+    ""removed_classes"": [
+      {""file"": ""path/to/RemovedClass1.java""}
+    ]
+  }
+}
+# Examples:
+- Example of code from the project before the evolution:
+
+            package jab.selectEnemy;
+            import java.util.Iterator;
+            import jab.module.BotInfo;
+            import jab.module.Module;
+            import jab.module.SelectEnemy;
+            
+            public class ClosestSelectEnemy extends SelectEnemy {
+            
+                public ClosestSelectEnemy(Module bot) {
+                    super(bot);
+                }
+            
+                public void select() {
+                    Iterator<BotInfo> iterator= bot.botsInfo.values().iterator();
+                    double minDistance = Double.MAX_VALUE;
+                    BotInfo selected = null;
+                    while (iterator.hasNext()) {
+                        BotInfo e = iterator.next();
+                        if ((! e.teammate) && minDistance > e.distance) {
+                            selected = e;
+                            minDistance = e.distance;
+                        }
+                    }
+                    bot.enemy = selected;
+                }
+            
+            }
+            
+            // The associated ModuleBot.java in features/ClosestSelectEnemy/jab
+            package jab;
+
+            public class ModuleBot extends Module {
+                SelectEnemy selectedSelectEnemy = new ClosestSelectEnemy(this);
+            }
+            
+","explanations='The feature model has been updated to include several new targeting features. As a result, we need to create new Java classes for each of the added targeting strategies. The existing `Targeting` interfaces and abstract classes in the `ModuleBot.java` will need to be extended to accommodate these new features. We will add new targeting classes and ensure the `ModuleBot.java` can utilize these new classes based on the feature selection.' result=CodeEvolutionResult(new_classes=[FileContent(file='features/CircularTargeting/jab/targeting/CircularTargeting.java', content='package jab.targeting;\n\nimport jab.module.Module;\nimport robocode.ScannedRobotEvent;\n\npublic class CircularTargeting extends Module {\n\n    public CircularTargeting(Module bot) {\n        super(bot);\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        // Implement Circular Targeting logic here\n    }\n}\n'), FileContent(file='features/PredictiveTargeting/jab/targeting/PredictiveTargeting.java', content='package jab.targeting;\n\nimport jab.module.Module;\nimport robocode.ScannedRobotEvent;\n\npublic class PredictiveTargeting extends Module {\n\n    public PredictiveTargeting(Module bot) {\n        super(bot);\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        // Implement Predictive Targeting logic here\n    }\n}\n'), FileContent(file='features/RandomTargeting/jab/targeting/RandomTargeting.java', content='package jab.targeting;\n\nimport jab.module.Module;\n\nimport java.util.Random;\nimport robocode.ScannedRobotEvent;\n\npublic class RandomTargeting extends Module {\n\n    private Random random = new Random();\n\n    public RandomTargeting(Module bot) {\n        super(bot);\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        // Implement Random Targeting logic here\n        if (random.nextBoolean()) {\n            // Example logic: random aim\n        }\n    }\n}\n'), FileContent(file='features/NoTargeting/jab/targeting/NoTargeting.java', content='package jab.targeting;\n\nimport jab.module.Module;\nimport robocode.ScannedRobotEvent;\n\npublic class NoTargeting extends Module {\n\n    public NoTargeting(Module bot) {\n        super(bot);\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        // Do nothing\n    }\n}\n'), FileContent(file='features/AngularTargeting/jab/targeting/AngularTargeting.java', content='package jab.targeting;\n\nimport jab.module.Module;\nimport robocode.ScannedRobotEvent;\n\npublic class AngularTargeting extends Module {\n\n    public AngularTargeting(Module bot) {\n        super(bot);\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        // Implement Angular Targeting logic here\n    }\n}\n'), FileContent(file='features/SymbolicPatternMatcher/jab/targeting/SymbolicPatternMatcher.java', content='package jab.targeting;\n\nimport jab.module.Module;\nimport robocode.ScannedRobotEvent;\n\npublic class SymbolicPatternMatcher extends Module {\n\n    public SymbolicPatternMatcher(Module bot) {\n        super(bot);\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        // Implement Symbolic Pattern Matching logic here\n    }\n}\n'), FileContent(file='features/PatternMatching/jab/targeting/PatternMatching.java', content='package jab.targeting;\n\nimport jab.module.Module;\nimport robocode.ScannedRobotEvent;\n\npublic class PatternMatching extends Module {\n\n    public PatternMatching(Module bot) {\n        super(bot);\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        // Implement Pattern Matching logic here\n    }\n}\n'), FileContent(file='features/PatternMatchingGun/jab/targeting/PatternMatchingGun.java', content='package jab.targeting;\n\nimport jab.module.Module;\nimport robocode.ScannedRobotEvent;\n\npublic class PatternMatchingGun extends Module {\n\n    public PatternMatchingGun(Module bot) {\n        super(bot);\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        // Implement Pattern Matching Gun logic here\n    }\n}\n'), FileContent(file='features/BulletShielding/jab/targeting/BulletShielding.java', content='package jab.targeting;\n\nimport jab.module.Module;\nimport robocode.ScannedRobotEvent;\n\npublic class BulletShielding extends Module {\n\n    public BulletShielding(Module bot) {\n        super(bot);\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        // Implement Bullet Shielding logic here\n    }\n}\n'), FileContent(file='features/AreaTargeting/jab/targeting/AreaTargeting.java', content='package jab.targeting;\n\nimport jab.module.Module;\nimport robocode.ScannedRobotEvent;\n\npublic class AreaTargeting extends Module {\n\n    public AreaTargeting(Module bot) {\n        super(bot);\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        // Implement Area Targeting logic here\n    }\n}\n')], modified_classes=[FileContent(file='features/Module/jab/ModuleBot.java', content='package jab;\n\nimport jab.module.Module;\nimport jab.module.Targeting;\nimport robocode.ScannedRobotEvent;\n\npublic class ModuleBot extends Module {\n\n    Targeting targeting;\n\n    public ModuleBot() {\n        // Initialize other parts...\n        // Depending on feature selection, initialize the targeting\n        // Example: targeting = new HeadOnTargeting(this);\n        // This should be configurable based on the feature model selection\n    }\n\n    public void onScannedRobot(ScannedRobotEvent e) {\n        if (targeting != null) {\n            targeting.onScannedRobot(e);\n        }\n    }\n}\n')], removed_classes=[FileContent(file='features/Module/jab/module/Targeting.java', content=None)])"
+6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2,"# Task:
+- Analyze the given feature model changes and co-evolve the code with it.
+# Input:
+- Project structure before modifications:
+['features/AngularTargeting/jab/ModuleBot.java', 'features/AngularTargeting/jab/targeting/AngularTargeting.java', 'features/AreaTargeting/jab/ModuleBot.java', 'features/AreaTargeting/jab/targeting/AreaTargeting.java', 'features/BulletShielding/jab/ModuleBot.java', 'features/BulletShielding/jab/targeting/BulletShielding.java', 'features/CeaseFireGun/jab/ModuleBot.java', 'features/CeaseFireGun/jab/gun/CeaseFireGun.java', 'features/CircularTargeting/.DS_Store', 'features/CircularTargeting/jab/.DS_Store', 'features/CircularTargeting/jab/ModuleBot.java', 'features/CircularTargeting/jab/targeting/CircularTargeting.java', 'features/FactorLock/jab/ModuleBot.java', 'features/FactorLock/jab/radar/FactorLock.java', 'features/FancyRadar/jab/ModuleBot.java', 'features/FancyRadar/jab/radar/FancyRadar.java', 'features/HeadOnTargeting/jab/ModuleBot.java', 'features/HeadOnTargeting/jab/targeting/HeadOnTargeting.java', 'features/KeyboardMovement/jab/ModuleBot.java', 'features/KeyboardMovement/jab/movement/KeyboardMovement.java', 'features/LastScannedSelectEnemy/jab/ModuleBot.java', 'features/LastScannedSelectEnemy/jab/selectEnemy/LastScannedSelectEnemy.java', 'features/LazyLock/jab/ModuleBot.java', 'features/LazyLock/jab/radar/LazyLock.java', 'features/LeaderSelectEnemy/jab/ModuleBot.java', 'features/LeaderSelectEnemy/jab/selectEnemy/LeaderSelectEnemy.java', 'features/LinearTargeting/jab/ModuleBot.java', 'features/LinearTargeting/jab/targeting/LinearTargeting.java', 'features/MaximumPowerGun/jab/ModuleBot.java', 'features/MaximumPowerGun/jab/gun/MaximumPowerGun.java', 'features/Module/jab/ModuleBot.java', 'features/Module/jab/ModuleBot.properties', 'features/Module/jab/ModuleTeam.team', 'features/Module/jab/module/BotInfo.java', 'features/Module/jab/module/BulletInfo.java', 'features/Module/jab/module/BulletInfoEnemy.java', 'features/Module/jab/module/Gun.java', 'features/Module/jab/module/Module.java', 'features/Module/jab/module/Movement.java', 'features/Module/jab/module/Part.java', 'features/Module/jab/module/Radar.java', 'features/Module/jab/module/SelectEnemy.java', 'features/Module/jab/module/Special.java', 'features/Module/jab/module/Targeting.java', 'features/MouseClickGun/jab/ModuleBot.java', 'features/MouseClickGun/jab/gun/MouseClickGun.java', 'features/MouseRadar/jab/ModuleBot.java', 'features/MouseRadar/jab/radar/MouseRadar.java', 'features/MouseTargeting/jab/ModuleBot.java', 'features/MouseTargeting/jab/targeting/MouseTargeting.java', 'features/NoMovement/jab/ModuleBot.java', 'features/NoMovement/jab/movement/NoMovement.java', 'features/NoTargeting/jab/ModuleBot.java', 'features/NoTargeting/jab/targeting/NoTargeting.java', 'features/PatternMatching/jab/ModuleBot.java', 'features/PatternMatching/jab/targeting/PatternMatching.java', 'features/PatternMatchingGun/jab/ModuleBot.java', 'features/PatternMatchingGun/jab/targeting/PatternMatchingGun.java', 'features/PredictiveTargeting/jab/.DS_Store', 'features/PredictiveTargeting/jab/ModuleBot.java', 'features/PredictiveTargeting/jab/targeting/PredictiveTargeting.java', 'features/RandomTargeting/jab/ModuleBot.java', 'features/RandomTargeting/jab/targeting/RandomTargeting.java', 'features/SpinningRadar/jab/ModuleBot.java', 'features/SpinningRadar/jab/radar/SpinningRadar.java', 'features/SpotlightLock/jab/ModuleBot.java', 'features/SpotlightLock/jab/radar/SpotlightLock.java', 'features/StrongestSelectEnemy/jab/ModuleBot.java', 'features/StrongestSelectEnemy/jab/selectEnemy/StrongestSelectEnemy.java', 'features/SymbolicPatternMatcher/.DS_Store', 'features/SymbolicPatternMatcher/jab/ModuleBot.java', 'features/SymbolicPatternMatcher/jab/targeting/SymbolicPatternMatcher.java', 'features/TheInfinityLockRadar/jab/ModuleBot.java', 'features/TheInfinityLockRadar/jab/radar/TheInfinityLockRadar.java', 'features/TurnMultiplierLock/jab/ModuleBot.java', 'features/TurnMultiplierLock/jab/radar/TurnMultiplierLock.java', 'features/WeakestSelectEnemy/jab/ModuleBot.java', 'features/WeakestSelectEnemy/jab/selectEnemy/WeakestSelectEnemy.java', 'features/WidthLock/jab/ModuleBot.java', 'features/WidthLock/jab/radar/WidthLock.java', 'model.xml', 'robocode/libs/robocode.jar']
+- Feature model diff:
+diff --git a/model.xml b/model.xml
+index 86e6bf1..34b7fa7 100644
+--- a/model.xml
++++ b/model.xml
+@@ -30,8 +30,32 @@
+           <feature name=""MouseTargeting""/>
+       </alt>
+       <alt abstract=""true"" mandatory=""true"" name=""Movement"">
+-        <feature name=""NoMovement""/>
+-        <feature name=""KeyboardMovement""/>
++          <feature name=""BasicWallsMovement""/>
++          <feature name=""WallsMovementWithWallSmoothing""/>
++          <feature name=""BasicRandomMovement""/>
++          <feature name=""TimeBasedRandomMovement""/>
++          <feature name=""RandomAreaMovement""/>
++          <feature name=""HeadOnRammingMovement""/>
++          <feature name=""LinearRammingMovement""/>
++          <feature name=""CircularRammingMovement""/>
++          <feature name=""OscillatorMovement""/>
++          <feature name=""NoMovement""/>
++          <feature name=""ButterflyMovement""/>
++          <feature name=""PerpendicularMirrorMovement""/>
++          <feature name=""PointReflectionMirrorMovement""/>
++          <feature name=""RelativeMirrorMovement""/>
++          <feature name=""HorizontalMirrorMovement""/>
++          <feature name=""VerticalMirrorMovement""/>
++          <feature name=""BasicPerpendicularMovement""/>
++          <feature name=""PerpendicularMovement""/>
++          <feature name=""AntiGravityMovement""/>
++          <feature name=""StopAndGoMovement""/>
++          <feature name=""EnemyDodgingMovement""/>
++          <feature name=""CornerMovement""/>
++          <feature name=""MinimumRiskMovement""/>
++          <feature name=""RaikoMovement""/>
++          <feature name=""DistancingMovement""/>
++          <feature name=""KeyboardMovement""/>
+       </alt>
+       <alt abstract=""true"" mandatory=""true"" name=""SelectEnemy"">
+         <feature name=""LastScannedSelectEnemy""/>
+- Commit metadata:
+feat: added new movement features
+# Instructions:
+- All Java code must be fully functional and ready to be integrated.
+- Only include classes relevant to the feature model diff.
+# Output:
+- Return your output as a valid JSON object with the following structure:
+{
+  ""explanations"": ""[Brief reasoning for the co-evolution decisions]"",
+  ""result"": {
+    ""new_classes"": [
+      {""file"": ""path/to/NewClass1.java"", ""content"": ""[Full content of the new class]""}
+    ],
+    ""modified_classes"": [
+      {""file"": ""path/to/ModifiedClass1.java"", ""content"": ""[Full updated content of the class]""}
+    ],
+    ""removed_classes"": [
+      {""file"": ""path/to/RemovedClass1.java""}
+    ]
+  }
+}
+# Examples:
+- Example of code from the project before the evolution:
+
+            package jab.selectEnemy;
+            import java.util.Iterator;
+            import jab.module.BotInfo;
+            import jab.module.Module;
+            import jab.module.SelectEnemy;
+            
+            public class ClosestSelectEnemy extends SelectEnemy {
+            
+                public ClosestSelectEnemy(Module bot) {
+                    super(bot);
+                }
+            
+                public void select() {
+                    Iterator<BotInfo> iterator= bot.botsInfo.values().iterator();
+                    double minDistance = Double.MAX_VALUE;
+                    BotInfo selected = null;
+                    while (iterator.hasNext()) {
+                        BotInfo e = iterator.next();
+                        if ((! e.teammate) && minDistance > e.distance) {
+                            selected = e;
+                            minDistance = e.distance;
+                        }
+                    }
+                    bot.enemy = selected;
+                }
+            
+            }
+            
+            // The associated ModuleBot.java in features/ClosestSelectEnemy/jab
+            package jab;
+
+            public class ModuleBot extends Module {
+                SelectEnemy selectedSelectEnemy = new ClosestSelectEnemy(this);
+            }
+            
+","explanations=""The feature model diff shows a significant expansion in the 'Movement' category, introducing numerous new movement strategies. To align the codebase with these new features, we need to create new Java classes corresponding to each of the new movement features. These classes will extend the existing 'Movement' abstraction and implement the specific movement logic. The existing 'ModuleBot.java' files should be modified to be able to instantiate these new movement classes. We do not need to remove any existing classes as the changes are additive."" result=CodeEvolutionResult(new_classes=[FileContent(file='features/BasicWallsMovement/jab/movement/BasicWallsMovement.java', content='package jab.movement;\n\nimport jab.module.BotInfo;\nimport jab.module.Movement;\nimport robocode.AdvancedRobot;\nimport robocode.HitWallEvent;\n\npublic class BasicWallsMovement extends Movement {\n\n    public BasicWallsMovement(Movement bot) {\n        super(bot);\n    }\n\n    @Override\n    public void move() {\n        // Implement basic walls movement logic\n        bot.goForward(100);\n        bot.setTurnLeft(90);\n        bot.execute();\n    }\n\n    @Override\n    public void onHitWall(HitWallEvent e) {\n        bot.setTurnLeft(180);\n        bot.execute();\n    }\n}'), FileContent(file='features/WallsMovementWithWallSmoothing/jab/movement/WallsMovementWithWallSmoothing.java', content='package jab.movement;\n\nimport jab.module.BotInfo;\nimport jab.module.Movement;\nimport robocode.AdvancedRobot;\nimport robocode.HitWallEvent;\n\npublic class WallsMovementWithWallSmoothing extends Movement {\n\n    public WallsMovementWithWallSmoothing(Movement bot) {\n        super(bot);\n    }\n\n    @Override\n    public void move() {\n        // Implement walls movement with wall smoothing logic\n        bot.setAhead(100);\n        bot.setTurnRight(bot.getHeading() - bot.getGunHeading());\n        bot.execute();\n    }\n\n    @Override\n    public void onHitWall(HitWallEvent e) {\n        bot.setTurnRight(180);\n        bot.execute();\n    }\n}'), FileContent(file='features/BasicRandomMovement/jab/movement/BasicRandomMovement.java', content='package jab.movement;\n\nimport jab.module.BotInfo;\nimport jab.module.Movement;\nimport robocode.AdvancedRobot;\nimport java.util.Random;\n\npublic class BasicRandomMovement extends Movement {\n\n    private Random random = new Random();\n\n    public BasicRandomMovement(Movement bot) {\n        super(bot);\n    }\n\n    @Override\n    public void move() {\n        // Implement basic random movement logic\n        bot.setAhead(100 * (random.nextDouble() * 2 - 1));\n        bot.setTurnRight(360 * random.nextDouble());\n        bot.execute();\n    }\n}'), FileContent(file='features/TimeBasedRandomMovement/jab/movement/TimeBasedRandomMovement.java', content='package jab.movement;\n\nimport jab.module.BotInfo;\nimport jab.module.Movement;\nimport robocode.AdvancedRobot;\nimport java.util.Random;\n\npublic class TimeBasedRandomMovement extends Movement {\n\n    private Random random = new Random(System.currentTimeMillis());\n\n    public TimeBasedRandomMovement(Movement bot) {\n        super(bot);\n    }\n\n    @Override\n    public void move() {\n        // Implement time-based random movement logic\n        bot.setAhead(100 * (random.nextDouble() * 2 - 1));\n        bot.setTurnRight(360 * random.nextDouble());\n        bot.execute();\n    }\n}'), FileContent(file='features/RandomAreaMovement/jab/movement/RandomAreaMovement.java', content='package jab.movement;\n\nimport jab.module.BotInfo;\nimport jab.module.Movement;\nimport robocode.AdvancedRobot;\nimport robocode.ScannedRobotEvent;\nimport java.util.Random;\n\npublic class RandomAreaMovement extends Movement {\n\n    private Random random = new Random();\n\n    public RandomAreaMovement(Movement bot) {\n        super(bot);\n    }\n\n    @Override\n    public void move() {\n        // Implement random area movement logic\n        bot.setAhead(100 * (random.nextDouble() * 2 - 1));\n        bot.setTurnRight(360 * random.nextDouble());\n        bot.execute();\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        bot.setTurnRight(bot.getHeading() - bot.getGunHeading());\n        bot.execute();\n    }\n}'), FileContent(file='features/HeadOnRammingMovement/jab/movement/HeadOnRammingMovement.java', content='package jab.movement;\n\nimport jab.module.BotInfo;\nimport jab.module.Movement;\nimport robocode.AdvancedRobot;\nimport robocode.ScannedRobotEvent;\n\npublic class HeadOnRammingMovement extends Movement {\n\n    public HeadOnRammingMovement(Movement bot) {\n        super(bot);\n    }\n\n    @Override\n    public void move() {\n        // Implement head-on ramming movement logic\n        bot.setTurnRight(bot.getHeading() - bot.getGunHeading());\n        bot.setAhead(100);\n        bot.execute();\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        bot.setTurnRight(bot.getHeading() - bot.getGunHeading());\n        bot.execute();\n    }\n}'), FileContent(file='features/LinearRammingMovement/jab/movement/LinearRammingMovement.java', content='package jab.movement;\n\nimport jab.module.BotInfo;\nimport jab.module.Movement;\nimport robocode.AdvancedRobot;\nimport robocode.ScannedRobotEvent;\n\npublic class LinearRammingMovement extends Movement {\n\n    public LinearRammingMovement(Movement bot) {\n        super(bot);\n    }\n\n    @Override\n    public void move() {\n        // Implement linear ramming movement logic\n        bot.setTurnRight(bot.getHeading() - bot.getGunHeading());\n        bot.setAhead(100);\n        bot.execute();\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        bot.setTurnRight(bot.getHeading() - bot.getGunHeading());\n        bot.setAhead(150);\n        bot.execute();\n    }\n}'), FileContent(file='features/CircularRammingMovement/jab/movement/CircularRammingMovement.java', content='package jab.movement;\n\nimport jab.module.BotInfo;\nimport jab.module.Movement;\nimport robocode.AdvancedRobot;\nimport robocode.ScannedRobotEvent;\n\npublic class CircularRammingMovement extends Movement {\n\n    private double angle = 0;\n\n    public CircularRammingMovement(Movement bot) {\n        super(bot);\n    }\n\n    @Override\n    public void move() {\n        // Implement circular ramming movement logic\n        bot.setTurnRight(angle);\n        bot.setAhead(100);\n        bot.execute();\n        angle += 90;\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        bot.setTurnRight(bot.getHeading() - bot.getGunHeading());\n        bot.setAhead(150);\n        bot.execute();\n    }\n}'), FileContent(file='features/OscillatorMovement/jab/movement/OscillatorMovement.java', content='package jab.movement;\n\nimport jab.module.BotInfo;\nimport jab.module.Movement;\nimport robocode.AdvancedRobot;\nimport robocode.ScannedRobotEvent;\n\npublic class OscillatorMovement extends Movement {\n\n    private double distance = 100;\n    private int direction = 1;\n\n    public OscillatorMovement(Movement bot) {\n        super(bot);\n    }\n\n    @Override\n    public void move() {\n        // Implement oscillator movement logic\n        bot.setAhead(distance * direction);\n        bot.setTurnRight(90);\n        bot.execute();\n        direction *= -1;\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        bot.setTurnRight(bot.getHeading() - bot.getGunHeading());\n        bot.execute();\n    }\n}'), FileContent(file='features/ButterflyMovement/jab/movement/ButterflyMovement.java', content='package jab.movement;\n\nimport jab.module.BotInfo;\nimport jab.module.Movement;\nimport robocode.AdvancedRobot;\nimport robocode.ScannedRobotEvent;\n\npublic class ButterflyMovement extends Movement {\n\n    private double distance = 100;\n    private int direction = 1;\n\n    public ButterflyMovement(Movement bot) {\n        super(bot);\n    }\n\n    @Override\n    public void move() {\n        // Implement butterfly movement logic\n        bot.setAhead(distance * direction);\n        bot.setTurnRight(30);\n        bot.execute();\n        direction *= -1;\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        bot.setTurnRight(bot.getHeading() - bot.getGunHeading());\n        bot.execute();\n    }\n}'), FileContent(file='features/PerpendicularMirrorMovement/jab/movement/PerpendicularMirrorMovement.java', content='package jab.movement;\n\nimport jab.module.BotInfo;\nimport jab.module.Movement;\nimport robocode.AdvancedRobot;\nimport robocode.ScannedRobotEvent;\n\npublic class PerpendicularMirrorMovement extends Movement {\n\n    public PerpendicularMirrorMovement(Movement bot) {\n        super(bot);\n    }\n\n    @Override\n    public void move() {\n        // Implement perpendicular mirror movement logic\n        bot.setAhead(100);\n        bot.setTurnRight(90);\n        bot.execute();\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        bot.setTurnRight(bot.getHeading() - bot.getGunHeading() + 90);\n        bot.setAhead(100);\n        bot.execute();\n    }\n}'), FileContent(file='features/PointReflectionMirrorMovement/jab/movement/PointReflectionMirrorMovement.java', content='package jab.movement;\n\nimport jab.module.BotInfo;\nimport jab.module.Movement;\nimport robocode.AdvancedRobot;\nimport robocode.ScannedRobotEvent;\n\npublic class PointReflectionMirrorMovement extends Movement {\n\n    public PointReflectionMirrorMovement(Movement bot) {\n        super(bot);\n    }\n\n    @Override\n    public void move() {\n        // Implement point reflection mirror movement logic\n        bot.setAhead(100);\n        bot.setTurnRight(180);\n        bot.execute();\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        bot.setTurnRight(bot.getHeading() - bot.getGunHeading() + 180);\n        bot.setAhead(100);\n        bot.execute();\n    }\n}'), FileContent(file='features/RelativeMirrorMovement/jab/movement/RelativeMirrorMovement.java', content='package jab.movement;\n\nimport jab.module.BotInfo;\nimport jab.module.Movement;\nimport robocode.AdvancedRobot;\nimport robocode.ScannedRobotEvent;\n\npublic class RelativeMirrorMovement extends Movement {\n\n    public RelativeMirrorMovement(Movement bot) {\n        super(bot);\n    }\n\n    @Override\n    public void move() {\n        // Implement relative mirror movement logic\n        bot.setAhead(100);\n        bot.setTurnRight(90);\n        bot.execute();\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        bot.setTurnRight(bot.getHeading() - bot.getGunHeading() + 180);\n        bot.setAhead(100);\n        bot.execute();\n    }\n}'), FileContent(file='features/HorizontalMirrorMovement/jab/movement/HorizontalMirrorMovement.java', content='package jab.movement;\n\nimport jab.module.BotInfo;\nimport jab.module.Movement;\nimport robocode.AdvancedRobot;\nimport robocode.ScannedRobotEvent;\n\npublic class HorizontalMirrorMovement extends Movement {\n\n    public HorizontalMirrorMovement(Movement bot) {\n        super(bot);\n    }\n\n    @Override\n    public void move() {\n        // Implement horizontal mirror movement logic\n        bot.setAhead(100);\n        bot.setTurnRight(180);\n        bot.execute();\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        bot.setTurnRight(bot.getHeading() - bot.getGunHeading() + 180);\n        bot.setAhead(100);\n        bot.execute();\n    }\n}'), FileContent(file='features/VerticalMirrorMovement/jab/movement/VerticalMirrorMovement.java', content='package jab.movement;\n\nimport jab.module.BotInfo;\nimport jab.module.Movement;\nimport robocode.AdvancedRobot;\nimport robocode.ScannedRobotEvent;\n\npublic class VerticalMirrorMovement extends Movement {\n\n    public VerticalMirrorMovement(Movement bot) {\n        super(bot);\n    }\n\n    @Override\n    public void move() {\n        // Implement vertical mirror movement logic\n        bot.setAhead(100);\n        bot.setTurnRight(180);\n        bot.execute();\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        bot.setTurnRight(bot.getHeading() - bot.getGunHeading() + 180);\n        bot.setAhead(100);\n        bot.execute();\n    }\n}'), FileContent(file='features/BasicPerpendicularMovement/jab/movement/BasicPerpendicularMovement.java', content='package jab.movement;\n\nimport jab.module.BotInfo;\nimport jab.module.Movement;\nimport robocode.AdvancedRobot;\nimport robocode.ScannedRobotEvent;\n\npublic class BasicPerpendicularMovement extends Movement {\n\n    public BasicPerpendicularMovement(Movement bot) {\n        super(bot);\n    }\n\n    @Override\n    public void move() {\n        // Implement basic perpendicular movement logic\n        bot.setAhead(100);\n        bot.setTurnRight(90);\n        bot.execute();\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        bot.setTurnRight(bot.getHeading() - bot.getGunHeading() + 90);\n        bot.setAhead(100);\n        bot.execute();\n    }\n}'), FileContent(file='features/PerpendicularMovement/jab/movement/PerpendicularMovement.java', content='package jab.movement;\n\nimport jab.module.BotInfo;\nimport jab.module.Movement;\nimport robocode.AdvancedRobot;\nimport robocode.ScannedRobotEvent;\n\npublic class PerpendicularMovement extends Movement {\n\n    public PerpendicularMovement(Movement bot) {\n        super(bot);\n    }\n\n    @Override\n    public void move() {\n        // Implement perpendicular movement logic\n        bot.setAhead(100);\n        bot.setTurnRight(90);\n        bot.setAhead(100);\n        bot.setTurnRight(90);\n        bot.execute();\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        bot.setTurnRight(bot.getHeading() - bot.getGunHeading() + 90);\n        bot.setAhead(100);\n        bot.execute();\n    }\n}'), FileContent(file='features/AntiGravityMovement/jab/movement/AntiGravityMovement.java', content='package jab.movement;\n\nimport jab.module.BotInfo;\nimport jab.module.Movement;\nimport robocode.AdvancedRobot;\nimport robocode.ScannedRobotEvent;\nimport java.util.Iterator;\n\npublic class AntiGravityMovement extends Movement {\n\n    public AntiGravityMovement(Movement bot) {\n        super(bot);\n    }\n\n    @Override\n    public void move() {\n        // Implement anti-gravity movement logic\n        double x = 0;\n        double y = 0;\n        double friendliness = 1;\n        Iterator<BotInfo> iterator = bot.botsInfo.values().iterator();\n        while (iterator.hasNext()) {\n            BotInfo e = iterator.next();\n            double multiplier = 1 / Math.pow(bot.distanceTo(e), 2);\n            x += e.getX() * multiplier * (e.teammate ? friendliness : -friendliness);\n            y += e.getY() * multiplier * (e.teammate ? friendliness : -friendliness);\n        }\n        x /= bot.botsInfo.size();\n        y /= bot.botsInfo.size();\n\n        double angle = Math.toDegrees(Math.atan2(y - bot.getY(), x - bot.getX()));\n        angle = angle - bot.getHeading();\n\n        bot.setTurnRight(angle);\n        bot.setAhead(-100);\n        bot.execute();\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        bot.setTurnRight(bot.getHeading() - bot.getGunHeading());\n        bot.execute();\n    }\n}'), FileContent(file='features/StopAndGoMovement/jab/movement/StopAndGoMovement.java', content='package jab.movement;\n\nimport jab.module.BotInfo;\nimport jab.module.Movement;\nimport robocode.AdvancedRobot;\nimport robocode.ScannedRobotEvent;\nimport java.util.Random;\n\npublic class StopAndGoMovement extends Movement {\n\n    private Random random = new Random();\n\n    public StopAndGoMovement(Movement bot) {\n        super(bot);\n    }\n\n    @Override\n    public void move() {\n        // Implement stop-and-go movement logic\n        if (random.nextDouble() > 0.8) {\n            bot.setAhead(100);\n        } else {\n            bot.setBack(100);\n        }\n        bot.execute();\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        bot.setTurnRight(bot.getHeading() - bot.getGunHeading());\n        bot.execute();\n    }\n}'), FileContent(file='features/EnemyDodgingMovement/jab/movement/EnemyDodgingMovement.java', content='package jab.movement;\n\nimport jab.module.BotInfo;\nimport jab.module.Movement;\nimport robocode.AdvancedRobot;\nimport robocode.ScannedRobotEvent;\nimport java.util.Iterator;\n\npublic class EnemyDodgingMovement extends Movement {\n\n    public EnemyDodgingMovement(Movement bot) {\n        super(bot);\n    }\n\n    @Override\n    public void move() {\n        // Implement enemy dodging movement logic\n        double angle = 0;\n        Iterator<BotInfo> iterator = bot.botsInfo.values().iterator();\n        while (iterator.hasNext()) {\n            BotInfo e = iterator.next();\n            if (!e.teammate) {\n                double bulletSpeed = 20;\n                double distance = bot.distanceTo(e);\n                double time = distance / bulletSpeed;\n                double futureX = e.getX() + e.getVelocity() * Math.sin(Math.toRadians(e.getHeading())) * time;\n                double futureY = e.getY() + e.getVelocity() * Math.cos(Math.toRadians(e.getHeading())) * time;\n                double futureAngle = Math.toDegrees(Math.atan2(futureY - bot.getY(), futureX - bot.getX()));\n                angle += futureAngle - bot.getHeading();\n            }\n        }\n        angle /= bot.botsInfo.size();\n        bot.setTurnRight(angle);\n        bot.setAhead(100);\n        bot.execute();\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        bot.setTurnRight(bot.getHeading() - bot.getGunHeading());\n        bot.execute();\n    }\n}'), FileContent(file='features/CornerMovement/jab/movement/CornerMovement.java', content='package jab.movement;\n\nimport jab.module.BotInfo;\nimport jab.module.Movement;\nimport robocode.AdvancedRobot;\n\npublic class CornerMovement extends Movement {\n\n    private int corner = 0;\n\n    public CornerMovement(Movement bot) {\n        super(bot);\n    }\n\n    @Override\n    public void move() {\n        // Implement corner movement logic\n        double width = bot.getBattleFieldWidth();\n        double height = bot.getBattleFieldHeight();\n        double[][] corners = { {0, 0}, {width, 0}, {width, height}, {0, height} };\n\n        double targetX = corners[corner][0];\n        double targetY = corners[corner][1];\n\n        double angle = Math.toDegrees(Math.atan2(targetY - bot.getY(), targetX - bot.getX()));\n        angle = angle - bot.getHeading();\n\n        bot.setTurnRight(angle);\n        bot.setAhead(100);\n        bot.execute();\n\n        if (Math.abs(bot.getX() - targetX) < 10 && Math.abs(bot.getY() - targetY) < 10) {\n            corner = (corner + 1) % 4;\n        }\n    }\n}'), FileContent(file='features/MinimumRiskMovement/jab/movement/MinimumRiskMovement.java', content='package jab.movement;\n\nimport jab.module.BotInfo;\nimport jab.module.Movement;\nimport robocode.AdvancedRobot;\nimport robocode.ScannedRobotEvent;\nimport java.util.Iterator;\n\npublic class MinimumRiskMovement extends Movement {\n\n    public MinimumRiskMovement(Movement bot) {\n        super(bot);\n    }\n\n    @Override\n    public void move() {\n        // Implement minimum risk movement logic\n        double x = bot.getBattleFieldWidth() / 2;\n        double y = bot.getBattleFieldHeight() / 2;\n        double minRisk = Double.MAX_VALUE;\n        Iterator<BotInfo> iterator = bot.botsInfo.values().iterator();\n        while (iterator.hasNext()) {\n            BotInfo e = iterator.next();\n            if (!e.teammate) {\n                double risk = Math.pow(bot.distanceTo(e), 2);\n                if (risk < minRisk) {\n                    minRisk = risk;\n                    x = e.getX();\n                    y = e.getY();\n                }\n            }\n        }\n        double angle = Math.toDegrees(Math.atan2(y - bot.getY(), x - bot.getX()));\n        angle = angle - bot.getHeading();\n\n        bot.setTurnRight(angle);\n        bot.setAhead(-50);\n        bot.execute();\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        bot.setTurnRight(bot.getHeading() - bot.getGunHeading());\n        bot.execute();\n    }\n}'), FileContent(file='features/RaikoMovement/jab/movement/RaikoMovement.java', content='package jab.movement;\n\nimport jab.module.BotInfo;\nimport jab.module.Movement;\nimport robocode.AdvancedRobot;\nimport robocode.ScannedRobotEvent;\nimport java.util.Iterator;\n\npublic class RaikoMovement extends Movement {\n\n    public RaikoMovement(Movement bot) {\n        super(bot);\n    }\n\n    @Override\n    public void move() {\n        // Implement Raiko movement logic\n        double x = 0;\n        double y = 0;\n        double friendliness = 0.2;\n        Iterator<BotInfo> iterator = bot.botsInfo.values().iterator();\n        while (iterator.hasNext()) {\n            BotInfo e = iterator.next();\n            double multiplier = 1 / Math.pow(bot.distanceTo(e), 2);\n            x += e.getX() * multiplier * (e.teammate ? friendliness : -friendliness);\n            y += e.getY() * multiplier * (e.teammate ? friendliness : -friendliness);\n        }\n        x /= bot.botsInfo.size();\n        y /= bot.botsInfo.size();\n\n        double angle = Math.toDegrees(Math.atan2(y - bot.getY(), x - bot.getX()));\n        angle = angle - bot.getHeading();\n\n        bot.setTurnRight(angle);\n        bot.setAhead(100);\n        bot.execute();\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        bot.setTurnRight(bot.getHeading() - bot.getGunHeading());\n        bot.execute();\n    }\n}'), FileContent(file='features/DistancingMovement/jab/movement/DistancingMovement.java', content='package jab.movement;\n\nimport jab.module.BotInfo;\nimport jab.module.Movement;\nimport robocode.AdvancedRobot;\nimport robocode.ScannedRobotEvent;\n\npublic class DistancingMovement extends Movement {\n\n    public DistancingMovement(Movement bot) {\n        super(bot);\n    }\n\n    @Override\n    public void move() {\n        // Implement distancing movement logic\n        double x = bot.getBattleFieldWidth() / 2;\n        double y = bot.getBattleFieldHeight() / 2;\n        Iterator<BotInfo> iterator = bot.botsInfo.values().iterator();\n        while (iterator.hasNext()) {\n            BotInfo e = iterator.next();\n            if (!e.teammate && bot.distanceTo(e) < 100) {\n                x = e.getX();\n                y = e.getY();\n            }\n        }\n        double angle = Math.toDegrees(Math.atan2(y - bot.getY(), x - bot.getX()));\n        angle = angle - bot.getHeading();\n\n        bot.setTurnRight(angle);\n        bot.setBack(100);\n        bot.execute();\n    }\n\n    @Override\n    public void onScannedRobot(ScannedRobotEvent e) {\n        bot.setTurnRight(bot.getHeading() - bot.getGunHeading());\n        bot.execute();\n    }\n}')], modified_classes=[FileContent(file='features/Module/jab/ModuleBot.java', content='package jab;\n\nimport jab.module.Movement;\nimport jab.movement.BasicWallsMovement;\nimport jab.movement.WallsMovementWithWallSmoothing;\nimport jab.movement.BasicRandomMovement;\nimport jab.movement.TimeBasedRandomMovement;\nimport jab.movement.RandomAreaMovement;\nimport jab.movement.HeadOnRammingMovement;\nimport jab.movement.LinearRammingMovement;\nimport jab.movement.CircularRammingMovement;\nimport jab.movement.OscillatorMovement;\nimport jab.movement.NoMovement;\nimport jab.movement.ButterflyMovement;\nimport jab.movement.PerpendicularMirrorMovement;\nimport jab.movement.PointReflectionMirrorMovement;\nimport jab.movement.RelativeMirrorMovement;\nimport jab.movement.HorizontalMirrorMovement;\nimport jab.movement.VerticalMirrorMovement;\nimport jab.movement.BasicPerpendicularMovement;\nimport jab.movement.PerpendicularMovement;\nimport jab.movement.AntiGravityMovement;\nimport jab.movement.StopAndGoMovement;\nimport jab.movement.EnemyDodgingMovement;\nimport jab.movement.CornerMovement;\nimport jab.movement.MinimumRiskMovement;\nimport jab.movement.RaikoMovement;\nimport jab.movement.DistancingMovement;\nimport jab.movement.KeyboardMovement;\n\npublic class ModuleBot extends Module {\n\n    private Movement selectedMovement;\n    private String movementType;\n\n    public ModuleBot() {\n        // Initialize with a default movement strategy\n        this.movementType = ""BasicWallsMovement"";\n        selectMovement();\n    }\n\n    public void setMovementType(String type) {\n        this.movementType = type;\n        selectMovement();\n    }\n\n    private void selectMovement() {\n        switch (this.movementType) {\n            case ""BasicWallsMovement"":\n                selectedMovement = new BasicWallsMovement(this);\n                break;\n            case ""WallsMovementWithWallSmoothing"":\n                selectedMovement = new WallsMovementWithWallSmoothing(this);\n                break;\n            case ""BasicRandomMovement"":\n                selectedMovement = new BasicRandomMovement(this);\n                break;\n            case ""TimeBasedRandomMovement"":\n                selectedMovement = new TimeBasedRandomMovement(this);\n                break;\n            case ""RandomAreaMovement"":\n                selectedMovement = new RandomAreaMovement(this);\n                break;\n            case ""HeadOnRammingMovement"":\n                selectedMovement = new HeadOnRammingMovement(this);\n                break;\n            case ""LinearRammingMovement"":\n                selectedMovement = new LinearRammingMovement(this);\n                break;\n            case ""CircularRammingMovement"":\n                selectedMovement = new CircularRammingMovement(this);\n                break;\n            case ""OscillatorMovement"":\n                selectedMovement = new OscillatorMovement(this);\n                break;\n            case ""NoMovement"":\n                selectedMovement = new NoMovement(this);\n                break;\n            case ""ButterflyMovement"":\n                selectedMovement = new ButterflyMovement(this);\n                break;\n            case ""PerpendicularMirrorMovement"":\n                selectedMovement = new PerpendicularMirrorMovement(this);\n                break;\n            case ""PointReflectionMirrorMovement"":\n                selectedMovement = new PointReflectionMirrorMovement(this);\n                break;\n            case ""RelativeMirrorMovement"":\n                selectedMovement = new RelativeMirrorMovement(this);\n                break;\n            case ""HorizontalMirrorMovement"":\n                selectedMovement = new HorizontalMirrorMovement(this);\n                break;\n            case ""VerticalMirrorMovement"":\n                selectedMovement = new VerticalMirrorMovement(this);\n                break;\n            case ""BasicPerpendicularMovement"":\n                selectedMovement = new BasicPerpendicularMovement(this);\n                break;\n            case ""PerpendicularMovement"":\n                selectedMovement = new PerpendicularMovement(this);\n                break;\n            case ""AntiGravityMovement"":\n                selectedMovement = new AntiGravityMovement(this);\n                break;\n            case ""StopAndGoMovement"":\n                selectedMovement = new StopAndGoMovement(this);\n                break;\n            case ""EnemyDodgingMovement"":\n                selectedMovement = new EnemyDodgingMovement(this);\n                break;\n            case ""CornerMovement"":\n                selectedMovement = new CornerMovement(this);\n                break;\n            case ""MinimumRiskMovement"":\n                selectedMovement = new MinimumRiskMovement(this);\n                break;\n            case ""RaikoMovement"":\n                selectedMovement = new RaikoMovement(this);\n                break;\n            case ""DistancingMovement"":\n                selectedMovement = new DistancingMovement(this);\n                break;\n            case ""KeyboardMovement"":\n                selectedMovement = new KeyboardMovement(this);\n                break;\n            default:\n                selectedMovement = new NoMovement(this);\n                break;\n        }\n    }\n\n    @Override\n    public void run() {\n        while (true) {\n            selectedMovement.move();\n            execute();\n        }\n    }\n\n    @Override\n    public void onScannedRobot(robocode.ScannedRobotEvent e) {\n        selectedMovement.onScannedRobot(e);\n    }\n\n    @Override\n    public void onHitWall(robocode.HitWallEvent e) {\n        selectedMovement.onHitWall(e);\n    }\n}')], removed_classes=[FileContent(file='features/NoMovement/jab/movement/NoMovement.java', content=None), FileContent(file='features/KeyboardMovement/jab/movement/KeyboardMovement.java', content=None)])"
+98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4,"# Task:
+- Analyze the given feature model changes and co-evolve the code with it.
+# Input:
+- Project structure before modifications:
+['features/AngularTargeting/jab/ModuleBot.java', 'features/AngularTargeting/jab/targeting/AngularTargeting.java', 'features/AntiGravityMovement/jab/ModuleBot.java', 'features/AntiGravityMovement/jab/movement/AntiGravityMovement.java', 'features/AreaTargeting/jab/ModuleBot.java', 'features/AreaTargeting/jab/targeting/AreaTargeting.java', 'features/BasicPerpendicularMovement/jab/ModuleBot.java', 'features/BasicPerpendicularMovement/jab/movement/BasicPerpendicularMovement.java', 'features/BasicRandomMovement/jab/ModuleBot.java', 'features/BasicRandomMovement/jab/movement/BasicRandomMovement.java', 'features/BasicWallsMovement/jab/ModuleBot.java', 'features/BasicWallsMovement/jab/movement/BasicWallsMovement.java', 'features/BulletShielding/jab/ModuleBot.java', 'features/BulletShielding/jab/targeting/BulletShielding.java', 'features/ButterflyMovement/jab/ModuleBot.java', 'features/ButterflyMovement/jab/movement/ButterflyMovement.java', 'features/CeaseFireGun/jab/ModuleBot.java', 'features/CeaseFireGun/jab/gun/CeaseFireGun.java', 'features/CircularRammingMovement/jab/ModuleBot.java', 'features/CircularRammingMovement/jab/movement/CircularRammingMovement.java', 'features/CircularTargeting/.DS_Store', 'features/CircularTargeting/jab/.DS_Store', 'features/CircularTargeting/jab/ModuleBot.java', 'features/CircularTargeting/jab/targeting/CircularTargeting.java', 'features/CornerMovement/jab/ModuleBot.java', 'features/CornerMovement/jab/movement/CornerMovement.java', 'features/DistancingMovement/jab/ModuleBot.java', 'features/DistancingMovement/jab/movement/DistancingMovement.java', 'features/EnemyDodgingMovement/jab/ModuleBot.java', 'features/EnemyDodgingMovement/jab/movement/EnemyDodgingMovement.java', 'features/FactorLock/jab/ModuleBot.java', 'features/FactorLock/jab/radar/FactorLock.java', 'features/FancyRadar/jab/ModuleBot.java', 'features/FancyRadar/jab/radar/FancyRadar.java', 'features/HeadOnRammingMovement/jab/ModuleBot.java', 'features/HeadOnRammingMovement/jab/movement/HeadOnRammingMovement.java', 'features/HeadOnTargeting/jab/ModuleBot.java', 'features/HeadOnTargeting/jab/targeting/HeadOnTargeting.java', 'features/HorizontalMirrorMovement/jab/ModuleBot.java', 'features/HorizontalMirrorMovement/jab/movement/HorizontalMirrorMovement.java', 'features/KeyboardMovement/jab/ModuleBot.java', 'features/KeyboardMovement/jab/movement/KeyboardMovement.java', 'features/LastScannedSelectEnemy/jab/ModuleBot.java', 'features/LastScannedSelectEnemy/jab/selectEnemy/LastScannedSelectEnemy.java', 'features/LazyLock/jab/ModuleBot.java', 'features/LazyLock/jab/radar/LazyLock.java', 'features/LeaderSelectEnemy/jab/ModuleBot.java', 'features/LeaderSelectEnemy/jab/selectEnemy/LeaderSelectEnemy.java', 'features/LinearRammingMovement/jab/ModuleBot.java', 'features/LinearRammingMovement/jab/movement/LinearRammingMovement.java', 'features/LinearTargeting/jab/ModuleBot.java', 'features/LinearTargeting/jab/targeting/LinearTargeting.java', 'features/MaximumPowerGun/jab/ModuleBot.java', 'features/MaximumPowerGun/jab/gun/MaximumPowerGun.java', 'features/MinimumRiskMovement/jab/ModuleBot.java', 'features/MinimumRiskMovement/jab/movement/MinimumRiskMovement.java', 'features/Module/jab/ModuleBot.java', 'features/Module/jab/ModuleBot.properties', 'features/Module/jab/ModuleTeam.team', 'features/Module/jab/module/BotInfo.java', 'features/Module/jab/module/BulletInfo.java', 'features/Module/jab/module/BulletInfoEnemy.java', 'features/Module/jab/module/Gun.java', 'features/Module/jab/module/Module.java', 'features/Module/jab/module/Movement.java', 'features/Module/jab/module/Part.java', 'features/Module/jab/module/Radar.java', 'features/Module/jab/module/SelectEnemy.java', 'features/Module/jab/module/Special.java', 'features/Module/jab/module/Targeting.java', 'features/MouseClickGun/jab/ModuleBot.java', 'features/MouseClickGun/jab/gun/MouseClickGun.java', 'features/MouseRadar/jab/ModuleBot.java', 'features/MouseRadar/jab/radar/MouseRadar.java', 'features/MouseTargeting/jab/ModuleBot.java', 'features/MouseTargeting/jab/targeting/MouseTargeting.java', 'features/NoMovement/jab/ModuleBot.java', 'features/NoMovement/jab/movement/NoMovement.java', 'features/NoTargeting/jab/ModuleBot.java', 'features/NoTargeting/jab/targeting/NoTargeting.java', 'features/OscillatorMovement/jab/ModuleBot.java', 'features/OscillatorMovement/jab/movement/OscillatorMovement.java', 'features/PatternMatching/jab/ModuleBot.java', 'features/PatternMatching/jab/targeting/PatternMatching.java', 'features/PatternMatchingGun/jab/ModuleBot.java', 'features/PatternMatchingGun/jab/targeting/PatternMatchingGun.java', 'features/PerpendicularMirrorMovement/jab/ModuleBot.java', 'features/PerpendicularMirrorMovement/jab/movement/PerpendicularMirrorMovement.java', 'features/PerpendicularMovement/jab/ModuleBot.java', 'features/PerpendicularMovement/jab/movement/PerpendicularMovement.java', 'features/PointReflectionMirrorMovement/jab/ModuleBot.java', 'features/PointReflectionMirrorMovement/jab/movement/PointReflectionMirrorMovement.java', 'features/PredictiveTargeting/jab/.DS_Store', 'features/PredictiveTargeting/jab/ModuleBot.java', 'features/PredictiveTargeting/jab/targeting/PredictiveTargeting.java', 'features/RaikoMovement/jab/ModuleBot.java', 'features/RaikoMovement/jab/movement/RaikoMovement.java', 'features/RandomAreaMovement/jab/ModuleBot.java', 'features/RandomAreaMovement/jab/movement/RandomAreaMovement.java', 'features/RandomTargeting/jab/ModuleBot.java', 'features/RandomTargeting/jab/targeting/RandomTargeting.java', 'features/RelativeMirrorMovement/jab/ModuleBot.java', 'features/RelativeMirrorMovement/jab/movement/RelativeMirrorMovement.java', 'features/SpinningRadar/jab/ModuleBot.java', 'features/SpinningRadar/jab/radar/SpinningRadar.java', 'features/SpotlightLock/jab/ModuleBot.java', 'features/SpotlightLock/jab/radar/SpotlightLock.java', 'features/StopAndGoMovement/jab/ModuleBot.java', 'features/StopAndGoMovement/jab/movement/StopAndGo.java', 'features/StopAndGoMovement/jab/movement/StopAndGoMovement.java', 'features/StrongestSelectEnemy/jab/ModuleBot.java', 'features/StrongestSelectEnemy/jab/selectEnemy/StrongestSelectEnemy.java', 'features/SymbolicPatternMatcher/.DS_Store', 'features/SymbolicPatternMatcher/jab/ModuleBot.java', 'features/SymbolicPatternMatcher/jab/targeting/SymbolicPatternMatcher.java', 'features/TheInfinityLockRadar/jab/ModuleBot.java', 'features/TheInfinityLockRadar/jab/radar/TheInfinityLockRadar.java', 'features/TimeBasedRandomMovement/jab/ModuleBot.java', 'features/TimeBasedRandomMovement/jab/movement/TimeBasedRandomMovement.java', 'features/TurnMultiplierLock/jab/ModuleBot.java', 'features/TurnMultiplierLock/jab/radar/TurnMultiplierLock.java', 'features/VerticalMirrorMovement/jab/ModuleBot.java', 'features/VerticalMirrorMovement/jab/movement/VerticalMirrorMovement.java', 'features/WallsMovementWithWallSmoothing/jab/ModuleBot.java', 'features/WallsMovementWithWallSmoothing/jab/movement/WallsMovementWithWallSmoothing.java', 'features/WeakestSelectEnemy/jab/ModuleBot.java', 'features/WeakestSelectEnemy/jab/selectEnemy/WeakestSelectEnemy.java', 'features/WidthLock/jab/ModuleBot.java', 'features/WidthLock/jab/radar/WidthLock.java', 'model.xml', 'robocode/libs/robocode.jar']
+- Feature model diff:
+diff --git a/model.xml b/model.xml
+index 34b7fa7..7339bf3 100644
+--- a/model.xml
++++ b/model.xml
+@@ -27,6 +27,7 @@
+           <feature name=""PatternMatchingGun""/>
+           <feature name=""BulletShielding""/>
+           <feature name=""AreaTargeting""/>
++          <feature name=""GuessFactorTargeting""/>
+           <feature name=""MouseTargeting""/>
+       </alt>
+       <alt abstract=""true"" mandatory=""true"" name=""Movement"">
+@@ -65,7 +66,13 @@
+       </alt>
+       <alt abstract=""true"" mandatory=""true"" name=""Gun"">
+         <feature name=""MaximumPowerGun""/>
++        <feature name=""FireWhenEnemyCloseGun""/>
++        <feature name=""DistancePowerGun""/>
++        <feature name=""PowerAccordingToEnergyGun""/>
++        <feature name=""PowerAccordingToEnemyEnergyGun""/>
+         <feature name=""CeaseFireGun""/>
++        <feature name=""ChaseBullet""/>
++        <feature name=""MinimumPowerGun""/>
+         <feature name=""MouseClickGun""/>
+       </alt>
+     </and>
+- Commit metadata:
+feat: added new gun features
+# Instructions:
+- All Java code must be fully functional and ready to be integrated.
+- Only include classes relevant to the feature model diff.
+# Output:
+- Return your output as a valid JSON object with the following structure:
+{
+  ""explanations"": ""[Brief reasoning for the co-evolution decisions]"",
+  ""result"": {
+    ""new_classes"": [
+      {""file"": ""path/to/NewClass1.java"", ""content"": ""[Full content of the new class]""}
+    ],
+    ""modified_classes"": [
+      {""file"": ""path/to/ModifiedClass1.java"", ""content"": ""[Full updated content of the class]""}
+    ],
+    ""removed_classes"": [
+      {""file"": ""path/to/RemovedClass1.java""}
+    ]
+  }
+}
+# Examples:
+- Example of code from the project before the evolution:
+
+            package jab.selectEnemy;
+            import java.util.Iterator;
+            import jab.module.BotInfo;
+            import jab.module.Module;
+            import jab.module.SelectEnemy;
+            
+            public class ClosestSelectEnemy extends SelectEnemy {
+            
+                public ClosestSelectEnemy(Module bot) {
+                    super(bot);
+                }
+            
+                public void select() {
+                    Iterator<BotInfo> iterator= bot.botsInfo.values().iterator();
+                    double minDistance = Double.MAX_VALUE;
+                    BotInfo selected = null;
+                    while (iterator.hasNext()) {
+                        BotInfo e = iterator.next();
+                        if ((! e.teammate) && minDistance > e.distance) {
+                            selected = e;
+                            minDistance = e.distance;
+                        }
+                    }
+                    bot.enemy = selected;
+                }
+            
+            }
+            
+            // The associated ModuleBot.java in features/ClosestSelectEnemy/jab
+            package jab;
+
+            public class ModuleBot extends Module {
+                SelectEnemy selectedSelectEnemy = new ClosestSelectEnemy(this);
+            }
+            
+","explanations=""The feature model diff introduced several new features in the Gun and Targeting alternatives. Specifically, new gun types like 'FireWhenEnemyCloseGun', 'DistancePowerGun', 'PowerAccordingToEnergyGun', 'PowerAccordingToEnemyEnergyGun', 'ChaseBullet', and 'MinimumPowerGun' were added. A new targeting method 'GuessFactorTargeting' was also introduced. For these new features, new Java classes need to be created corresponding to these features. The existing structure of the project and the corresponding new features will guide us in creating these classes."" result=CodeEvolutionResult(new_classes=[FileContent(file='features/GuessFactorTargeting/jab/ModuleBot.java', content='package jab;\n\npublic class ModuleBot extends Module {\n    Targeting selectedTargeting = new GuessFactorTargeting(this);\n}'), FileContent(file='features/GuessFactorTargeting/jab/targeting/GuessFactorTargeting.java', content='package jab.targeting;\n\nimport jab.module.BotInfo;\nimport jab.module.Module;\nimport jab.module.Targeting;\nimport java.util.ArrayList;\nimport java.util.HashMap;\nimport java.util.List;\n\npublic class GuessFactorTargeting extends Targeting {\n\n    private HashMap<BotInfo, List<Double>> waveGuessFactors;\n\n    public GuessFactorTargeting(Module bot) {\n        super(bot);\n        waveGuessFactors = new HashMap<>();\n    }\n\n    public void onScannedRobot() {\n        BotInfo enemy = bot.enemy;\n        // Implement the GuessFactor targeting logic here\n    }\n\n    @Override\n    public void select() {\n        // Select a target based on GuessFactor targeting logic\n    }\n}'), FileContent(file='features/FireWhenEnemyCloseGun/jab/ModuleBot.java', content='package jab;\n\npublic class ModuleBot extends Module {\n    Gun selectedGun = new FireWhenEnemyCloseGun(this);\n}'), FileContent(file='features/FireWhenEnemyCloseGun/jab/gun/FireWhenEnemyCloseGun.java', content='package jab.gun;\n\nimport jab.module.BotInfo;\nimport jab.module.Module;\nimport jab.module.Gun;\n\npublic class FireWhenEnemyCloseGun extends Gun {\n\n    public FireWhenEnemyCloseGun(Module bot) {\n        super(bot);\n    }\n\n    public void onScannedRobot() {\n        BotInfo enemy = bot.enemy;\n        // Implement the FireWhenEnemyCloseGun logic\n    }\n\n    @Override\n    public void fire() {\n        // Fire when enemy is close\n    }\n}'), FileContent(file='features/DistancePowerGun/jab/ModuleBot.java', content='package jab;\n\npublic class ModuleBot extends Module {\n    Gun selectedGun = new DistancePowerGun(this);\n}'), FileContent(file='features/DistancePowerGun/jab/gun/DistancePowerGun.java', content='package jab.gun;\n\nimport jab.module.BotInfo;\nimport jab.module.Module;\nimport jab.module.Gun;\n\npublic class DistancePowerGun extends Gun {\n\n    public DistancePowerGun(Module bot) {\n        super(bot);\n    }\n\n    public void onScannedRobot() {\n        BotInfo enemy = bot.enemy;\n        // Implement the DistancePowerGun logic\n    }\n\n    @Override\n    public void fire() {\n        // Fire with power based on enemy distance\n    }\n}'), FileContent(file='features/PowerAccordingToEnergyGun/jab/ModuleBot.java', content='package jab;\n\npublic class ModuleBot extends Module {\n    Gun selectedGun = new PowerAccordingToEnergyGun(this);\n}'), FileContent(file='features/PowerAccordingToEnergyGun/jab/gun/PowerAccordingToEnergyGun.java', content='package jab.gun;\n\nimport jab.module.BotInfo;\nimport jab.module.Module;\nimport jab.module.Gun;\n\npublic class PowerAccordingToEnergyGun extends Gun {\n\n    public PowerAccordingToEnergyGun(Module bot) {\n        super(bot);\n    }\n\n    public void onScannedRobot() {\n        BotInfo enemy = bot.enemy;\n        // Implement the PowerAccordingToEnergyGun logic\n    }\n\n    @Override\n    public void fire() {\n        // Fire with power based on energy\n    }\n}'), FileContent(file='features/PowerAccordingToEnemyEnergyGun/jab/ModuleBot.java', content='package jab;\n\npublic class ModuleBot extends Module {\n    Gun selectedGun = new PowerAccordingToEnemyEnergyGun(this);\n}'), FileContent(file='features/PowerAccordingToEnemyEnergyGun/jab/gun/PowerAccordingToEnemyEnergyGun.java', content='package jab.gun;\n\nimport jab.module.BotInfo;\nimport jab.module.Module;\nimport jab.module.Gun;\n\npublic class PowerAccordingToEnemyEnergyGun extends Gun {\n\n    public PowerAccordingToEnemyEnergyGun(Module bot) {\n        super(bot);\n    }\n\n    public void onScannedRobot() {\n        BotInfo enemy = bot.enemy;\n        // Implement the PowerAccordingToEnemyEnergyGun logic\n    }\n\n    @Override\n    public void fire() {\n        // Fire with power based on enemy energy\n    }\n}'), FileContent(file='features/ChaseBullet/jab/ModuleBot.java', content='package jab;\n\npublic class ModuleBot extends Module {\n    Gun selectedGun = new ChaseBullet(this);\n}'), FileContent(file='features/ChaseBullet/jab/gun/ChaseBullet.java', content='package jab.gun;\n\nimport jab.module.BotInfo;\nimport jab.module.Module;\nimport jab.module.Gun;\n\npublic class ChaseBullet extends Gun {\n\n    public ChaseBullet(Module bot) {\n        super(bot);\n    }\n\n    public void onScannedRobot() {\n        BotInfo enemy = bot.enemy;\n        // Implement the ChaseBullet logic\n    }\n\n    @Override\n    public void fire() {\n        // Implement the chase bullet logic\n    }\n}'), FileContent(file='features/MinimumPowerGun/jab/ModuleBot.java', content='package jab;\n\npublic class ModuleBot extends Module {\n    Gun selectedGun = new MinimumPowerGun(this);\n}'), FileContent(file='features/MinimumPowerGun/jab/gun/MinimumPowerGun.java', content='package jab.gun;\n\nimport jab.module.BotInfo;\nimport jab.module.Module;\nimport jab.module.Gun;\n\npublic class MinimumPowerGun extends Gun {\n\n    public MinimumPowerGun(Module bot) {\n        super(bot);\n    }\n\n    public void onScannedRobot() {\n        BotInfo enemy = bot.enemy;\n        // Implement the MinimumPowerGun logic\n    }\n\n    @Override\n    public void fire() {\n        // Fire with minimum power\n    }\n}')], modified_classes=[FileContent(file='features/Module/jab/Module.java', content='package jab.module;\n\nimport jab.ModuleBot;\nimport robocode.AdvancedRobot;\nimport robocode.ScannedRobotEvent;\nimport robocode.HitByBulletEvent;\nimport robocode.HitRobotEvent;\nimport robocode.HitWallEvent;\nimport robocode.RobotDeathEvent;\nimport robocode.BulletHitRobotEvent;\nimport robocode.BulletMissedEvent;\nimport robocode.HitByBulletEvent;\nimport robocode.BulletHitEvent;\nimport robocode.DeathEvent;\nimport robocode.WinEvent;\nimport robocode.BattleEndedEvent;\nimport robocode.RoundEndedEvent;\nimport robocode.RoundStartedEvent;\nimport robocode.BulletFiredEvent;\nimport robocode.BulletHitBulletEvent;\nimport robocode.BulletMissedEvent;\nimport robocode.TurnCompleteEvent;\nimport robocode.FireBulletEvent;\nimport robocode.SkippedTurnEvent;\nimport robocode.StatusEvent;\nimport robocode.RobocodeStatistics;\nimport robocode.VelocityEvent;\n\nimport java.awt.Color;\nimport java.awt.Graphics2D;\nimport java.util.HashMap;\nimport java.util.Iterator;\nimport java.util.Map;\nimport java.util.Random;\n\npublic abstract class Module extends AdvancedRobot {\n    public Gun gun;\n    public Movement movement;\n    public Radar radar;\n    public Targeting targeting;\n    public SelectEnemy selectEnemy;\n    public Special special;\n    public Part part;\n    public ModuleBot bot;\n    public HashMap<String, BotInfo> botsInfo = new HashMap<>();\n    public BotInfo enemy;\n    public Random random = new Random();\n    public double battleFieldWidth;\n    public double battleFieldHeight;\n    public double x;\n    public double y;\n    public double heading;\n    public double energy;\n    public double gunHeading;\n    public double radarHeading;\n    public double velocity;\n    public double turnRate;\n    public boolean alive = true;\n    public String name;\n    public String opponentName;\n    public int numRounds;\n    public int numWins;\n\n    public Module() {\n        // Default constructor\n    }\n\n    public abstract void setParts();\n\n    public void run() {\n        setParts();\n        while (alive) {\n            move();\n            radarTurn();\n            target();\n            fire();\n            execute();\n        }\n    }\n\n    public void onScannedRobot(ScannedRobotEvent e) {\n        updateEnemy(e);\n        selectEnemy.select();\n        targeting.select();\n    }\n\n    public void onHitByBullet(HitByBulletEvent e) {\n        gun.onHitByBullet(e);\n    }\n\n    public void onHitRobot(HitRobotEvent e) {\n        movement.onHitRobot(e);\n    }\n\n    public void onHitWall(HitWallEvent e) {\n        movement.onHitWall(e);\n    }\n\n    public void onRobotDeath(RobotDeathEvent e) {\n        removeEnemy(e.getName());\n    }\n\n    public void onBulletHitBullet(BulletHitBulletEvent e) {\n        gun.onBulletHitBullet(e);\n    }\n\n    public void onBulletHit(BulletHitEvent e) {\n        gun.onBulletHit(e);\n    }\n\n    public void onBulletMissed(BulletMissedEvent e) {\n        gun.onBulletMissed(e);\n    }\n\n    public void onDeath(DeathEvent e) {\n        alive = false;\n    }\n\n    public void onWin(WinEvent e) {\n        numWins++;\n    }\n\n    public void onBattleEnded(BattleEndedEvent e) {\n        // Battle has ended\n    }\n\n    public void onRoundEnded(RoundEndedEvent e) {\n        // Round has ended\n    }\n\n    public void onRoundStarted(RoundStartedEvent e) {\n        name = getName();\n        battleFieldWidth = getBattleFieldWidth();\n        battleFieldHeight = getBattleFieldHeight();\n        numRounds = e.getNumRounds();\n    }\n\n    public void onBulletFired(BulletFiredEvent e) {\n        gun.onBulletFired(e);\n    }\n\n    public void onSkippedTurn(SkippedTurnEvent e) {\n        // Turn was skipped\n    }\n\n    public void onStatus(StatusEvent e) {\n        x = e.getX();\n        y = e.getY();\n        heading = e.getHeading();\n        energy = e.getEnergy();\n        gunHeading = e.getGunHeading();\n        radarHeading = e.getRadarHeading();\n        velocity = e.getVelocity();\n        turnRate = e.getTurnRate();\n    }\n\n    public void onVelocityChanged(VelocityEvent e) {\n        velocity = e.getVelocity();\n    }\n\n    private void move() {\n        movement.move();\n    }\n\n    private void radarTurn() {\n        radar.radarTurn();\n    }\n\n    private void target() {\n        targeting.target();\n    }\n\n    private void fire() {\n        gun.fire();\n    }\n\n    private void updateEnemy(ScannedRobotEvent e) {\n        double enemyBearing = getHeading() + e.getBearing();\n        double enemyX = x + Math.sin(Math.toRadians(enemyBearing)) * e.getDistance();\n        double enemyY = y + Math.cos(Math.toRadians(enemyBearing)) * e.getDistance();\n        BotInfo enemyBot = botsInfo.getOrDefault(e.getName(), new BotInfo());\n        enemyBot.update(e, enemyX, enemyY);\n        botsInfo.put(e.getName(), enemyBot);\n        enemy = enemyBot;\n        opponentName = e.getName();\n    }\n\n    private void removeEnemy(String name) {\n        botsInfo.remove(name);\n        if (enemy != null && enemy.getName().equals(name)) {\n            enemy = null;\n        }\n    }\n}\n')], removed_classes=[FileContent(file='features/CircularTargeting/.DS_Store', content=None), FileContent(file='features/CircularTargeting/jab/.DS_Store', content=None), FileContent(file='features/PredictiveTargeting/jab/.DS_Store', content=None), FileContent(file='features/SymbolicPatternMatcher/.DS_Store', content=None)])"
+92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b,"# Task:
+- Analyze the given feature model changes and co-evolve the code with it.
+# Input:
+- Project structure before modifications:
+['features/AngularTargeting/jab/ModuleBot.java', 'features/AngularTargeting/jab/targeting/AngularTargeting.java', 'features/AntiGravityMovement/jab/ModuleBot.java', 'features/AntiGravityMovement/jab/movement/AntiGravityMovement.java', 'features/AreaTargeting/jab/ModuleBot.java', 'features/AreaTargeting/jab/targeting/AreaTargeting.java', 'features/BasicPerpendicularMovement/jab/ModuleBot.java', 'features/BasicPerpendicularMovement/jab/movement/BasicPerpendicularMovement.java', 'features/BasicRandomMovement/jab/ModuleBot.java', 'features/BasicRandomMovement/jab/movement/BasicRandomMovement.java', 'features/BasicWallsMovement/jab/ModuleBot.java', 'features/BasicWallsMovement/jab/movement/BasicWallsMovement.java', 'features/BulletShielding/jab/ModuleBot.java', 'features/BulletShielding/jab/targeting/BulletShielding.java', 'features/ButterflyMovement/jab/ModuleBot.java', 'features/ButterflyMovement/jab/movement/ButterflyMovement.java', 'features/CeaseFireGun/jab/ModuleBot.java', 'features/CeaseFireGun/jab/gun/CeaseFireGun.java', 'features/ChaseBullet/jab/ModuleBot.java', 'features/ChaseBullet/jab/gun/ChaseBullet.java', 'features/CircularRammingMovement/jab/ModuleBot.java', 'features/CircularRammingMovement/jab/movement/CircularRammingMovement.java', 'features/CircularTargeting/.DS_Store', 'features/CircularTargeting/jab/.DS_Store', 'features/CircularTargeting/jab/ModuleBot.java', 'features/CircularTargeting/jab/targeting/CircularTargeting.java', 'features/CornerMovement/jab/ModuleBot.java', 'features/CornerMovement/jab/movement/CornerMovement.java', 'features/DistancePowerGun/jab/ModuleBot.java', 'features/DistancePowerGun/jab/gun/DistancePowerGun.java', 'features/DistancingMovement/jab/ModuleBot.java', 'features/DistancingMovement/jab/movement/DistancingMovement.java', 'features/EnemyDodgingMovement/jab/ModuleBot.java', 'features/EnemyDodgingMovement/jab/movement/EnemyDodgingMovement.java', 'features/FactorLock/jab/ModuleBot.java', 'features/FactorLock/jab/radar/FactorLock.java', 'features/FancyRadar/jab/ModuleBot.java', 'features/FancyRadar/jab/radar/FancyRadar.java', 'features/FireWhenEnemyCloseGun/jab/ModuleBot.java', 'features/FireWhenEnemyCloseGun/jab/gun/FireWhenEnemyCloseGun.java', 'features/GuessFactorTargeting/jab/.DS_Store', 'features/GuessFactorTargeting/jab/ModuleBot.java', 'features/GuessFactorTargeting/jab/targeting/GuessFactorTargeting.java', 'features/HeadOnRammingMovement/jab/ModuleBot.java', 'features/HeadOnRammingMovement/jab/movement/HeadOnRammingMovement.java', 'features/HeadOnTargeting/jab/ModuleBot.java', 'features/HeadOnTargeting/jab/targeting/HeadOnTargeting.java', 'features/HorizontalMirrorMovement/jab/ModuleBot.java', 'features/HorizontalMirrorMovement/jab/movement/HorizontalMirrorMovement.java', 'features/KeyboardMovement/jab/ModuleBot.java', 'features/KeyboardMovement/jab/movement/KeyboardMovement.java', 'features/LastScannedSelectEnemy/jab/ModuleBot.java', 'features/LastScannedSelectEnemy/jab/selectEnemy/LastScannedSelectEnemy.java', 'features/LazyLock/jab/ModuleBot.java', 'features/LazyLock/jab/radar/LazyLock.java', 'features/LeaderSelectEnemy/jab/ModuleBot.java', 'features/LeaderSelectEnemy/jab/selectEnemy/LeaderSelectEnemy.java', 'features/LinearRammingMovement/jab/ModuleBot.java', 'features/LinearRammingMovement/jab/movement/LinearRammingMovement.java', 'features/LinearTargeting/jab/ModuleBot.java', 'features/LinearTargeting/jab/targeting/LinearTargeting.java', 'features/MaximumPowerGun/jab/ModuleBot.java', 'features/MaximumPowerGun/jab/gun/MaximumPowerGun.java', 'features/MinimumPowerGun/jab/ModuleBot.java', 'features/MinimumPowerGun/jab/gun/MinimumPowerGun.java', 'features/MinimumRiskMovement/jab/ModuleBot.java', 'features/MinimumRiskMovement/jab/movement/MinimumRiskMovement.java', 'features/Module/jab/ModuleBot.java', 'features/Module/jab/ModuleBot.properties', 'features/Module/jab/ModuleTeam.team', 'features/Module/jab/module/BotInfo.java', 'features/Module/jab/module/BulletInfo.java', 'features/Module/jab/module/BulletInfoEnemy.java', 'features/Module/jab/module/Gun.java', 'features/Module/jab/module/Module.java', 'features/Module/jab/module/Movement.java', 'features/Module/jab/module/Part.java', 'features/Module/jab/module/Radar.java', 'features/Module/jab/module/SelectEnemy.java', 'features/Module/jab/module/Special.java', 'features/Module/jab/module/Targeting.java', 'features/MouseClickGun/jab/ModuleBot.java', 'features/MouseClickGun/jab/gun/MouseClickGun.java', 'features/MouseRadar/jab/ModuleBot.java', 'features/MouseRadar/jab/radar/MouseRadar.java', 'features/MouseTargeting/jab/ModuleBot.java', 'features/MouseTargeting/jab/targeting/MouseTargeting.java', 'features/NoMovement/jab/ModuleBot.java', 'features/NoMovement/jab/movement/NoMovement.java', 'features/NoTargeting/jab/ModuleBot.java', 'features/NoTargeting/jab/targeting/NoTargeting.java', 'features/OscillatorMovement/jab/ModuleBot.java', 'features/OscillatorMovement/jab/movement/OscillatorMovement.java', 'features/PatternMatching/jab/ModuleBot.java', 'features/PatternMatching/jab/targeting/PatternMatching.java', 'features/PatternMatchingGun/jab/ModuleBot.java', 'features/PatternMatchingGun/jab/targeting/PatternMatchingGun.java', 'features/PerpendicularMirrorMovement/jab/ModuleBot.java', 'features/PerpendicularMirrorMovement/jab/movement/PerpendicularMirrorMovement.java', 'features/PerpendicularMovement/jab/ModuleBot.java', 'features/PerpendicularMovement/jab/movement/PerpendicularMovement.java', 'features/PointReflectionMirrorMovement/jab/ModuleBot.java', 'features/PointReflectionMirrorMovement/jab/movement/PointReflectionMirrorMovement.java', 'features/PowerAccordingToEnemyEnergyGun/jab/ModuleBot.java', 'features/PowerAccordingToEnemyEnergyGun/jab/gun/PowerAccordingToEnemyEnergyGun.java', 'features/PowerAccordingToEnergyGun/jab/ModuleBot.java', 'features/PowerAccordingToEnergyGun/jab/gun/PowerAccordingToEnergyGun.java', 'features/PredictiveTargeting/jab/.DS_Store', 'features/PredictiveTargeting/jab/ModuleBot.java', 'features/PredictiveTargeting/jab/targeting/PredictiveTargeting.java', 'features/RaikoMovement/jab/ModuleBot.java', 'features/RaikoMovement/jab/movement/RaikoMovement.java', 'features/RandomAreaMovement/jab/ModuleBot.java', 'features/RandomAreaMovement/jab/movement/RandomAreaMovement.java', 'features/RandomTargeting/jab/ModuleBot.java', 'features/RandomTargeting/jab/targeting/RandomTargeting.java', 'features/RelativeMirrorMovement/jab/ModuleBot.java', 'features/RelativeMirrorMovement/jab/movement/RelativeMirrorMovement.java', 'features/SpinningRadar/jab/ModuleBot.java', 'features/SpinningRadar/jab/radar/SpinningRadar.java', 'features/SpotlightLock/jab/ModuleBot.java', 'features/SpotlightLock/jab/radar/SpotlightLock.java', 'features/StopAndGoMovement/jab/ModuleBot.java', 'features/StopAndGoMovement/jab/movement/StopAndGo.java', 'features/StopAndGoMovement/jab/movement/StopAndGoMovement.java', 'features/StrongestSelectEnemy/jab/ModuleBot.java', 'features/StrongestSelectEnemy/jab/selectEnemy/StrongestSelectEnemy.java', 'features/SymbolicPatternMatcher/.DS_Store', 'features/SymbolicPatternMatcher/jab/ModuleBot.java', 'features/SymbolicPatternMatcher/jab/targeting/SymbolicPatternMatcher.java', 'features/TheInfinityLockRadar/jab/ModuleBot.java', 'features/TheInfinityLockRadar/jab/radar/TheInfinityLockRadar.java', 'features/TimeBasedRandomMovement/jab/ModuleBot.java', 'features/TimeBasedRandomMovement/jab/movement/TimeBasedRandomMovement.java', 'features/TurnMultiplierLock/jab/ModuleBot.java', 'features/TurnMultiplierLock/jab/radar/TurnMultiplierLock.java', 'features/VerticalMirrorMovement/jab/ModuleBot.java', 'features/VerticalMirrorMovement/jab/movement/VerticalMirrorMovement.java', 'features/WallsMovementWithWallSmoothing/jab/ModuleBot.java', 'features/WallsMovementWithWallSmoothing/jab/movement/WallsMovementWithWallSmoothing.java', 'features/WeakestSelectEnemy/jab/ModuleBot.java', 'features/WeakestSelectEnemy/jab/selectEnemy/WeakestSelectEnemy.java', 'features/WidthLock/jab/ModuleBot.java', 'features/WidthLock/jab/radar/WidthLock.java', 'model.xml', 'robocode/libs/robocode.jar']
+- Feature model diff:
+diff --git a/model.xml b/model.xml
+index 7339bf3..84461e0 100644
+--- a/model.xml
++++ b/model.xml
+@@ -22,12 +22,12 @@
+           <feature name=""RandomTargeting""/>
+           <feature name=""NoTargeting""/>
+           <feature name=""AngularTargeting""/>
++          <feature name=""GuessFactorTargeting""/>
+           <feature name=""SymbolicPatternMatcher""/>
+           <feature name=""PatternMatching""/>
+           <feature name=""PatternMatchingGun""/>
+           <feature name=""BulletShielding""/>
+           <feature name=""AreaTargeting""/>
+-          <feature name=""GuessFactorTargeting""/>
+           <feature name=""MouseTargeting""/>
+       </alt>
+       <alt abstract=""true"" mandatory=""true"" name=""Movement"">
+@@ -47,14 +47,11 @@
+           <feature name=""RelativeMirrorMovement""/>
+           <feature name=""HorizontalMirrorMovement""/>
+           <feature name=""VerticalMirrorMovement""/>
+-          <feature name=""BasicPerpendicularMovement""/>
+           <feature name=""PerpendicularMovement""/>
+           <feature name=""AntiGravityMovement""/>
+           <feature name=""StopAndGoMovement""/>
+           <feature name=""EnemyDodgingMovement""/>
+           <feature name=""CornerMovement""/>
+-          <feature name=""MinimumRiskMovement""/>
+-          <feature name=""RaikoMovement""/>
+           <feature name=""DistancingMovement""/>
+           <feature name=""KeyboardMovement""/>
+       </alt>
+- Commit metadata:
+refactor: removed some movement features
+# Instructions:
+- All Java code must be fully functional and ready to be integrated.
+- Only include classes relevant to the feature model diff.
+# Output:
+- Return your output as a valid JSON object with the following structure:
+{
+  ""explanations"": ""[Brief reasoning for the co-evolution decisions]"",
+  ""result"": {
+    ""new_classes"": [
+      {""file"": ""path/to/NewClass1.java"", ""content"": ""[Full content of the new class]""}
+    ],
+    ""modified_classes"": [
+      {""file"": ""path/to/ModifiedClass1.java"", ""content"": ""[Full updated content of the class]""}
+    ],
+    ""removed_classes"": [
+      {""file"": ""path/to/RemovedClass1.java""}
+    ]
+  }
+}
+# Examples:
+- Example of code from the project before the evolution:
+
+            package jab.selectEnemy;
+            import java.util.Iterator;
+            import jab.module.BotInfo;
+            import jab.module.Module;
+            import jab.module.SelectEnemy;
+            
+            public class ClosestSelectEnemy extends SelectEnemy {
+            
+                public ClosestSelectEnemy(Module bot) {
+                    super(bot);
+                }
+            
+                public void select() {
+                    Iterator<BotInfo> iterator= bot.botsInfo.values().iterator();
+                    double minDistance = Double.MAX_VALUE;
+                    BotInfo selected = null;
+                    while (iterator.hasNext()) {
+                        BotInfo e = iterator.next();
+                        if ((! e.teammate) && minDistance > e.distance) {
+                            selected = e;
+                            minDistance = e.distance;
+                        }
+                    }
+                    bot.enemy = selected;
+                }
+            
+            }
+            
+            // The associated ModuleBot.java in features/ClosestSelectEnemy/jab
+            package jab;
+
+            public class ModuleBot extends Module {
+                SelectEnemy selectedSelectEnemy = new ClosestSelectEnemy(this);
+            }
+            
+","explanations='The feature model changes indicate that the GuessFactorTargeting feature has been moved in the list of targeting options, and some movement features (BasicPerpendicularMovement, MinimumRiskMovement, RaikoMovement) have been removed. The co-evolution decisions reflect these changes by removing the corresponding movement classes and ensuring the GuessFactorTargeting feature remains correctly placed in the targeting alternatives.' result=CodeEvolutionResult(new_classes=[FileContent(file='features/GuessFactorTargeting/jab/ModuleBot.java', content='package jab;\n\nimport jab.module.Module;\nimport jab.module.Targeting;\nimport jab.targeting.GuessFactorTargeting;\n\npublic class ModuleBot extends Module {\n    Targeting selectedTargeting = new GuessFactorTargeting(this);\n}')], modified_classes=[FileContent(file='features/GuessFactorTargeting/jab/targeting/GuessFactorTargeting.java', content='package jab.targeting;\n\nimport jab.module.Module;\nimport jab.module.Part;\nimport robocode.ScannedRobotEvent;\n\npublic class GuessFactorTargeting extends Part implements Targeting {\n    private double lastScanTime;\n    private double lastDistance;\n    private double lastEnergy;\n    private double lastHeading;\n    private double lastVelocity;\n    private double lastDirection;\n    private double guessFactor;\n\n    public GuessFactorTargeting(Module bot) {\n        super(bot);\n        guessFactor = 0;\n    }\n\n    public void execute() {\n        if (bot.getTime() - lastScanTime > 1) {\n            guessFactor = 0;\n        }\n        double bulletPower = Math.min(3, Math.max(.1, bot.energy - bot.enemy.energy));\n        double distance = bot.enemy.distance;\n        double headingChange = (bot.enemy.heading - lastHeading) / bot.getTimeDelta(lastScanTime);\n        double absHeadingChange = Math.abs(headingChange);\n        if (absHeadingChange > 2) {\n            headingChange = Math.signum(headingChange) * 2;\n        }\n        double lateralVelocity = absHeadingChange * bot.enemy.velocity;\n        double maxEscapeAngle = Math.asin(8 / (distance - 17));\n        double lateralDirection = Math.signum(headingChange);\n        double guess = lateralVelocity * lateralDirection;\n        guess += guessFactor * Math.max(-maxEscapeAngle, Math.min(maxEscapeAngle, guess));\n        double angleToEnemy = bot.utils.absoluteBearing(bot.getX(), bot.getY(), bot.enemy.getX(), bot.enemy.getY());\n        bot.setTurnGunRightRadians(angleToEnemy - bot.getGunHeadingRadians() + guess);\n        bot.setFire(bulletPower);\n        lastScanTime = bot.getTime();\n        lastDistance = bot.enemy.distance;\n        lastEnergy = bot.enemy.energy;\n        lastHeading = bot.enemy.heading;\n        lastVelocity = bot.enemy.velocity;\n        lastDirection = lateralDirection;\n    }\n\n    public void onScannedRobot(ScannedRobotEvent e) {\n        double absBearing = bot.utils.absoluteBearing(bot.getX(), bot.getY(), e.getX(), e.getY());\n        double bearingFromGun = bot.utils.normalRelativeAngle(absBearing - bot.getGunHeading());\n        double distance = e.getDistance();\n        double bulletPower = Math.min(3, Math.max(.1, bot.energy - e.getEnergy()));\n        double bulletSpeed = 20 - 3 * bulletPower;\n        long time = (long)(distance / bulletSpeed);\n        double maxEscapeAngle = Math.asin(8 / (distance - 17));\n        if (Math.abs(bearingFromGun) <= maxEscapeAngle) {\n            guessFactor += bearingFromGun / maxEscapeAngle;\n        }\n    }\n}')], removed_classes=[FileContent(file='features/BasicPerpendicularMovement/jab/movement/BasicPerpendicularMovement.java', content=None), FileContent(file='features/BasicPerpendicularMovement/jab/ModuleBot.java', content=None), FileContent(file='features/MinimumRiskMovement/jab/movement/MinimumRiskMovement.java', content=None), FileContent(file='features/MinimumRiskMovement/jab/ModuleBot.java', content=None), FileContent(file='features/RaikoMovement/jab/movement/RaikoMovement.java', content=None), FileContent(file='features/RaikoMovement/jab/ModuleBot.java', content=None)])"

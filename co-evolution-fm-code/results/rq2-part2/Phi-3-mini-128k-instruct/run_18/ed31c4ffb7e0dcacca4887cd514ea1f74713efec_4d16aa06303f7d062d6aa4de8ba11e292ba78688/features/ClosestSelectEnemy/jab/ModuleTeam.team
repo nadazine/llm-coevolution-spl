@@ -1,0 +1,15 @@
+class ModuleTeam {
+    private BotInfo[] botsInfo;
+
+    ModuleTeam() {
+        botsInfo = new BotInfo[4];
+    }
+
+    BotInfo getBotInfo(int id) {
+        return botsInfo[id];
+    }
+
+    void setBotInfo(int id, BotInfo botInfo) {
+        botsInfo[id] = botInfo;
+    }
+}

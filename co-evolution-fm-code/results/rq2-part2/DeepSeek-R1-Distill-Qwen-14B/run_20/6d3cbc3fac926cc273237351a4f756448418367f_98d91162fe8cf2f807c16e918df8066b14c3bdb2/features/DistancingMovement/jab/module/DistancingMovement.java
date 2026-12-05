@@ -1,0 +1,1 @@
+package jab.module; public class DistancingMovement extends Movement { public DistancingMovement(Module bot) { super(bot); } public void move() { double dx = bot.x - bot.enemy.x; double dy = bot.y - bot.enemy.y; double distance = Math.sqrt(dx*dx + dy*dy); if (distance > 200) { bot.dx = 0; bot.dy = 0; } else { bot.dx = dx / distance * 2; bot.dy = dy / distance * 2; } } }

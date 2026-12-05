@@ -1,0 +1,169 @@
+2025-04-14 15:00:44 - INFO - Application started.
+2025-04-14 15:01:16 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 15:01:16 - INFO - Response received from LLM.
+2025-04-14 15:01:16 - INFO - Response parsed
+2025-04-14 15:01:16 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_4/result.csv
+2025-04-14 15:01:16 - INFO -  <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="RandomTargeting"/>
+        <feature name="NoTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="PatternMatching"/>
+        <feature name="PatternMatchingGun"/>
+        <feature name="BulletShielding"/>
+        <feature name="AreaTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="NoMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="MovementFeatures">
+        <feature name="CirclingMovement"/>
+        <feature name="Unicorns"/>
+        <feature name="Empty"/>
+        <feature name="Import"/>
+        <feature name="RandomizePublic"/>
+        <feature name="Radical"/>
+        <feature name="Static"/>
+        <feature name="MinimumRisk"/>
+        <feature name="BFlutter"/>
+        <feature name="Barn"/>
+        <feature name="Galaxy"/>
+        <feature name="Bombz"/>
+        <feature name="Cube"/>
+        <feature name="Mix"/>
+        <feature name="Stalker"/>
+        <feature name="Wall"/>
+        <feature name="LinearWallSmoothing"/>
+        <feature name="FurtherCounterClockwise"/>
+        <feature name="EvenPositioning"/>
+        <feature name="Cockroach"/>
+        <feature name="SmartWall"/>
+        <feature name="Absorption"/>
+        <feature name="Flight"/>
+        <feature name="Random"/>
+        <feature name="PointReflection"/>
+        <feature name="WallReset"/>
+        <feature name="TheInfinity"/>
+        <feature name="Ham"/>
+        <feature name="Stick"/>
+        <feature name="EnemyGravity"/>
+        <feature name="AdvancedGravity"/>
+        <feature name="Flying"/>
+        <feature name="Kills"/>
+        <feature name="Paths"/>
+        <feature name="Possible"/>
+        <feature name="Ramming"/>
+        <feature name="ScenuLines"/>
+        <feature name="Fly"/>
+        <feature name="Test"/>
+        <feature name="Counter"/>
+        <feature name="RandomArea"/>
+        <feature name="RandomWalk"/>
+        <feature name="P Jays"/>
+        <feature name="Member"/>
+        <feature name="Switching"/>
+        <feature name="Serialized"/>
+        <feature name="Border"/>
+        <feature name="AndFriend"/>
+        <feature name="Long"/>
+        <feature name="LTool"/>
+        <feature name="Patterntargeting"/>
+        <feature name="North"/>
+        <feature name="Side"/>
+        <feature name="Butterfly"/>
+        <feature name="Math"/>
+        <feature name="Jump"/>
+        <feature name="Tymbi"/>
+        <feature name="Ares"/>
+        <feature name="PsiBOT"/>
+        <feature name="Antigravity"/>
+        <feature name="MurderBot"/>
+        <feature name="Perpendicular"/>
+        <feature name="Perpendicularness"/>
+        <feature name="Original"/>
+        <feature name="Circle"/>
+        <feature name="Disc"/>
+        <feature name="Jump_I"/>
+        <feature name="Jump_II"/>
+        <feature name="Wave"/>
+        <feature name="CounterRotating"/>
+        <feature name="Cross"/>
+        <feature name="Tilted"/>
+        <feature name="Orthogonally"/>
+        <feature name="Folding"/>
+        <feature name="Away"/>
+        <feature name="Enemy"/>
+        <feature name="Away from Enemy"/>
+        <feature name="To The Enemy"/>
+        <feature name="Way"/>
+        <feature name="N'Widgets"/>
+        <feature name="Time"/>
+        <feature name="Polygons"/>
+        <feature name="Counter"/>
+        <feature name="Message"/>
+        <feature name="Reposition"/>
+        <feature name="ClearRandomMovement"/>
+        <feature name="FollowMaster"/>
+        <feature name="Eyylette"/>
+        <feature name="Item"/>
+        <feature name="Crab"/>
+        <feature name="C"/>
+        <feature name="Randomstep"/>
+        <feature name="Chip"/>
+        <feature name="National"/>
+        <feature name="DelayedFloat"/>
+        <feature name="WaitingRoom"/>
+        <feature name="Velocity"/>
+        <feature name="Friends"/>
+        <feature name="Old">/features/BasicWallsMovement/jab/movement/BasicWallsMovement.java</feature>
+        <feature name="Old2">/features/EnemyDodgingMovement/jab/movement/EnemyDodgingMovement.java</feature>
+        <feature name="Old3">/features/RaikoMovement/jab/movement/RaikoMovement.java</feature>
+        <feature name="Old4">/features/SwitchingHobbes/jab/movement/SwitchingHobbes.java</feature>
+        <feature name="ethulersH"/>-Feature
+        <feature name="ethseleniumH"/>-Feature
+        <feature name="ObsessedH"/>-Feature
+      </alt>
+    </and>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-14 15:01:16 - INFO - Successful validation
+2025-04-14 15:01:16 - INFO - Total token count: 28351
+2025-04-14 15:01:16 - INFO - Total prompts sent: 1
+2025-04-14 15:01:16 - INFO - XML file saved: results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_4/result_6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2.xml

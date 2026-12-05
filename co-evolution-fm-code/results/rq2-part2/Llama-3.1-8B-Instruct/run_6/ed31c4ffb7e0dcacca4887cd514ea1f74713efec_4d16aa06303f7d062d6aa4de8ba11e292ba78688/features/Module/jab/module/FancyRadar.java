@@ -1,0 +1,1 @@
+package jab.module;\npublic class FancyRadar {\n\n    public void setFancyRadar(boolean fancyRadar) {\n        // implement fancy radar\n    }\n}\n

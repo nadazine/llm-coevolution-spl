@@ -1,0 +1,58 @@
+2025-04-14 07:34:12 - INFO - Application started.
+2025-04-14 07:34:23 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 07:34:23 - INFO - Response received from LLM.
+2025-04-14 07:34:23 - INFO - Response parsed
+2025-04-14 07:34:23 - INFO - Saved file to results/results_2025-04-14_07-18-01/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_18/result.csv
+2025-04-14 07:34:23 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar" mandatory="false"/>
+        <feature name="TheInfinityLockRadar" mandatory="false"/>
+        <feature name="WidthLock" mandatory="false"/>
+        <feature name="TurnMultiplierLock" mandatory="false"/>
+        <feature name="LazyLock" mandatory="false"/>
+        <feature name="SpotlightLock" mandatory="false"/>
+        <feature name="FancyRadar" mandatory="false"/>
+        <feature name="FactorLock" mandatory="false"/>
+        <feature name="MouseRadar" mandatory="false"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="AngularTargeting" mandatory="false"/>
+        <feature name="AreaTargeting" mandatory="false"/>
+        <feature name="BulletShielding" mandatory="false"/>
+        <feature name="CircularTargeting" mandatory="false"/>
+        <feature name="NoTargeting" mandatory="false"/>
+        <feature name="PatternMatching" mandatory="false"/>
+        <feature name="PatternMatchingGun" mandatory="false"/>
+        <feature name="PredictiveTargeting" mandatory="false"/>
+        <feature name="RandomTargeting" mandatory="false"/>
+        <feature name="SymbolicPatternMatcher" mandatory="false"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="NoMovement" mandatory="false"/>
+        <feature name="KeyboardMovement" mandatory="false"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy" mandatory="false"/>
+        <feature name="WeakestSelectEnemy" mandatory="false"/>
+        <feature name="StrongestSelectEnemy" mandatory="false"/>
+        <feature name="LeaderSelectEnemy" mandatory="false"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun" mandatory="false"/>
+        <feature name="CeaseFireGun" mandatory="false"/>
+        <feature name="MouseClickGun" mandatory="false"/>
+      </alt>
+    </and>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/> />
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-14 07:34:23 - INFO - Successful validation
+2025-04-14 07:34:23 - INFO - Total token count: 14818
+2025-04-14 07:34:23 - INFO - Total prompts sent: 1
+2025-04-14 07:34:23 - INFO - XML file saved: results/results_2025-04-14_07-18-01/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_18/result_28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f.xml

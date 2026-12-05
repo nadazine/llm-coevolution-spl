@@ -1,0 +1,16 @@
+2025-04-14 14:01:19 - INFO - Application started.
+2025-04-14 14:01:25 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 14:01:25 - INFO - Response received from LLM.
+2025-04-14 14:01:25 - INFO - Response parsed
+2025-04-14 14:01:25 - INFO - Saved file to results/results_2025-04-14_13-48-53/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_9/result.csv
+2025-04-14 14:01:25 - INFO - Successful validation
+2025-04-14 14:01:25 - INFO - Removed: results/results_2025-04-14_13-48-53/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_9/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/Module/jab/module/Part.java
+2025-04-14 14:01:25 - INFO - Written (new_classe): results/results_2025-04-14_13-48-53/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_9/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/Module/jab/movement/NoMovement.java
+2025-04-14 14:01:25 - INFO - Written (new_classe): results/results_2025-04-14_13-48-53/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_9/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/Module/jab/gun/CeaseFireGun.java
+2025-04-14 14:01:25 - INFO - Written (modified_classe): results/results_2025-04-14_13-48-53/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_9/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/Module/jab/ModuleBot.java
+2025-04-14 14:01:25 - INFO - Written (modified_classe): results/results_2025-04-14_13-48-53/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_9/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/SpinningRadar/jab/ModuleBot.java
+2025-04-14 14:01:25 - INFO - Written (modified_classe): results/results_2025-04-14_13-48-53/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_9/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/HeadOnTargeting/jab/ModuleBot.java
+2025-04-14 14:01:25 - INFO - Written (modified_classe): results/results_2025-04-14_13-48-53/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_9/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/QuietMovement/jab/ModuleBot.java
+2025-04-14 14:01:25 - INFO - Written (modified_classe): results/results_2025-04-14_13-48-53/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_9/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/NoFireGun/jab/ModuleBot.java
+2025-04-14 14:01:25 - INFO - Total token count: 2382
+2025-04-14 14:01:25 - INFO - Total prompts sent: 1

@@ -1,0 +1,1 @@
+# Implementation of existing HeadOnTargeting class (may include additional logic depending on new features)

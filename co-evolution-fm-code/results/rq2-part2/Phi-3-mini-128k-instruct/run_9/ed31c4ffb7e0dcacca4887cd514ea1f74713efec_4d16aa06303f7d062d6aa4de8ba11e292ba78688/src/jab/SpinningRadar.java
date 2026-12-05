@@ -1,0 +1,1 @@
+public class SpinningRadar extends Radar { /* implementation for SpinningRadar */ }

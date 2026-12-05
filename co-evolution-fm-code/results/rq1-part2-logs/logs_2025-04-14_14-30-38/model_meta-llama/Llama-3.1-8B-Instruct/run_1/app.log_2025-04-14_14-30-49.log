@@ -1,0 +1,46 @@
+2025-04-14 14:30:50 - INFO - Application started.
+2025-04-14 14:30:54 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 14:30:54 - INFO - Response received from LLM.
+2025-04-14 14:30:54 - INFO - Response parsed
+2025-04-14 14:30:54 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_1/result.csv
+2025-04-14 14:30:54 - INFO - <featureModel>
+	<struct>
+		<and mandatory="true" name="Module">
+			<alt abstract="false" mandatory="true" name="Radar">
+				<feature name="FactorLock"/>
+				<feature name="LazyLock"/>
+				<feature name="SpotlightLock"/>
+				<feature name="TheInfinityLockRadar"/>
+				<feature name="TurnMultiplierLock"/>
+				<feature name="WidthLock"/>
+			</alt>
+			<alt abstract="true" mandatory="true" name="Targeting">
+				<feature name="HeadOnTargeting"/>
+				<feature name="LinearTargeting"/>
+				<feature name="MouseTargeting"/>
+			</alt>
+			<alt abstract="true" mandatory="true" name="Movement">
+				<feature name="NoMovement"/>
+				<feature name="KeyboardMovement"/>
+			</alt>
+			<alt abstract="true" mandatory="true" name="SelectEnemy">
+				<feature name="WeakestSelectEnemy"/>
+				<feature name="StrongestSelectEnemy"/>
+				<feature name="ClosestSelectEnemy"/>
+			</alt>
+			<alt abstract="true" mandatory="true" name="Gun">
+				<feature name="MaximumPowerGun"/>
+				<feature name="CeaseFireGun"/>
+				<feature name="MouseClickGun"/>
+			</alt>
+		</and>
+	</struct>
+	<constraints/>
+	<calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+	<comments/>
+	<featureOrder userDefined="true"/>
+</featureModel>
+2025-04-14 14:30:54 - INFO - Successful validation
+2025-04-14 14:30:54 - INFO - Total token count: 4292
+2025-04-14 14:30:54 - INFO - Total prompts sent: 1
+2025-04-14 14:30:54 - INFO - XML file saved: results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_1/result_ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688.xml

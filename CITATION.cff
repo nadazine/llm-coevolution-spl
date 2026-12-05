@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "LLM-based Co-Evolution of Configurable Software Systems"
+authors:
+  - family-names: Zine
+    given-names: Nada
+  - family-names: Quinton
+    given-names: Clément
+  - family-names: Rouvoy
+    given-names: Romain
+repository-code: "https://github.com/nadazine/llm-coevolution-spl"
+license: MIT
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.15635260
+    description: "Zenodo archive of the artifact"
+preferred-citation:
+  type: conference-paper
+  title: "LLM-based Co-Evolution of Configurable Software Systems"
+  authors:
+    - family-names: Zine
+      given-names: Nada
+    - family-names: Quinton
+      given-names: Clément
+    - family-names: Rouvoy
+      given-names: Romain
+  collection-title: "Proceedings of the 29th ACM International Systems and Software Product Line Conference - Volume A (SPLC-A '25)"
+  conference:
+    name: "29th ACM International Systems and Software Product Line Conference (SPLC 2025)"
+    city: "A Coruña"
+    country: ES
+  publisher:
+    name: "ACM"
+  doi: 10.1145/3744915.3748460
+  year: 2025

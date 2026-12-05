@@ -1,0 +1,1 @@
+// Deeply refactored to manage comprehensive bot details and states

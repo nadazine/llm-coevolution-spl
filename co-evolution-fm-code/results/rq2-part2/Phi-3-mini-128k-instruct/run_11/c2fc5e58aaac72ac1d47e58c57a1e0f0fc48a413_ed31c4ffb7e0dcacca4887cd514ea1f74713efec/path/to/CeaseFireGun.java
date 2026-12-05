@@ -1,0 +1,1 @@
+public class CeaseFireGun extends Gun {\n    // implementation details\n}"

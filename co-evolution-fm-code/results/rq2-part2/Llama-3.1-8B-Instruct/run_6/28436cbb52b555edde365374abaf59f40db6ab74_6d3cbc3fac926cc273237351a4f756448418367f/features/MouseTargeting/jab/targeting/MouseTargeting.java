@@ -1,0 +1,1 @@
+package jab.targeting; import java.util.Iterator; import jab.module.BotInfo; import jab.module.Module; import jab.module.Targeting; public class MouseTargeting extends Targeting { private ModuleBot bot; public MouseTargeting(Module bot) { super(bot); this.bot = bot; } public void select() { // Mouse targeting logic here } }

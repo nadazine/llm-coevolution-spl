@@ -1,0 +1,1 @@
+package jab.movement;\nimport jab.module.Module;\npublic class FancyRadarMovement {\n\n    public void move(Module bot, boolean fancyRadar) {\n        // implement fancy radar movement\n    }\n}\n

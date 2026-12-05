@@ -1,0 +1,12 @@
+2025-04-14 10:11:01 - INFO - Application started.
+2025-04-14 10:11:03 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 10:11:03 - INFO - Response received from LLM.
+2025-04-14 10:11:03 - INFO - Response parsed
+2025-04-14 10:11:03 - INFO - Saved file to results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_20/result.csv
+2025-04-14 10:11:03 - INFO - Successful validation
+2025-04-14 10:11:03 - INFO - Removed: results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_20/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/BasicRandomMovement/jab/movement/BasicRandomMovement.java
+2025-04-14 10:11:03 - INFO - Written (new_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_20/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/PatternMatchingGun/jab/targeting/GuessFactorTargeting.java
+2025-04-14 10:11:03 - INFO - Written (new_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_20/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/GuessFactorTargeting/jab/targeting/GuessFactorTargeting.java
+2025-04-14 10:11:03 - INFO - Written (modified_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_20/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/GuessFactorTargeting/jab/ModuleBot.java
+2025-04-14 10:11:03 - INFO - Total token count: 2976
+2025-04-14 10:11:03 - INFO - Total prompts sent: 1

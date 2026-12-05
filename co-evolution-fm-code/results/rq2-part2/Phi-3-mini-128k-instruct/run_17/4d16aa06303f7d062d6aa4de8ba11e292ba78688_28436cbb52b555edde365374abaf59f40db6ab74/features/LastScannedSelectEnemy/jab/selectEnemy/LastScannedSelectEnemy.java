@@ -1,0 +1,1 @@
+public class LastScannedSelectEnemy extends SelectEnemy {boolean lastScanned; public LastScannedSelectEnemy(Module bot) { super(bot); } @Override public void scanAndSelect() { super.scanAndSelect(); this.lastScanned = true; // Here you need to implement the scanning and selection logic } }

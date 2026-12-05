@@ -1,0 +1,1 @@
+package jab.radar; import jab.module.Radar; public class SpotlightLock extends Radar { public SpotlightLock() { // Initialize SpotlightLock } public void scan() { // Implement SpotlightLock scanning logic } }

@@ -1,0 +1,1 @@
+OscillatorMovement movement = new OscillatorMovement(this);

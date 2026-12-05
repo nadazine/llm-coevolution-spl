@@ -1,0 +1,888 @@
+2025-04-15 04:51:25 - INFO - Application started.
+2025-04-15 04:51:53 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:51:53 - INFO - Response received from LLM.
+2025-04-15 04:51:53 - INFO - Response parsed
+2025-04-15 04:51:53 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_20/result.csv
+2025-04-15 04:51:53 - INFO - <?xml version="1.0" encoding="UTF-8"?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="RandomTargeting"/>
+        <feature name="NoTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="PatternMatching"/>
+        <feature name="PatternMatchingGun"/>
+        <feature name="BulletShielding"/>
+        <feature name="AreaTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="BasicWallsMovement"/>
+        <feature name="WallsMovementWithWallSmoothing"/>
+        <feature name="BasicRandomMovement"/>
+        <feature name="TimeBasedRandomMovement"/>
+        <feature name="RandomAreaMovement"/>
+        <feature name="HeadOnRammingMovement"/>
+        <feature name="LinearRammingMovement"/>
+        <feature name="CircularRammingMovement"/>
+        <feature name="OscillatorMovement"/>
+        <feature name="NoMovement"/>
+        <feature name="ButterflyMovement"/>
+        <feature name="PerpendicularMirrorMovement"/>
+        <feature name="PointReflectionMirrorMovement"/>
+        <feature name="RelativeMirrorMovement"/>
+        <feature name="HorizontalMirrorMovement"/>
+        <feature name="VerticalMirrorMovement"/>
+        <feature name="BasicPerpendicularMovement"/>
+        <feature name="PerpendicularMovement"/>
+        <feature name="AntiGravityMovement"/>
+        <feature name="StopAndGoMovement"/>
+        <feature name="EnemyDodgingMovement"/>
+        <feature name="CornerMovement"/>
+        <feature name="MinimumRiskMovement"/>
+        <feature name="RaikoMovement"/>
+        <feature name="DistancingMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="MouseClickGun"/>
+        <feature name="MinimumPowerGun"/>
+        <feature name="DistancePowerGun"/>
+        <feature name="FireWhenEnemyCloseGun"/>
+        <feature name="GuessFactorTargeting"/>
+        <feature name="PowerAccordingToEnemyEnergyGun"/>
+        <feature name="PowerAccordingToEnergyGun"/>
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 04:51:53 - INFO - Validation failed: Malformed XML detected in 'result' at line 76, column 4:
+  <<<PROBLEM HERE>>/struct>
+Original error: mismatched tag: line 76, column 4
+2025-04-15 04:52:21 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:52:21 - INFO - Response received from LLM.
+2025-04-15 04:52:21 - INFO - Response parsed
+2025-04-15 04:52:21 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_20/result.csv
+2025-04-15 04:52:21 - INFO - <?xml version="1.0" encoding="UTF-8"?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="RandomTargeting"/>
+        <feature name="NoTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="PatternMatching"/>
+        <feature name="PatternMatchingGun"/>
+        <feature name="BulletShielding"/>
+        <feature name="AreaTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="BasicWallsMovement"/>
+        <feature name="WallsMovementWithWallSmoothing"/>
+        <feature name="BasicRandomMovement"/>
+        <feature name="TimeBasedRandomMovement"/>
+        <feature name="RandomAreaMovement"/>
+        <feature name="HeadOnRammingMovement"/>
+        <feature name="LinearRammingMovement"/>
+        <feature name="CircularRammingMovement"/>
+        <feature name="OscillatorMovement"/>
+        <feature name="NoMovement"/>
+        <feature name="ButterflyMovement"/>
+        <feature name="PerpendicularMirrorMovement"/>
+        <feature name="PointReflectionMirrorMovement"/>
+        <feature name="RelativeMirrorMovement"/>
+        <feature name="HorizontalMirrorMovement"/>
+        <feature name="VerticalMirrorMovement"/>
+        <feature name="BasicPerpendicularMovement"/>
+        <feature name="PerpendicularMovement"/>
+        <feature name="AntiGravityMovement"/>
+        <feature name="StopAndGoMovement"/>
+        <feature name="EnemyDodgingMovement"/>
+        <feature name="CornerMovement"/>
+        <feature name="MinimumRiskMovement"/>
+        <feature name="RaikoMovement"/>
+        <feature name="DistancingMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="MouseClickGun"/>
+        <feature name="MinimumPowerGun"/>
+        <feature name="DistancePowerGun"/>
+        <feature name="FireWhenEnemyCloseGun"/>
+        <feature name="GuessFactorTargeting"/>
+        <feature name="PowerAccordingToEnemyEnergyGun"/>
+        <feature name="PowerAccordingToEnergyGun"/>
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 04:52:21 - INFO - Validation failed: Malformed XML detected in 'result' at line 76, column 4:
+  <<<PROBLEM HERE>>/struct>
+Original error: mismatched tag: line 76, column 4
+2025-04-15 04:52:48 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:52:48 - INFO - Response received from LLM.
+2025-04-15 04:52:48 - INFO - Response parsed
+2025-04-15 04:52:48 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_20/result.csv
+2025-04-15 04:52:48 - INFO - <?xml version="1.0" encoding="UTF-8"?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="RandomTargeting"/>
+        <feature name="NoTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="PatternMatching"/>
+        <feature name="PatternMatchingGun"/>
+        <feature name="BulletShielding"/>
+        <feature name="AreaTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="BasicWallsMovement"/>
+        <feature name="WallsMovementWithWallSmoothing"/>
+        <feature name="BasicRandomMovement"/>
+        <feature name="TimeBasedRandomMovement"/>
+        <feature name="RandomAreaMovement"/>
+        <feature name="HeadOnRammingMovement"/>
+        <feature name="LinearRammingMovement"/>
+        <feature name="CircularRammingMovement"/>
+        <feature name="OscillatorMovement"/>
+        <feature name="NoMovement"/>
+        <feature name="ButterflyMovement"/>
+        <feature name="PerpendicularMirrorMovement"/>
+        <feature name="PointReflectionMirrorMovement"/>
+        <feature name="RelativeMirrorMovement"/>
+        <feature name="HorizontalMirrorMovement"/>
+        <feature name="VerticalMirrorMovement"/>
+        <feature name="BasicPerpendicularMovement"/>
+        <feature name="PerpendicularMovement"/>
+        <feature name="AntiGravityMovement"/>
+        <feature name="StopAndGoMovement"/>
+        <feature name="EnemyDodgingMovement"/>
+        <feature name="CornerMovement"/>
+        <feature name="MinimumRiskMovement"/>
+        <feature name="RaikoMovement"/>
+        <feature name="DistancingMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="MouseClickGun"/>
+        <feature name="MinimumPowerGun"/>
+        <feature name="DistancePowerGun"/>
+        <feature name="FireWhenEnemyCloseGun"/>
+        <feature name="GuessFactorTargeting"/>
+        <feature name="PowerAccordingToEnemyEnergyGun"/>
+        <feature name="PowerAccordingToEnergyGun"/>
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 04:52:48 - INFO - Validation failed: Malformed XML detected in 'result' at line 76, column 4:
+  <<<PROBLEM HERE>>/struct>
+Original error: mismatched tag: line 76, column 4
+2025-04-15 04:53:18 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:53:18 - INFO - Response received from LLM.
+2025-04-15 04:53:18 - INFO - Response parsed
+2025-04-15 04:53:18 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_20/result.csv
+2025-04-15 04:53:18 - INFO - <?xml version="1.0" encoding="UTF-8"?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="RandomTargeting"/>
+        <feature name="NoTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="PatternMatching"/>
+        <feature name="PatternMatchingGun"/>
+        <feature name="BulletShielding"/>
+        <feature name="AreaTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="BasicWallsMovement"/>
+        <feature name="WallsMovementWithWallSmoothing"/>
+        <feature name="BasicRandomMovement"/>
+        <feature name="TimeBasedRandomMovement"/>
+        <feature name="RandomAreaMovement"/>
+        <feature name="HeadOnRammingMovement"/>
+        <feature name="LinearRammingMovement"/>
+        <feature name="CircularRammingMovement"/>
+        <feature name="OscillatorMovement"/>
+        <feature name="NoMovement"/>
+        <feature name="ButterflyMovement"/>
+        <feature name="PerpendicularMirrorMovement"/>
+        <feature name="PointReflectionMirrorMovement"/>
+        <feature name="RelativeMirrorMovement"/>
+        <feature name="HorizontalMirrorMovement"/>
+        <feature name="VerticalMirrorMovement"/>
+        <feature name="BasicPerpendicularMovement"/>
+        <feature name="PerpendicularMovement"/>
+        <feature name="AntiGravityMovement"/>
+        <feature name="StopAndGoMovement"/>
+        <feature name="EnemyDodgingMovement"/>
+        <feature name="CornerMovement"/>
+        <feature name="MinimumRiskMovement"/>
+        <feature name="RaikoMovement"/>
+        <feature name="DistancingMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="MouseClickGun"/>
+        <feature name="MinimumPowerGun"/>
+        <feature name="DistancePowerGun"/>
+        <feature name="FireWhenEnemyCloseGun"/>
+        <feature name="GuessFactorTargeting"/>
+        <feature name="PowerAccordingToEnemyEnergyGun"/>
+        <feature name="PowerAccordingToEnergyGun"/>
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 04:53:18 - INFO - Validation failed: Malformed XML detected in 'result' at line 76, column 4:
+  <<<PROBLEM HERE>>/struct>
+Original error: mismatched tag: line 76, column 4
+2025-04-15 04:53:47 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:53:47 - INFO - Response received from LLM.
+2025-04-15 04:53:47 - INFO - Response parsed
+2025-04-15 04:53:47 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_20/result.csv
+2025-04-15 04:53:47 - INFO - <?xml version="1.0" encoding="UTF-8"?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="RandomTargeting"/>
+        <feature name="NoTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="PatternMatching"/>
+        <feature name="PatternMatchingGun"/>
+        <feature name="BulletShielding"/>
+        <feature name="AreaTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="BasicWallsMovement"/>
+        <feature name="WallsMovementWithWallSmoothing"/>
+        <feature name="BasicRandomMovement"/>
+        <feature name="TimeBasedRandomMovement"/>
+        <feature name="RandomAreaMovement"/>
+        <feature name="HeadOnRammingMovement"/>
+        <feature name="LinearRammingMovement"/>
+        <feature name="CircularRammingMovement"/>
+        <feature name="OscillatorMovement"/>
+        <feature name="NoMovement"/>
+        <feature name="ButterflyMovement"/>
+        <feature name="PerpendicularMirrorMovement"/>
+        <feature name="PointReflectionMirrorMovement"/>
+        <feature name="RelativeMirrorMovement"/>
+        <feature name="HorizontalMirrorMovement"/>
+        <feature name="VerticalMirrorMovement"/>
+        <feature name="BasicPerpendicularMovement"/>
+        <feature name="PerpendicularMovement"/>
+        <feature name="AntiGravityMovement"/>
+        <feature name="StopAndGoMovement"/>
+        <feature name="EnemyDodgingMovement"/>
+        <feature name="CornerMovement"/>
+        <feature name="MinimumRiskMovement"/>
+        <feature name="RaikoMovement"/>
+        <feature name="DistancingMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="MouseClickGun"/>
+        <feature name="MinimumPowerGun"/>
+        <feature name="DistancePowerGun"/>
+        <feature name="FireWhenEnemyCloseGun"/>
+        <feature name="GuessFactorTargeting"/>
+        <feature name="PowerAccordingToEnemyEnergyGun"/>
+        <feature name="PowerAccordingToEnergyGun"/>
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 04:53:47 - INFO - Validation failed: Malformed XML detected in 'result' at line 76, column 4:
+  <<<PROBLEM HERE>>/struct>
+Original error: mismatched tag: line 76, column 4
+2025-04-15 04:54:15 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:54:15 - INFO - Response received from LLM.
+2025-04-15 04:54:15 - INFO - Response parsed
+2025-04-15 04:54:15 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_20/result.csv
+2025-04-15 04:54:15 - INFO - <?xml version="1.0" encoding="UTF-8"?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="RandomTargeting"/>
+        <feature name="NoTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="PatternMatching"/>
+        <feature name="PatternMatchingGun"/>
+        <feature name="BulletShielding"/>
+        <feature name="AreaTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="BasicWallsMovement"/>
+        <feature name="WallsMovementWithWallSmoothing"/>
+        <feature name="BasicRandomMovement"/>
+        <feature name="TimeBasedRandomMovement"/>
+        <feature name="RandomAreaMovement"/>
+        <feature name="HeadOnRammingMovement"/>
+        <feature name="LinearRammingMovement"/>
+        <feature name="CircularRammingMovement"/>
+        <feature name="OscillatorMovement"/>
+        <feature name="NoMovement"/>
+        <feature name="ButterflyMovement"/>
+        <feature name="PerpendicularMirrorMovement"/>
+        <feature name="PointReflectionMirrorMovement"/>
+        <feature name="RelativeMirrorMovement"/>
+        <feature name="HorizontalMirrorMovement"/>
+        <feature name="VerticalMirrorMovement"/>
+        <feature name="BasicPerpendicularMovement"/>
+        <feature name="PerpendicularMovement"/>
+        <feature name="AntiGravityMovement"/>
+        <feature name="StopAndGoMovement"/>
+        <feature name="EnemyDodgingMovement"/>
+        <feature name="CornerMovement"/>
+        <feature name="MinimumRiskMovement"/>
+        <feature name="RaikoMovement"/>
+        <feature name="DistancingMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="MouseClickGun"/>
+        <feature name="MinimumPowerGun"/>
+        <feature name="DistancePowerGun"/>
+        <feature name="FireWhenEnemyCloseGun"/>
+        <feature name="GuessFactorTargeting"/>
+        <feature name="PowerAccordingToEnemyEnergyGun"/>
+        <feature name="PowerAccordingToEnergyGun"/>
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 04:54:15 - INFO - Validation failed: Malformed XML detected in 'result' at line 76, column 4:
+  <<<PROBLEM HERE>>/struct>
+Original error: mismatched tag: line 76, column 4
+2025-04-15 04:54:43 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:54:43 - INFO - Response received from LLM.
+2025-04-15 04:54:43 - INFO - Response parsed
+2025-04-15 04:54:43 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_20/result.csv
+2025-04-15 04:54:43 - INFO - <?xml version="1.0" encoding="UTF-8"?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="RandomTargeting"/>
+        <feature name="NoTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="PatternMatching"/>
+        <feature name="PatternMatchingGun"/>
+        <feature name="BulletShielding"/>
+        <feature name="AreaTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="BasicWallsMovement"/>
+        <feature name="WallsMovementWithWallSmoothing"/>
+        <feature name="BasicRandomMovement"/>
+        <feature name="TimeBasedRandomMovement"/>
+        <feature name="RandomAreaMovement"/>
+        <feature name="HeadOnRammingMovement"/>
+        <feature name="LinearRammingMovement"/>
+        <feature name="CircularRammingMovement"/>
+        <feature name="OscillatorMovement"/>
+        <feature name="NoMovement"/>
+        <feature name="ButterflyMovement"/>
+        <feature name="PerpendicularMirrorMovement"/>
+        <feature name="PointReflectionMirrorMovement"/>
+        <feature name="RelativeMirrorMovement"/>
+        <feature name="HorizontalMirrorMovement"/>
+        <feature name="VerticalMirrorMovement"/>
+        <feature name="BasicPerpendicularMovement"/>
+        <feature name="PerpendicularMovement"/>
+        <feature name="AntiGravityMovement"/>
+        <feature name="StopAndGoMovement"/>
+        <feature name="EnemyDodgingMovement"/>
+        <feature name="CornerMovement"/>
+        <feature name="MinimumRiskMovement"/>
+        <feature name="RaikoMovement"/>
+        <feature name="DistancingMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="MouseClickGun"/>
+        <feature name="MinimumPowerGun"/>
+        <feature name="DistancePowerGun"/>
+        <feature name="FireWhenEnemyCloseGun"/>
+        <feature name="GuessFactorTargeting"/>
+        <feature name="PowerAccordingToEnemyEnergyGun"/>
+        <feature name="PowerAccordingToEnergyGun"/>
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 04:54:43 - INFO - Validation failed: Malformed XML detected in 'result' at line 76, column 4:
+  <<<PROBLEM HERE>>/struct>
+Original error: mismatched tag: line 76, column 4
+2025-04-15 04:55:11 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:55:11 - INFO - Response received from LLM.
+2025-04-15 04:55:11 - INFO - Response parsed
+2025-04-15 04:55:11 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_20/result.csv
+2025-04-15 04:55:11 - INFO - <?xml version="1.0" encoding="UTF-8"?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="RandomTargeting"/>
+        <feature name="NoTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="PatternMatching"/>
+        <feature name="PatternMatchingGun"/>
+        <feature name="BulletShielding"/>
+        <feature name="AreaTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="BasicWallsMovement"/>
+        <feature name="WallsMovementWithWallSmoothing"/>
+        <feature name="BasicRandomMovement"/>
+        <feature name="TimeBasedRandomMovement"/>
+        <feature name="RandomAreaMovement"/>
+        <feature name="HeadOnRammingMovement"/>
+        <feature name="LinearRammingMovement"/>
+        <feature name="CircularRammingMovement"/>
+        <feature name="OscillatorMovement"/>
+        <feature name="NoMovement"/>
+        <feature name="ButterflyMovement"/>
+        <feature name="PerpendicularMirrorMovement"/>
+        <feature name="PointReflectionMirrorMovement"/>
+        <feature name="RelativeMirrorMovement"/>
+        <feature name="HorizontalMirrorMovement"/>
+        <feature name="VerticalMirrorMovement"/>
+        <feature name="BasicPerpendicularMovement"/>
+        <feature name="PerpendicularMovement"/>
+        <feature name="AntiGravityMovement"/>
+        <feature name="StopAndGoMovement"/>
+        <feature name="EnemyDodgingMovement"/>
+        <feature name="CornerMovement"/>
+        <feature name="MinimumRiskMovement"/>
+        <feature name="RaikoMovement"/>
+        <feature name="DistancingMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="MouseClickGun"/>
+        <feature name="MinimumPowerGun"/>
+        <feature name="DistancePowerGun"/>
+        <feature name="FireWhenEnemyCloseGun"/>
+        <feature name="GuessFactorTargeting"/>
+        <feature name="PowerAccordingToEnemyEnergyGun"/>
+        <feature name="PowerAccordingToEnergyGun"/>
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 04:55:11 - INFO - Validation failed: Malformed XML detected in 'result' at line 76, column 4:
+  <<<PROBLEM HERE>>/struct>
+Original error: mismatched tag: line 76, column 4
+2025-04-15 04:55:37 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:55:37 - INFO - Response received from LLM.
+2025-04-15 04:55:37 - INFO - Response parsed
+2025-04-15 04:55:37 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_20/result.csv
+2025-04-15 04:55:37 - INFO - <?xml version="1.0" encoding="UTF-8"?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="RandomTargeting"/>
+        <feature name="NoTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="PatternMatching"/>
+        <feature name="PatternMatchingGun"/>
+        <feature name="BulletShielding"/>
+        <feature name="AreaTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="BasicWallsMovement"/>
+        <feature name="WallsMovementWithWallSmoothing"/>
+        <feature name="BasicRandomMovement"/>
+        <feature name="TimeBasedRandomMovement"/>
+        <feature name="RandomAreaMovement"/>
+        <feature name="HeadOnRammingMovement"/>
+        <feature name="LinearRammingMovement"/>
+        <feature name="CircularRammingMovement"/>
+        <feature name="OscillatorMovement"/>
+        <feature name="NoMovement"/>
+        <feature name="ButterflyMovement"/>
+        <feature name="PerpendicularMirrorMovement"/>
+        <feature name="PointReflectionMirrorMovement"/>
+        <feature name="RelativeMirrorMovement"/>
+        <feature name="HorizontalMirrorMovement"/>
+        <feature name="VerticalMirrorMovement"/>
+        <feature name="BasicPerpendicularMovement"/>
+        <feature name="PerpendicularMovement"/>
+        <feature name="AntiGravityMovement"/>
+        <feature name="StopAndGoMovement"/>
+        <feature name="EnemyDodgingMovement"/>
+        <feature name="CornerMovement"/>
+        <feature name="MinimumRiskMovement"/>
+        <feature name="RaikoMovement"/>
+        <feature name="DistancingMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="MouseClickGun"/>
+        <feature name="MinimumPowerGun"/>
+        <feature name="DistancePowerGun"/>
+        <feature name="FireWhenEnemyCloseGun"/>
+        <feature name="GuessFactorTargeting"/>
+        <feature name="PowerAccordingToEnemyEnergyGun"/>
+        <feature name="PowerAccordingToEnergyGun"/>
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 04:55:37 - INFO - Validation failed: Malformed XML detected in 'result' at line 76, column 4:
+  <<<PROBLEM HERE>>/struct>
+Original error: mismatched tag: line 76, column 4
+2025-04-15 04:56:03 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:56:03 - INFO - Response received from LLM.
+2025-04-15 04:56:03 - INFO - Response parsed
+2025-04-15 04:56:03 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_20/result.csv
+2025-04-15 04:56:03 - INFO - <?xml version="1.0" encoding="UTF-8"?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="RandomTargeting"/>
+        <feature name="NoTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="PatternMatching"/>
+        <feature name="PatternMatchingGun"/>
+        <feature name="BulletShielding"/>
+        <feature name="AreaTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="BasicWallsMovement"/>
+        <feature name="WallsMovementWithWallSmoothing"/>
+        <feature name="BasicRandomMovement"/>
+        <feature name="TimeBasedRandomMovement"/>
+        <feature name="RandomAreaMovement"/>
+        <feature name="HeadOnRammingMovement"/>
+        <feature name="LinearRammingMovement"/>
+        <feature name="CircularRammingMovement"/>
+        <feature name="OscillatorMovement"/>
+        <feature name="NoMovement"/>
+        <feature name="ButterflyMovement"/>
+        <feature name="PerpendicularMirrorMovement"/>
+        <feature name="PointReflectionMirrorMovement"/>
+        <feature name="RelativeMirrorMovement"/>
+        <feature name="HorizontalMirrorMovement"/>
+        <feature name="VerticalMirrorMovement"/>
+        <feature name="BasicPerpendicularMovement"/>
+        <feature name="PerpendicularMovement"/>
+        <feature name="AntiGravityMovement"/>
+        <feature name="StopAndGoMovement"/>
+        <feature name="EnemyDodgingMovement"/>
+        <feature name="CornerMovement"/>
+        <feature name="MinimumRiskMovement"/>
+        <feature name="RaikoMovement"/>
+        <feature name="DistancingMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="MouseClickGun"/>
+        <feature name="MinimumPowerGun"/>
+        <feature name="DistancePowerGun"/>
+        <feature name="FireWhenEnemyCloseGun"/>
+        <feature name="GuessFactorTargeting"/>
+        <feature name="PowerAccordingToEnemyEnergyGun"/>
+        <feature name="PowerAccordingToEnergyGun"/>
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 04:56:03 - INFO - Validation failed: Malformed XML detected in 'result' at line 76, column 4:
+  <<<PROBLEM HERE>>/struct>
+Original error: mismatched tag: line 76, column 4
+2025-04-15 04:56:29 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:56:29 - INFO - Response received from LLM.
+2025-04-15 04:56:29 - INFO - Response parsed
+2025-04-15 04:56:29 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_20/result.csv
+2025-04-15 04:56:29 - INFO - Total token count after all retries: 184296
+2025-04-15 04:56:29 - INFO - Total prompts sent: 11
+2025-04-15 04:56:29 - INFO - XML file saved: results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_20/result_98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4.xml

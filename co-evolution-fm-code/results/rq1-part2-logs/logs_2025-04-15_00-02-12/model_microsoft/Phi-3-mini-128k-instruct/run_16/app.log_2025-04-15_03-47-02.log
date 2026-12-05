@@ -1,0 +1,88 @@
+2025-04-15 03:47:03 - INFO - Application started.
+2025-04-15 03:47:09 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:47:09 - INFO - Response received from LLM.
+2025-04-15 03:47:09 - INFO - Response parsed
+2025-04-15 03:47:09 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_16/result.csv
+2025-04-15 03:47:09 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/><feature name="KeyboardMovement"/></alt></struct></featureModel>
+2025-04-15 03:47:09 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 51:
+<?xml version="1.0" encoding="UTF-8" standalone="n<<PROBLEM HERE>>o?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/><feature name="KeyboardMovement"/></alt></struct></featureModel>
+Original error: XML declaration not well-formed: line 1, column 51
+2025-04-15 03:47:16 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:47:16 - INFO - Response received from LLM.
+2025-04-15 03:47:16 - INFO - Response parsed
+2025-04-15 03:47:16 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_16/result.csv
+2025-04-15 03:47:16 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><feature name="KeyboardMovement"/></alt></struct></featureModel>
+2025-04-15 03:47:16 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 276:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><feature name="KeyboardMovement"/></alt><<<PROBLEM HERE>>/struct></featureModel>
+Original error: mismatched tag: line 1, column 276
+2025-04-15 03:47:22 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:47:22 - INFO - Response received from LLM.
+2025-04-15 03:47:22 - INFO - Response parsed
+2025-04-15 03:47:22 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_16/result.csv
+2025-04-15 03:47:22 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><feature name="KeyboardMovement"/></alt></struct></featureModel>
+2025-04-15 03:47:22 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 276:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><feature name="KeyboardMovement"/></alt><<<PROBLEM HERE>>/struct></featureModel>
+Original error: mismatched tag: line 1, column 276
+2025-04-15 03:47:29 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:47:29 - INFO - Response received from LLM.
+2025-04-15 03:47:29 - INFO - Response parsed
+2025-04-15 03:47:29 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_16/result.csv
+2025-04-15 03:47:29 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><feature name="KeyboardMovement"/></alt></struct></featureModel>
+2025-04-15 03:47:29 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 276:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><feature name="KeyboardMovement"/></alt><<<PROBLEM HERE>>/struct></featureModel>
+Original error: mismatched tag: line 1, column 276
+2025-04-15 03:47:36 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:47:36 - INFO - Response received from LLM.
+2025-04-15 03:47:36 - INFO - Response parsed
+2025-04-15 03:47:36 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_16/result.csv
+2025-04-15 03:47:36 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><feature name="KeyboardMovement"/></alt></struct></featureModel>
+2025-04-15 03:47:36 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 276:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><feature name="KeyboardMovement"/></alt><<<PROBLEM HERE>>/struct></featureModel>
+Original error: mismatched tag: line 1, column 276
+2025-04-15 03:47:44 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:47:44 - INFO - Response received from LLM.
+2025-04-15 03:47:44 - INFO - Response parsed
+2025-04-15 03:47:44 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_16/result.csv
+2025-04-15 03:47:44 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><feature name="KeyboardMovement"/></alt></struct></featureModel>
+2025-04-15 03:47:44 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 276:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><feature name="KeyboardMovement"/></alt><<<PROBLEM HERE>>/struct></featureModel>
+Original error: mismatched tag: line 1, column 276
+2025-04-15 03:47:52 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:47:52 - INFO - Response received from LLM.
+2025-04-15 03:47:52 - INFO - Response parsed
+2025-04-15 03:47:52 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_16/result.csv
+2025-04-15 03:47:52 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><feature name="KeyboardMovement"/></alt></struct></featureModel>
+2025-04-15 03:47:52 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 276:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><feature name="KeyboardMovement"/></alt><<<PROBLEM HERE>>/struct></featureModel>
+Original error: mismatched tag: line 1, column 276
+2025-04-15 03:48:00 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:48:00 - INFO - Response received from LLM.
+2025-04-15 03:48:00 - INFO - Response parsed
+2025-04-15 03:48:00 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_16/result.csv
+2025-04-15 03:48:00 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><feature name="KeyboardMovement"/></alt></struct></featureModel>
+2025-04-15 03:48:00 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 276:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><feature name="KeyboardMovement"/></alt><<<PROBLEM HERE>>/struct></featureModel>
+Original error: mismatched tag: line 1, column 276
+2025-04-15 03:48:08 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:48:08 - INFO - Response received from LLM.
+2025-04-15 03:48:08 - INFO - Response parsed
+2025-04-15 03:48:08 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_16/result.csv
+2025-04-15 03:48:08 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><feature name="KeyboardMovement"/></alt></struct></featureModel>
+2025-04-15 03:48:08 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 276:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><feature name="KeyboardMovement"/></alt><<<PROBLEM HERE>>/struct></featureModel>
+Original error: mismatched tag: line 1, column 276
+2025-04-15 03:48:16 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:48:16 - INFO - Response received from LLM.
+2025-04-15 03:48:16 - INFO - Response parsed
+2025-04-15 03:48:16 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_16/result.csv
+2025-04-15 03:48:16 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><feature name="KeyboardMovement"/></alt></struct></featureModel>
+2025-04-15 03:48:16 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 276:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><feature name="KeyboardMovement"/></alt><<<PROBLEM HERE>>/struct></featureModel>
+Original error: mismatched tag: line 1, column 276
+2025-04-15 03:48:25 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:48:25 - INFO - Response received from LLM.
+2025-04-15 03:48:25 - INFO - Response parsed
+2025-04-15 03:48:25 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_16/result.csv
+2025-04-15 03:48:25 - INFO - Total token count after all retries: 229122
+2025-04-15 03:48:25 - INFO - Total prompts sent: 11
+2025-04-15 03:48:25 - INFO - XML file saved: results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_16/result_28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f.xml

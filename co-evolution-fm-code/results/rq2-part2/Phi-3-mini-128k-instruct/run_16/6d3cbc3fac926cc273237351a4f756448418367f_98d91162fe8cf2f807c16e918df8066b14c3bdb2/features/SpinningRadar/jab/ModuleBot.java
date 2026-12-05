@@ -1,0 +1,3 @@
+package jab;\nimport jab.module.Module;\npublic class ModuleBot extends Module {\n    public ModuleBot() {\n        super();\n    }\n    // Additional logic if required to support spinning radar\n} \n// Spinning radar targeting logic\npackage jab.RadarLogic;\npublic class SpinningRadar extends Radar {\n    // Properties and methods to implement the spinning function\n
+    public void scan() {\n        // Spinning scanning logic\n    }
+}

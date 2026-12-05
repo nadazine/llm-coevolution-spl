@@ -1,0 +1,11 @@
+package jab.module;
+```java
+class ModuleTeam extends Team {
+    private List<Targeting> targetings = new ArrayList<>();
+
+    public void addTargeting(Targeting t) { 
+        targetings.add(t);
+    }
+
+    // other existing code
+}

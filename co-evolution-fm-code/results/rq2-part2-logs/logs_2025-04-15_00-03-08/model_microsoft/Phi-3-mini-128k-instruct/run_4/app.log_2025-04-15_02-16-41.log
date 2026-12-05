@@ -1,0 +1,18 @@
+2025-04-15 02:16:42 - INFO - Application started.
+2025-04-15 02:21:42 - INFO - Retrying request to /chat/completions in 0.382015 seconds
+2025-04-15 02:21:49 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 02:21:49 - INFO - Response received from LLM.
+2025-04-15 02:21:49 - INFO - Response parsed
+2025-04-15 02:21:49 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_4/result.csv
+2025-04-15 02:21:49 - INFO - Successful validation
+2025-04-15 02:21:49 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_4/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/src/main/java/features/ant/AntiGravityMovement.java
+2025-04-15 02:21:49 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_4/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/src/main/java/features/perpendicular/PointReflectionMirrorMovement.java
+2025-04-15 02:21:49 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_4/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/src/main/java/features/random/RandomAreaMovement.java
+2025-04-15 02:21:49 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_4/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/src/main/java/features/ramming/LinearRammingMovement.java
+2025-04-15 02:21:49 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_4/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/src/main/java/features/ramming/CircularRammingMovement.java
+2025-04-15 02:21:49 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_4/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/src/main/java/features/ramming/HeadOnRammingMovement.java
+2025-04-15 02:21:49 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_4/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/src/main/java/features/smoothing/WallsMovementWithWallSmoothing.java
+2025-04-15 02:21:49 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_4/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/src/main/java/features/system/BasicWallsMovement.java
+2025-04-15 02:21:49 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_4/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/src/main/java/features/no/NoMovement.java
+2025-04-15 02:21:49 - INFO - Total token count: 3721
+2025-04-15 02:21:49 - INFO - Total prompts sent: 1

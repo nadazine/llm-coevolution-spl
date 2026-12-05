@@ -1,0 +1,1 @@
+package jab.selectEnemy;\nimport jab.module.BotInfo;\nimport jab.module.Module;\nimport jab.module.SelectEnemy;\n\n// Base no-changes, but the derived class should now inherit from NoMovement\npublic class NoMovement extends BotMovement {\n    // Class content remains the same\n}\n\n// Similar changes for KeyboardMovement and other previously existing features

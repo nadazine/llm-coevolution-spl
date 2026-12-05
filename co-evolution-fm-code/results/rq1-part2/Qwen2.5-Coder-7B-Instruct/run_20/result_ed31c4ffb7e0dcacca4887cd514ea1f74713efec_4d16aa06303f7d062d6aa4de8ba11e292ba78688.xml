@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+<properties>
+<property name="Module">
+<alt mandatory="true" abstract="true">
+<feature name="Radar" mandatory="true" abstract="true"/>
+<feature name="Targeting" mandatory="true" abstract="true"/>
+<feature name="Movement" mandatory="true" abstract="true"/>
+<feature name="SelectEnemy" mandatory="true" abstract="true"/>
+<feature name="Gun" mandatory="true" abstract="true"/>
+</alt>
+</property>
+<property name="Radar">
+<feature name="LinearTargeting"/>
+<feature name="ClosestSelectEnemy"/>
+<feature name="TurnMultiplierLock"/>
+<feature name="LazyLock"/>
+<feature name="SpotlightLock"/>
+<feature name="FactorLock"/>
+<feature name="TheInfinityLockRadar"/>
+<feature name="FancyRadar"/>
+<feature name="WidthLock"/>
+</property>
+<property name="Targeting">
+<feature name="HeadOnTargeting"/>
+<feature name="LinearTargeting"/>
+<feature name="MouseTargeting"/>
+</property>
+<property name="Movement">
+<feature name="NoMovement"/>
+<feature name="KeyboardMovement"/>
+</property>
+<property name="SelectEnemy">
+<feature name="WeakestSelectEnemy"/>
+<feature name="StrongestSelectEnemy"/>
+<feature name="ClosestSelectEnemy"/>
+</property>
+<property name="Gun">
+<feature name="MaximumPowerGun"/>
+<feature name="CeaseFireGun"/>
+<feature name="MouseClickGun"/>
+</property>
+</properties>
+<struct>
+<and mandatory="true" name="Module">
+<alt mandatory="true" abstract="true" name="Radar">
+<feature name="SpinningRadar"/>
+<feature name="MouseRadar"/>
+<feature name="LinearTargeting"/>
+<feature name="ClosestSelectEnemy"/>
+<feature name="TurnMultiplierLock"/>
+<feature name="LazyLock"/>
+<feature name="SpotlightLock"/>
+<feature name="FactorLock"/>
+<feature name="TheInfinityLockRadar"/>
+<feature name="FancyRadar"/>
+<feature name="WidthLock"/>
+</alt>
+<alt mandatory="true" abstract="true" name="Targeting">
+<feature name="HeadOnTargeting"/>
+<feature name="LinearTargeting"/>
+<feature name="MouseTargeting"/>
+</alt>
+<alt mandatory="true" abstract="true" name="Movement">
+<feature name="NoMovement"/>
+<feature name="KeyboardMovement"/>
+</alt>
+<alt mandatory="true" abstract="true" name="SelectEnemy">
+<feature name="WeakestSelectEnemy"/>
+<feature name="StrongestSelectEnemy"/>
+<feature name="ClosestSelectEnemy"/>
+</alt>
+<alt mandatory="true" abstract="true" name="Gun">
+<feature name="MaximumPowerGun"/>
+<feature name="CeaseFireGun"/>
+<feature name="MouseClickGun"/>
+</alt>
+</and>
+</struct>
+<constraints/>
+<calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+<comments/>
+<featureOrder userDefined="false"/>
+</featureModel>

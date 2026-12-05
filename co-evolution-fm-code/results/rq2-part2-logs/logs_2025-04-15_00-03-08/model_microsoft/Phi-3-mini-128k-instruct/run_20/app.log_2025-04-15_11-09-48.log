@@ -1,0 +1,10 @@
+2025-04-15 11:09:49 - INFO - Application started.
+2025-04-15 11:09:52 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 11:09:52 - INFO - Response received from LLM.
+2025-04-15 11:09:52 - INFO - Response parsed
+2025-04-15 11:09:52 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_20/result.csv
+2025-04-15 11:09:52 - INFO - Successful validation
+2025-04-15 11:09:52 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_20/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/ClosestSelectEnemy/jab/movement/NoMovement.java
+2025-04-15 11:09:52 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_20/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/ClosestSelectEnemy/jab/BotInfo.java
+2025-04-15 11:09:52 - INFO - Total token count: 2603
+2025-04-15 11:09:52 - INFO - Total prompts sent: 1

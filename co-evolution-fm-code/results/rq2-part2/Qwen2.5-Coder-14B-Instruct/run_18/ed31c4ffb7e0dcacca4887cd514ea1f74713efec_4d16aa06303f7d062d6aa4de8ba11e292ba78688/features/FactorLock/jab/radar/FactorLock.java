@@ -1,0 +1,1 @@
+package jab.radar; import jab.module.Radar; public class FactorLock extends Radar { public FactorLock() { // Initialize FactorLock } public void scan() { // Implement FactorLock scanning logic } }

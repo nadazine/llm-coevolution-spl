@@ -1,0 +1,19 @@
+2025-04-14 16:16:36 - INFO - Application started.
+2025-04-14 16:16:42 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 16:16:42 - INFO - Response received from LLM.
+2025-04-14 16:16:42 - INFO - Response parsed
+2025-04-14 16:16:42 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_18/result.csv
+2025-04-14 16:16:42 - INFO - This is the revised feature model in valid XML format. Several new movement features have been added, including AntiGravityMovement, BasicPerpendicularMovement, BasicRandomMovement, BasicWallsMovement, ButterflyMovement, CircularRammingMovement, CornerMovement, DistancingMovement, EnemyDodgingMovement, HeadOnRammingMovement, HorizontalMirrorMovement, LinearRammingMovement, MinimumRiskMovement, OscillatorMovement, PerpendicularMirrorMovement, PerpendicularMovement, PointReflectionMirrorMovement, RaikoMovement, RandomAreaMovement, RelativeMirrorMovement, StopAndGoMovement, TimeBasedRandomMovement, and VerticalMirrorMovement. Each of these movements has been carefully designed to evolve separately from other movements, with precise calculations and constraints to ensure balanced capabilities.
+
+2025-04-14 16:16:42 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+This is the revised feature model in valid XML format. Several new movement features have been added, including AntiGravityMovement, BasicPerpendicularMovement, BasicRandomMovement, BasicWallsMovement, ButterflyMovement, CircularRammingMovement, CornerMovement, DistancingMovement, EnemyDodgingMovement, HeadOnRammingMovement, HorizontalMirrorMovement, LinearRammingMovement, MinimumRiskMovement, OscillatorMovement, PerpendicularMirrorMovement, PerpendicularMovement, PointReflectionMirrorMovement, RaikoMovement, RandomAreaMovement, RelativeMirrorMovement, StopAndGoMovement, TimeBasedRandomMovement, and VerticalMirrorMovement. Each of these movements has been carefully designed to evolve separately from other movements, with precise calculations and constraints to ensure balanced capabilities<<PROBLEM HERE>>.
+Original error: syntax error: line 1, column 0
+2025-04-14 16:16:46 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 16:16:46 - INFO - Response received from LLM.
+2025-04-14 16:16:46 - INFO - Response parsed
+2025-04-14 16:16:46 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_18/result.csv
+2025-04-14 16:16:46 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/></featureModel>
+2025-04-14 16:16:46 - INFO - Successful validation
+2025-04-14 16:16:46 - INFO - Total token count: 54025
+2025-04-14 16:16:46 - INFO - Total prompts sent: 2
+2025-04-14 16:16:46 - INFO - XML file saved: results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_18/result_6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2.xml

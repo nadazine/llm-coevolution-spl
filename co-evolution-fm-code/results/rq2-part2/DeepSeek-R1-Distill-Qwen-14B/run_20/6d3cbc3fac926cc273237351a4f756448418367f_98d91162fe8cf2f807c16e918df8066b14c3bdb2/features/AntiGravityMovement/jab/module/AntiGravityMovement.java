@@ -1,0 +1,1 @@
+package jab.module; public class AntiGravityMovement extends Movement { public AntiGravityMovement(Module bot) { super(bot); } public void move() { bot.dx = -bot.x * 0.1; bot.dy = -bot.y * 0.1; } }

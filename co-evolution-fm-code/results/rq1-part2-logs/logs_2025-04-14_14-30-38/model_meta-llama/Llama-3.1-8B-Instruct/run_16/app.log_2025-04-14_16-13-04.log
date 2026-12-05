@@ -1,0 +1,86 @@
+2025-04-14 16:13:05 - INFO - Application started.
+2025-04-14 16:13:09 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 16:13:09 - INFO - Response received from LLM.
+2025-04-14 16:13:09 - INFO - Response parsed
+2025-04-14 16:13:09 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_16/result.csv
+2025-04-14 16:13:09 - INFO -  <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+    <properties/>
+    <struct>
+        <and mandatory="true" name="Module">
+            <alt abstract="true" mandatory="true" name="Radar">
+                <feature name="SpinningRadar"/>
+                <feature name="MouseRadar"/>
+            </alt>
+            <alt abstract="true" mandatory="true" name="Targeting">
+                <feature name="HeadOnTargeting"/>
+                <feature name="LinearTargeting"/>
+                <feature name="MouseTargeting"/>
+            </alt>
+            <alt abstract="true" mandatory="true" name="Movement">
+                <feature name="NoMovement"/>
+                <feature name="KeyboardMovement"/>
+            </alt>
+            <alt abstract="true" mandatory="true" name="SelectEnemy">
+                <feature name="WeakestSelectEnemy"/>
+                <feature name="StrongestSelectEnemy"/>
+                <feature name="ClosestSelectEnemy"/>
+            </alt>
+            <alt abstract="true" mandatory="true" name="Gun">
+                <feature name="MaximumPowerGun"/>
+                <feature name="CeaseFireGun"/>
+                <feature name="MouseClickGun"/>
+            </alt>
+        </and>
+    </struct>
+    <constraints/>
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+    <comments/>
+    <featureOrder userDefined="false"/>
+
+2025-04-14 16:13:09 - INFO - Validation failed: Malformed XML detected in 'result' at line 34, column 39:
+    <featureOrder userDefined="false"/<<PROBLEM HERE>>>
+Original error: no element found: line 34, column 39
+2025-04-14 16:13:12 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 16:13:12 - INFO - Response received from LLM.
+2025-04-14 16:13:12 - INFO - Response parsed
+2025-04-14 16:13:12 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_16/result.csv
+2025-04-14 16:13:12 - INFO -  <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+    <properties/>
+    <struct>
+        <and mandatory="true" name="Module">
+            <alt abstract="true" mandatory="true" name="Radar">
+                <feature name="SpinningRadar"/>
+                <feature name="MouseRadar"/>
+            </alt>
+            <alt abstract="true" mandatory="true" name="Targeting">
+                <feature name="HeadOnTargeting"/>
+                <feature name="LinearTargeting"/>
+                <feature name="MouseTargeting"/>
+            </alt>
+            <alt abstract="true" mandatory="true" name="Movement">
+                <feature name="NoMovement"/>
+                <feature name="KeyboardMovement"/>
+            </alt>
+            <alt abstract="true" mandatory="true" name="SelectEnemy">
+                <feature name="WeakestSelectEnemy"/>
+                <feature name="StrongestSelectEnemy"/>
+                <feature name="ClosestSelectEnemy"/>
+            </alt>
+            <alt abstract="true" mandatory="true" name="Gun">
+                <feature name="MaximumPowerGun"/>
+                <feature name="CeaseFireGun"/>
+                <feature name="MouseClickGun"/>
+            </alt>
+        </and>
+    </struct>
+    <constraints/>
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+    <comments/>
+</featureModel>
+
+2025-04-14 16:13:12 - INFO - Successful validation
+2025-04-14 16:13:12 - INFO - Total token count: 4614
+2025-04-14 16:13:12 - INFO - Total prompts sent: 2
+2025-04-14 16:13:12 - INFO - XML file saved: results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_16/result_c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec.xml

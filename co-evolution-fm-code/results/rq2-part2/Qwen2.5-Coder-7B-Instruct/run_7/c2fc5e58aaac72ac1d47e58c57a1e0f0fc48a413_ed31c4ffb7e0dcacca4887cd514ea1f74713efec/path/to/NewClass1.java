@@ -1,0 +1,1 @@
+[Full content of the new class is not applicable in this case]

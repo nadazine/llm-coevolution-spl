@@ -1,0 +1,1 @@
+package jab; import jab.movement.ButterflyMovement; public class ModuleBot extends Module { Movement movement = new ButterflyMovement(this); }

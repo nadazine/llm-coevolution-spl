@@ -1,0 +1,20 @@
+2025-04-14 19:12:59 - INFO - Application started.
+2025-04-14 19:13:00 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:13:00 - INFO - Response received from LLM.
+2025-04-14 19:13:00 - INFO - Response parsed
+2025-04-14 19:13:00 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_5/result.csv
+2025-04-14 19:13:00 - INFO - Validation failed: Issues found in code generation output:
+File 'features/GuessFactorTargeting/jab/targeting/GuessFactorTargeting.java' in 'new_classes' has empty content.
+File 'features/AngularTargeting/jab/targeting/AngularTargeting.java' in 'modified_classes' has empty content.
+2025-04-14 19:13:03 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:13:03 - INFO - Response received from LLM.
+2025-04-14 19:13:03 - INFO - Response parsed
+2025-04-14 19:13:03 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_5/result.csv
+2025-04-14 19:13:03 - INFO - Successful validation
+2025-04-14 19:13:04 - INFO - Removed: results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_5/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/BasicPerpendicularMovement/jab/movement/BasicPerpendicularMovement.java
+2025-04-14 19:13:04 - INFO - Removed: results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_5/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/MinimumRiskMovement/jab/movement/MinimumRiskMovement.java
+2025-04-14 19:13:04 - INFO - Removed: results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_5/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/RaikoMovement/jab/movement/RaikoMovement.java
+2025-04-14 19:13:04 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_5/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/GuessFactorTargeting/jab/targeting/GuessFactorTargeting.java
+2025-04-14 19:13:04 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_5/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/AngularTargeting/jab/targeting/AngularTargeting.java
+2025-04-14 19:13:04 - INFO - Total token count: 6754
+2025-04-14 19:13:04 - INFO - Total prompts sent: 2

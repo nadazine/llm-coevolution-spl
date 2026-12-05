@@ -1,0 +1,1 @@
+Incorporate any new movement feature adaptations, such as LazyLock, which allows selective or limited movement, possibly with Locking mechanisms to aid in strategic gameplay, adding a new layer to the game's tactical depth.

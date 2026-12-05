@@ -1,0 +1,217 @@
+2025-04-14 13:27:51 - INFO - Application started.
+2025-04-14 13:28:06 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 13:28:06 - INFO - Response received from LLM.
+2025-04-14 13:28:06 - INFO - Response parsed
+2025-04-14 13:28:06 - INFO - Saved file to results/results_2025-04-14_12-34-12/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_20/result.csv
+2025-04-14 13:28:06 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"
+          required="true"
+        />
+        <feature name="TheInfinityLockRadar"
+          required="true"
+        />
+        <feature name="WidthLock"
+          required="true"
+        />
+        <feature name="TurnMultiplierLock"
+          required="true"
+        />
+        <feature name="LazyLock"
+          required="true"
+        />
+        <feature name="SpotlightLock"
+          required="true"
+        />
+        <feature name="FancyRadar"
+          required="true"
+        />
+        <feature name="FactorLock"
+          required="true"
+        />
+        <feature name="MouseRadar"
+          required="true"
+        />
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"
+          required="true"
+        />
+        <feature name="LinearTargeting"
+          required="true"
+        />
+        <feature name="CircularTargeting"
+          required="true"
+        />
+        <feature name="PredictiveTargeting"
+          required="true"
+        />
+        <feature name="RandomTargeting"
+          required="true"
+        />
+        <feature name="NoTargeting"
+          required="true"
+        />
+        <feature name="AngularTargeting"
+          required="true"
+        />
+        <feature name="SymbolicPatternMatcher"
+          required="true"
+        />
+        <feature name="PatternMatching"
+          required="true"
+        />
+        <feature name="PatternMatchingGun"
+          required="true"
+        />
+        <feature name="BulletShielding"
+          required="true"
+        />
+        <feature name="AreaTargeting"
+          required="true"
+        />
+        <feature name="GuessFactorTargeting"
+          required="true"
+        />
+        <feature name="MouseTargeting"
+          required="true"
+        />
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="BasicWallsMovement"
+          required="true"
+        />
+        <feature name="WallsMovementWithWallSmoothing"
+          required="true"
+        />
+        <feature name="BasicRandomMovement"
+          required="true"
+        />
+        <feature name="TimeBasedRandomMovement"
+          required="true"
+        />
+        <feature name="RandomAreaMovement"
+          required="true"
+        />
+        <feature name="HeadOnRammingMovement"
+          required="true"
+        />
+        <feature name="LinearRammingMovement"
+          required="true"
+        />
+        <feature name="CircularRammingMovement"
+          required="true"
+        />
+        <feature name="OscillatorMovement"
+          required="true"
+        />
+        <feature name="NoMovement"
+          required="true"
+        />
+        <feature name="ButterflyMovement"
+          required="true"
+        />
+        <feature name="PerpendicularMirrorMovement"
+          required="true"
+        />
+        <feature name="PointReflectionMirrorMovement"
+          required="true"
+        />
+        <feature name="RelativeMirrorMovement"
+          required="true"
+        />
+        <feature name="HorizontalMirrorMovement"
+          required="true"
+        />
+        <feature name="VerticalMirrorMovement"
+          required="true"
+        />
+        <feature name="BasicPerpendicularMovement"
+          required="true"
+        />
+        <feature name="PerpendicularMovement"
+          required="true"
+        />
+        <feature name="AntiGravityMovement"
+          required="true"
+        />
+        <feature name="StopAndGoMovement"
+          required="true"
+        />
+        <feature name="EnemyDodgingMovement"
+          required="true"
+        />
+        <feature name="CornerMovement"
+          required="true"
+        />
+        <feature name="MinimumRiskMovement"
+          required="true"
+        />
+        <feature name="RaikoMovement"
+          required="true"
+        />
+        <feature name="DistancingMovement"
+          required="true"
+        />
+        <feature name="KeyboardMovement"
+          required="true"
+        />
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"
+          required="true"
+        />
+        <feature name="WeakestSelectEnemy"
+          required="true"
+        />
+        <feature name="StrongestSelectEnemy"
+          required="true"
+        />
+        <feature name="LeaderSelectEnemy"
+          required="true"
+        />
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"
+          required="true"
+        />
+        <feature name="FireWhenEnemyCloseGun"
+          required="true"
+        />
+        <feature name="DistancePowerGun"
+          required="true"
+        />
+        <feature name="PowerAccordingToEnergyGun"
+          required="true"
+        />
+        <feature name="PowerAccordingToEnemyEnergyGun"
+          required="true"
+        />
+        <feature name="CeaseFireGun"
+          required="true"
+        />
+        <feature name="ChaseBullet"
+          required="true"
+        />
+        <feature name="MinimumPowerGun"
+          required="true"
+        />
+        <feature name="MouseClickGun"
+          required="true"
+        />
+      </alt>
+    </and>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-14 13:28:06 - INFO - Successful validation
+2025-04-14 13:28:06 - INFO - Total token count: 5356
+2025-04-14 13:28:06 - INFO - Total prompts sent: 1
+2025-04-14 13:28:06 - INFO - XML file saved: results/results_2025-04-14_12-34-12/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_20/result_92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b.xml

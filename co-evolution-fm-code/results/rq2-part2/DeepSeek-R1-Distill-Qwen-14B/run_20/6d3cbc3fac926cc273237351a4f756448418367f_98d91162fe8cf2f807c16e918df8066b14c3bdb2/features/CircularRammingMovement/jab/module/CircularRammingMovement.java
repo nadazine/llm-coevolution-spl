@@ -1,0 +1,1 @@
+package jab.module; public class CircularRammingMovement extends Movement { public CircularRammingMovement(Module bot) { super(bot); } public void move() { double dx = bot.x - bot.enemy.x; double dy = bot.y - bot.enemy.y; double distance = Math.sqrt(dx*dx + dy*dy); if (distance > 0) { bot.dx = dy / distance; bot.dy = -dx / distance; } } }

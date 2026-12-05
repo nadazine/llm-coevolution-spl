@@ -1,0 +1,1 @@
+// New class to capture metadata about the module such as type and team details

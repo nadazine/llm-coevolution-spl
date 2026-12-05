@@ -1,0 +1,1 @@
+package jab.module; public class RaikoMovement extends Movement { public RaikoMovement(Module bot) { super(bot); } public void move() { bot.dx = bot.x > bot.enemy.x ? -1 : 1; bot.dy = bot.y > bot.enemy.y ? -1 : 1; } }

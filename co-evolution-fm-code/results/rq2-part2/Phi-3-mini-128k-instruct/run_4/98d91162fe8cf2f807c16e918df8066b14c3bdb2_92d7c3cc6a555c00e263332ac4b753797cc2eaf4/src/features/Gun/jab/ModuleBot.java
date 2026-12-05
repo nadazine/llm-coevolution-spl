@@ -1,0 +1,1 @@
+public class ModuleBot extends Module {\nGuessFactorTargeting selectedSelectEnemy = new GuessFactorTargeting(this);\n}"

@@ -1,0 +1,189 @@
+2025-04-15 03:18:43 - INFO - Application started.
+2025-04-15 03:19:08 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:19:08 - INFO - Response received from LLM.
+2025-04-15 03:19:08 - INFO - Response parsed
+2025-04-15 03:19:08 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_14/result.csv
+2025-04-15 03:19:08 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="RandomTargeting"/>
+        <feature name="NoTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="PatternMatching"/>
+        <feature name="PatternMatchingGun"/>
+        <feature name="BulletShielding"/>
+        <feature name="AreaTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="BasicWallsMovement"/>
+        <feature name="WallsMovementWithWallSmoothing"/>
+        <feature name="BasicRandomMovement"/>
+        <feature name="TimeBasedRandomMovement"/>
+        <feature name="RandomAreaMovement"/>
+        <feature name="HeadOnRammingMovement"/>
+        <feature name="LinearRammingMovement"/>
+        <feature name="CircularRammingMovement"/>
+        <feature name="OscillatorMovement"/>
+        <feature name="NoMovement"/>
+        <feature name="ButterflyMovement"/>
+        <feature name="PerpendicularMirrorMovement"/>
+        <feature name="PointReflectionMirrorMovement"/>
+        <feature name="RelativeMirrorMovement"/>
+        <feature name="HorizontalMirrorMovement"/>
+        <feature name="VerticalMirrorMovement"/>
+        <feature name="BasicPerpendicularMovement"/>
+        <feature name="PerpendicularMovement"/>
+        <feature name="AntiGravityMovement"/>
+        <feature name="StopAndGoMovement"/>
+        <feature name="EnemyDodgingMovement"/>
+        <feature name="CornerMovement"/>
+        <feature name="MinimumRiskMovement"/>
+        <feature name="RaikoMovement"/>
+        <feature name="DistancingMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+        <feature name="GuessFactorTargeting" />
+        <feature name="DistancePowerGun" />
+        <feature name="FireWhenEnemyCloseGun" />
+        <feature name="MinimumPowerGun" />
+        <feature name="PowerAccordingToEnemyEnergyGun" />
+        <feature name="PowerAccordingToEnergyGun" />
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 03:19:08 - INFO - Validation failed: Malformed XML detected in 'result' at line 76, column 4:
+  <<<PROBLEM HERE>>/struct>
+Original error: mismatched tag: line 76, column 4
+2025-04-15 03:19:41 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:19:41 - INFO - Response received from LLM.
+2025-04-15 03:19:41 - INFO - Response parsed
+2025-04-15 03:19:41 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_14/result.csv
+2025-04-15 03:19:41 - INFO - {
+  "explanations": "The Git diff indicates updates and additions to the codebase, alongside the specialized behavior of various gun extensions. Each new or modified code snippet corresponds to an extension of the base `Module` class in the feature model. These extensions encapsulate specific targeting, firing logic, and power management strategies, tailored to different gameplay scenarios. In the feature model, these changes reflect as additions to the existing set of features to accommodate the complex behaviors required by the newly implemented gun features.",
+  "result": "{
+    "XMLStructure": "<featureModel>\n      <properties/>\n      <struct>\n        <and mandatory=\"true\" name=\"Module\">\n          <alt abstract=\"true\" mandatory=\"true\" name=\"Radar\">\n            <feature name=\"SpinningRadar\"/>\n            <feature name=\"TheInfinityLockRadar\"/>\n            <feature name=\"WidthLock\"/>\n            <feature name=\"TurnMultiplierLock\"/>\n            <feature name=\"LazyLock\"/>\n            <feature name=\"SpotlightLock\"/>\n            <feature name=\"FancyRadar\"/>\n            <feature name=\"FactorLock\"/>\n            <feature name=\"MouseRadar\"/>\n          </alt>\n          <alt abstract=\"true\" mandatory=\"true\" name=\"Targeting\">\n            <feature name=\"HeadOnTargeting\"/>\n            <feature name=\"LinearTargeting\"/>\n            <feature name=\"CircularTargeting\"/>\n            <feature name=\"PredictiveTargeting\"/>\n            <feature name=\"RandomTargeting\"/>\n            <feature name=\"NoTargeting\"/>\n            <feature name=\"AngularTargeting\"/>\n            <feature name=\"SymbolicPatternMatcher\"/>\n            <feature name=\"PatternMatching\"/>\n            <feature name=\"PatternMatchingGun\"/>\n            <feature name=\"BulletShielding\"/>\n            <feature name=\"AreaTargeting\"/>\n            <feature name=\"MouseTargeting\"/>\n          </alt>\n          <alt abstract=\"true\" mandatory=\"true\" name=\"Movement\">\n            <feature name=\"BasicWallsMovement\"/>\n            <feature name=\"WallsMovementWithWallSmoothing\"/>\n            <feature name=\"BasicRandomMovement\"/>\n            <feature name=\"TimeBasedRandomMovement\"/>\n            <feature name=\"RandomAreaMovement\"/>\n            <feature name=\"HeadOnRammingMovement\"/>\n            <feature name=\"LinearRammingMovement\"/>\n            <feature name=\"CircularRammingMovement\"/>\n            <feature name=\"OscillatorMovement\"/>\n            <feature name=\"NoMovement\"/>\n            <feature name=\"ButterflyMovement\"/>\n            <feature name=\"PerpendicularMirrorMovement\"/>\n            <feature name=\"PointReflectionMirrorMovement\"/>\n            <feature name=\"RelativeMirrorMovement\"/>\n            <feature name=\"HorizontalMirrorMovement\"/>\n            <feature name=\"VerticalMirrorMovement\"/>\n            <feature name=\"BasicPerpendicularMovement\"/>\n            <feature name=\"PerpendicularMovement\"/>\n            <feature name=\"AntiGravityMovement\"/>\n            <feature name=\"StopAndGoMovement\"/>\n            <feature name=\"EnemyDodgingMovement\"/>\n            <feature name=\"CornerMovement\"/>\n            <feature name=\"MinimumRiskMovement\"/>\n            <feature name=\"RaikoMovement\"/>\n            <feature name=\"DistancingMovement\"/>\n            <feature name=\"KeyboardMovement\"/>\n          </alt>\n          <alt abstract=\"true\" mandatory=\"true\" name=\"SelectEnemy\">\n            <feature name=\"LastScannedSelectEnemy\"/>\n            <feature name=\"WeakestSelectEnemy\"/>\n            <feature name=\"StrongestSelectEnemy\"/>\n            <feature name=\"LeaderSelectEnemy\"/>\n          </alt>\n          <alt abstract=\"true\" mandatory=\"true\" name=\"Gun\">\n            <feature name=\"MaximumPowerGun\"/>\n            <feature name=\"CeaseFireGun\"/>\n            <feature name=\"MouseClickGun\"/>\n            <feature name=\"GuessFactorTargeting\" />\n            <feature name=\"DistancePowerGun\" />\n            <feature name=\"FireWhenEnemyCloseGun\" />\n            <feature name=\"MinimumPowerGun\" />\n            <feature name=\"PowerAccordingToEnemyEnergyGun\" />\n            <feature name=\"PowerAccordingToEnergyGun\" />\n          </alt>\n      </struct>\n      <constraints/>\n      <calculations Auto=\"true\" Constraints=\"true\" Features=\"true\" Redundant=\"true\" Tautology=\"true\"/>\n      <comments/>\n      <featureOrder userDefined=\"false\"/>\n    </featureModel>"
+}
+2025-04-15 03:19:41 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<<PROBLEM HERE>>{
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 03:20:15 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:20:15 - INFO - Response received from LLM.
+2025-04-15 03:20:15 - INFO - Response parsed
+2025-04-15 03:20:15 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_14/result.csv
+2025-04-15 03:20:15 - INFO - {
+  "explanations": "The given code changes detail an enriched feature set across multiple categories such as Radar, Targeting, Movement, and Gun functionalities, indicating their integration into our system's feature model that reflects the expanded complexity of the gameplay experience.",
+  "result": "{
+    "JSONStructure": "{\"XMLStructure\": \"\n      \"<featureModel>\n        <properties/>\n        <struct>\n          <and mandatory=\\"true\" name=\\"Module\">\n            <alt abstract=\\"true\" mandatory=\\"true\" name=\\"Radar\">\n              <feature name=\\"SpinningRadar\"/>\n              <feature name=\\"TheInfinityLockRadar\"/>\n              <feature name=\\"WidthLock\"/>\n              <feature name=\\"TurnMultiplierLock\"/>\n              <feature name=\\"LazyLock\"/>\n              <feature name=\\"SpotlightLock\"/>\n              <feature name=\\"FancyRadar\"/>\n              <feature name=\\"FactorLock\"/>\n              <feature name=\\"MouseRadar\"/>\n            </alt>\n            <alt abstract=\\"true\" mandatory=\\"true\" name=\\"Targeting\">\n              <feature name=\\"HeadOnTargeting\"/>\n              <feature name=\\"LinearTargeting\"/>\n              <feature name=\\"CircularTargeting\"/>\n              <feature name=\\"PredictiveTargeting\"/>\n              <feature name=\\"RandomTargeting\"/>\n              <feature name=\\"NoTargeting\"/>\n              <feature name=\\"AngularTargeting\"/>\n              <feature name=\\"SymbolicPatternMatcher\"/>\n              <feature name=\\"PatternMatching\"/>\n              <feature name=\\"PatternMatchingGun\"/>\n              <feature name=\\"BulletShielding\"/>\n              <feature name=\\"AreaTargeting\"/>\n              <feature name=\\"MouseTargeting\"/>\n            </alt>\n            <alt abstract=\\"true\" mandatory=\\"true\" name=\\"Movement\">\n              <feature name=\\"BasicWallsMovement\"/>\n              <feature name=\\"WallsMovementWithWallSmoothing\"/>\n              <feature name=\\"BasicRandomMovement\"/>\n              <feature name=\\"TimeBasedRandomMovement\"/>\n              <feature name=\\"RandomAreaMovement\"/>\n              <feature name=\\"HeadOnRammingMovement\"/>\n              <feature name=\\"LinearRammingMovement\"/>\n              <feature name=\\"CircularRammingMovement\"/>\n              <feature name=\\"OscillatorMovement\"/>\n              <feature name=\\"NoMovement\"/>\n              <feature name=\\"ButterflyMovement\"/>\n              <feature name=\\"PerpendicularMirrorMovement\"/>\n              <feature name=\\"PointReflectionMirrorMovement\"/>\n              <feature name=\\"RelativeMirrorMovement\"/>\n              <feature name=\\"HorizontalMirrorMovement\"/>\n              <feature name=\\"VerticalMirrorMovement\"/>\n              <feature name=\\"BasicPerpendicularMovement\"/>\n              <feature name=\\"PerpendicularMovement\"/>\n              <feature name=\\"AntiGravityMovement\"/>\n              <feature name=\\"StopAndGoMovement\"/>\n              <feature name=\\"EnemyDodgingMovement\"/>\n              <feature name=\\"CornerMovement\"/>\n              <feature name=\\"MinimumRiskMovement\"/>\n              <feature name=\\"RaikoMovement\"/>\n              <feature name=\\"DistancingMovement\"/>\n              <feature name=\\"KeyboardMovement\"/>\n            </alt>\n            <alt abstract=\\"true\" mandatory=\\"true\" name=\\"SelectEnemy\">\n              <feature name=\\"LastScannedSelectEnemy\"/>\n              <feature name=\\"WeakestSelectEnemy\"/>\n              <feature name=\\"StrongestSelectEnemy\"/>\n              <feature name=\\"LeaderSelectEnemy\"/>\n            </alt>\n            <alt abstract=\\"true\" mandatory=\\"true\" name=\\"Gun\">\n              <feature name=\\"MaximumPowerGun\"/>\n              <feature name=\\"CeaseFireGun\"/>\n              <feature name=\\"MouseClickGun\"/>\n              <feature name=\\"GuessFactorTargeting\" />\n              <feature name=\\"DistancePowerGun\" />\n              <feature name=\\"FireWhenEnemyCloseGun\" />\n              <feature name=\\"MinimumPowerGun\" />\n              <feature name=\\"PowerAccordingToEnemyEnergyGun\" />\n              <feature name=\\"PowerAccordingToEnergyGun\" />\n            </alt>\n          </struct>\n        </featureModel>\n      <constraints/>\n      <calculations Auto=\\"true\" Constraints=\\"true\" Features=\\"true\" Redundant=\\"true\" Tautology=\\"true\"\n      <comments/>\n      <featureOrder userDefined=\\"false\"/>\n    </featureModel>"
+}
+2025-04-15 03:20:15 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<<PROBLEM HERE>>{
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 03:20:20 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:20:20 - INFO - Response received from LLM.
+2025-04-15 03:20:20 - INFO - Response parsed
+2025-04-15 03:20:20 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_14/result.csv
+2025-04-15 03:20:20 - INFO - {
+  "explanations": "The revisions here clarify the inclusion of new gun functionalities that enhance targeting, firing mechanics, and power management strategies. Aligning with our feature model, these enhancements represent a logical extension of the system, introducing complexity and expanding gameplay dynamics. Therefore, they are marked as successful evolutions in our co-design framework.",
+  "result": "{
+    "JSONStructure": \"{\\\"\
+2025-04-15 03:20:20 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<<PROBLEM HERE>>{
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 03:20:27 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:20:27 - INFO - Response received from LLM.
+2025-04-15 03:20:27 - INFO - Response parsed
+2025-04-15 03:20:27 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_14/result.csv
+2025-04-15 03:20:27 - INFO - {"explanations": "The available code diffs show the introduction and modification of gun features, aligning with the existing model's segments, such as Radar, Targeting, Movement, and Gun. This shows deliberate evolution within the model's frame, ensuring the new strategies are coherent with the gameplay context.","result": """"  JSONObject JsonResponse = new JSONObject(); JsonResponse.put(
+2025-04-15 03:20:27 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+{"explanations": "The available code diffs show the introduction and modification of gun features, aligning with the existing model's segments, such as Radar, Targeting, Movement, and Gun. This shows deliberate evolution within the model's frame, ensuring the new strategies are coherent with the gameplay context.","result": """"  JSONObject JsonResponse = new JSONObject(); JsonResponse.put<<PROBLEM HERE>>(
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 03:20:31 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:20:31 - INFO - Response received from LLM.
+2025-04-15 03:20:31 - INFO - Response parsed
+2025-04-15 03:20:31 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_14/result.csv
+2025-04-15 03:20:31 - INFO - {
+  "explanations": "The available code diffs demonstrate the addition and updates to gun features, fitting seamlessly within the pre-existing segments of the feature model like Radar, Targeting, Movement, and Gun. These changes follow a planned evolution, ensuring that the new features enhance the gameplay as intended, and are designed in accordance with the framework set forth by the feature model.","result": "{
+      "JSONStructure": "{\\\"\
+2025-04-15 03:20:31 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<<PROBLEM HERE>>{
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 03:20:36 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:20:36 - INFO - Response received from LLM.
+2025-04-15 03:20:36 - INFO - Response parsed
+2025-04-15 03:20:36 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_14/result.csv
+2025-04-15 03:20:36 - INFO - {
+  "explanations": "The adjustments made to the code illustrate the incorporation of additional gun features directly into the already established segments of the feature model like Radar, Targeting, Movement, and Gun. These changes adhere to a predefined evolutionary path that enriches the gameplay narrative, while being coherent with the structural and design mandates of the feature model.","result": "{
+    "JSONStructure": "{\\\"\
+2025-04-15 03:20:36 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<<PROBLEM HERE>>{
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 03:20:40 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:20:40 - INFO - Response received from LLM.
+2025-04-15 03:20:40 - INFO - Response parsed
+2025-04-15 03:20:40 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_14/result.csv
+2025-04-15 03:20:40 - INFO - {
+  "explanations": "The code alterations explicitly developed in response to the feature model's guide represent an intentional and planned augmentation of the game's maneuverable segments, namely Radar, Targeting, Movement, and Gun. Expected to enrich and refine gameplay experiences, these changes align with model projections and sequential development trajectories.","result": "{
+    "JSONStructure": "{\\\"\
+2025-04-15 03:20:40 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<<PROBLEM HERE>>{
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 03:20:44 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:20:44 - INFO - Response received from LLM.
+2025-04-15 03:20:44 - INFO - Response parsed
+2025-04-15 03:20:44 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_14/result.csv
+2025-04-15 03:20:44 - INFO - {
+  "explanations": "The code amendments adhere to a strategic evolution guide, bringing enhancements to various segments as laid out in the feature model, specifically in Radar, Targeting, Movement, and Gun. These adjustment trajectories are crafted to augment and refine the gaming experience, consistent with design objectives set out in the feature model.","result": "{
+    "JSONStructure": "{\\\"\
+2025-04-15 03:20:44 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<<PROBLEM HERE>>{
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 03:20:49 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:20:49 - INFO - Response received from LLM.
+2025-04-15 03:20:49 - INFO - Response parsed
+2025-04-15 03:20:49 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_14/result.csv
+2025-04-15 03:20:49 - INFO - {
+  "explanations": "The modifications in the code are tailored to follow the pre-determined evolutionary paths within the feature model's segments, namely Radar, Targeting, Movement, and Gun. These strategic changes are intended to amplify and refine the gaming experience in alignment with the feature model's design and development guidelines.","result": "{
+    "JSONStructure": "{\\\"\
+2025-04-15 03:20:49 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<<PROBLEM HERE>>{
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 03:20:53 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:20:53 - INFO - Response received from LLM.
+2025-04-15 03:20:53 - INFO - Response parsed
+2025-04-15 03:20:53 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_14/result.csv
+2025-04-15 03:20:53 - INFO - Total token count after all retries: 151513
+2025-04-15 03:20:53 - INFO - Total prompts sent: 11
+2025-04-15 03:20:53 - INFO - XML file saved: results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_14/result_98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4.xml

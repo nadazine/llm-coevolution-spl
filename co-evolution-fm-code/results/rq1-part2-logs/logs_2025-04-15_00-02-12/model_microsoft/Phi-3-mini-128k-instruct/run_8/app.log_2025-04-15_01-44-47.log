@@ -1,0 +1,88 @@
+2025-04-15 01:44:49 - INFO - Application started.
+2025-04-15 01:45:03 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:45:03 - INFO - Response received from LLM.
+2025-04-15 01:45:03 - INFO - Response parsed
+2025-04-15 01:45:03 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_8/result.csv
+2025-04-15 01:45:03 - INFO - <featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/><feature name="TheInfinityLockRadar"/><feature name="WidthLock"/><feature name="TurnMultiplierLock"/><feature name="LazyLock"/><feature name="SpotlightLock"/><feature name="FancyRadar"/><feature name="FactorLock"/><feature name="MouseRadar"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/><feature name="LinearTargeting"/><feature name="CircularTargeting"/><feature name="PredictiveTargeting"/><feature name="RandomTargeting"/><feature name="NoTargeting"/><feature name="AngularTargeting"/><feature name="SymbolicPatternMatcher"/><feature name="PatternMatching"/><feature name="PatternMatchingGun"/><feature name="BulletShielding"/><feature name="AreaTargeting"/><feature name="MouseTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/><feature name="KeyboardMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="LastScannedSelectEnemy"/><feature name="WeakestSelectEnemy"/><feature name="StrongestSelectEnemy"/><feature name="LeaderSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/><feature name="CeaseFireGun"/><feature name="MouseClickGun"/></struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+2025-04-15 01:45:03 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 1380:
+<featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/><feature name="TheInfinityLockRadar"/><feature name="WidthLock"/><feature name="TurnMultiplierLock"/><feature name="LazyLock"/><feature name="SpotlightLock"/><feature name="FancyRadar"/><feature name="FactorLock"/><feature name="MouseRadar"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/><feature name="LinearTargeting"/><feature name="CircularTargeting"/><feature name="PredictiveTargeting"/><feature name="RandomTargeting"/><feature name="NoTargeting"/><feature name="AngularTargeting"/><feature name="SymbolicPatternMatcher"/><feature name="PatternMatching"/><feature name="PatternMatchingGun"/><feature name="BulletShielding"/><feature name="AreaTargeting"/><feature name="MouseTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/><feature name="KeyboardMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="LastScannedSelectEnemy"/><feature name="WeakestSelectEnemy"/><feature name="StrongestSelectEnemy"/><feature name="LeaderSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/><feature name="CeaseFireGun"/><feature name="MouseClickGun"/><<<PROBLEM HERE>>/struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+Original error: mismatched tag: line 1, column 1380
+2025-04-15 01:45:18 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:45:18 - INFO - Response received from LLM.
+2025-04-15 01:45:18 - INFO - Response parsed
+2025-04-15 01:45:18 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_8/result.csv
+2025-04-15 01:45:18 - INFO - <featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/><feature name="TheInfinityLockRadar"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/><feature name="LinearTargeting"/><feature name="CircularTargeting"/><feature name="PredictiveTargeting"/><feature name="RandomTargeting"/><feature name="NoTargeting"/><feature name="AngularTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/><feature name="KeyboardMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="LastScannedSelectEnemy"/><feature name="WeakestSelectEnemy"/><feature name="StrongestSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/><feature name="CeaseFireGun"/></struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel></featureModel>
+2025-04-15 01:45:18 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 905:
+<featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/><feature name="TheInfinityLockRadar"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/><feature name="LinearTargeting"/><feature name="CircularTargeting"/><feature name="PredictiveTargeting"/><feature name="RandomTargeting"/><feature name="NoTargeting"/><feature name="AngularTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/><feature name="KeyboardMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="LastScannedSelectEnemy"/><feature name="WeakestSelectEnemy"/><feature name="StrongestSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/><feature name="CeaseFireGun"/><<<PROBLEM HERE>>/struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel></featureModel>
+Original error: mismatched tag: line 1, column 905
+2025-04-15 01:45:33 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:45:33 - INFO - Response received from LLM.
+2025-04-15 01:45:33 - INFO - Response parsed
+2025-04-15 01:45:33 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_8/result.csv
+2025-04-15 01:45:33 - INFO - <featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="AdaptiveWallAvoidance"/><feature name="SpinningRadar"/><feature name="TheInfinityLockRadar"/><feature name="WidthLock"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="ManageDifferentTurns" replacing="HeadOnTargeting"/><feature name="LinearTargeting"/><feature name="CircularTargeting"/><feature name="PredictiveTargeting"/><feature name="NoTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="LastScannedSelectEnemy"/><feature name="WeakestSelectEnemy"/><feature name="StrongestSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="CeaseFireGun"/></struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+2025-04-15 01:45:33 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 870:
+<featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="AdaptiveWallAvoidance"/><feature name="SpinningRadar"/><feature name="TheInfinityLockRadar"/><feature name="WidthLock"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="ManageDifferentTurns" replacing="HeadOnTargeting"/><feature name="LinearTargeting"/><feature name="CircularTargeting"/><feature name="PredictiveTargeting"/><feature name="NoTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="NoMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="LastScannedSelectEnemy"/><feature name="WeakestSelectEnemy"/><feature name="StrongestSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="CeaseFireGun"/><<<PROBLEM HERE>>/struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+Original error: mismatched tag: line 1, column 870
+2025-04-15 01:45:43 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:45:43 - INFO - Response received from LLM.
+2025-04-15 01:45:43 - INFO - Response parsed
+2025-04-15 01:45:43 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_8/result.csv
+2025-04-15 01:45:43 - INFO - <featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="AdaptiveWallAvoidance" replacing="SpinningRadar"/><feature name="TheInfinityLockRadar"/><feature name="WidthLock"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="ManageDifferentTurns
+2025-04-15 01:45:43 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 313:
+<featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="AdaptiveWallAvoidance" replacing="SpinningRadar"/><feature name="TheInfinityLockRadar"/><feature name="WidthLock"/></alt><alt abstract="true" mandatory="true" name="Targeting"<<PROBLEM HERE>>><feature name="ManageDifferentTurns
+Original error: unclosed token: line 1, column 313
+2025-04-15 01:45:52 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:45:52 - INFO - Response received from LLM.
+2025-04-15 01:45:52 - INFO - Response parsed
+2025-04-15 01:45:52 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_8/result.csv
+2025-04-15 01:45:52 - INFO - <featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="AdaptiveWallAvoidance
+2025-04-15 01:45:52 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 122:
+<featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"<<PROBLEM HERE>>><feature name="AdaptiveWallAvoidance
+Original error: unclosed token: line 1, column 122
+2025-04-15 01:46:02 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:46:02 - INFO - Response received from LLM.
+2025-04-15 01:46:02 - INFO - Response parsed
+2025-04-15 01:46:02 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_8/result.csv
+2025-04-15 01:46:02 - INFO - <featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true
+2025-04-15 01:46:02 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 71:
+<featureModel><properties/><struct><and mandatory="true" name="Module"<<PROBLEM HERE>>><alt abstract="true
+Original error: unclosed token: line 1, column 71
+2025-04-15 01:46:09 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:46:09 - INFO - Response received from LLM.
+2025-04-15 01:46:09 - INFO - Response parsed
+2025-04-15 01:46:09 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_8/result.csv
+2025-04-15 01:46:09 - INFO - <featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true```python
+2025-04-15 01:46:09 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 71:
+<featureModel><properties/><struct><and mandatory="true" name="Module"<<PROBLEM HERE>>><alt abstract="true```python
+Original error: unclosed token: line 1, column 71
+2025-04-15 01:46:17 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:46:17 - INFO - Response received from LLM.
+2025-04-15 01:46:17 - INFO - Response parsed
+2025-04-15 01:46:17 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_8/result.csv
+2025-04-15 01:46:17 - INFO - <featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true```php
+2025-04-15 01:46:17 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 71:
+<featureModel><properties/><struct><and mandatory="true" name="Module"<<PROBLEM HERE>>><alt abstract="true```php
+Original error: unclosed token: line 1, column 71
+2025-04-15 01:46:26 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:46:26 - INFO - Response received from LLM.
+2025-04-15 01:46:26 - INFO - Response parsed
+2025-04-15 01:46:26 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_8/result.csv
+2025-04-15 01:46:26 - INFO - <featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true```ruby
+2025-04-15 01:46:26 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 71:
+<featureModel><properties/><struct><and mandatory="true" name="Module"<<PROBLEM HERE>>><alt abstract="true```ruby
+Original error: unclosed token: line 1, column 71
+2025-04-15 01:46:34 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:46:34 - INFO - Response received from LLM.
+2025-04-15 01:46:34 - INFO - Response parsed
+2025-04-15 01:46:34 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_8/result.csv
+2025-04-15 01:46:34 - INFO - <featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true```scala
+2025-04-15 01:46:34 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 71:
+<featureModel><properties/><struct><and mandatory="true" name="Module"<<PROBLEM HERE>>><alt abstract="true```scala
+Original error: unclosed token: line 1, column 71
+2025-04-15 01:46:41 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:46:41 - INFO - Response received from LLM.
+2025-04-15 01:46:41 - INFO - Response parsed
+2025-04-15 01:46:41 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_8/result.csv
+2025-04-15 01:46:41 - INFO - Total token count after all retries: 454667
+2025-04-15 01:46:41 - INFO - Total prompts sent: 11
+2025-04-15 01:46:41 - INFO - XML file saved: results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_8/result_6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2.xml

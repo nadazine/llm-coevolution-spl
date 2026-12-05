@@ -1,0 +1,1 @@
+The StrongestSelectEnemy class should be optimized to work seamlessly with new radar advancements. Augmentation might be necessary for handling new targeting mechanics when variances like SpotlightLock and FancyRadar come into play.

@@ -1,0 +1,16 @@
+2025-04-15 07:08:44 - INFO - Application started.
+2025-04-15 07:08:49 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 07:08:49 - INFO - Response received from LLM.
+2025-04-15 07:08:49 - INFO - Response parsed
+2025-04-15 07:08:49 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_13/result.csv
+2025-04-15 07:08:49 - INFO - Validation failed: Issues found in code generation output:
+File 'path/to/GrassyPlainsWalk.java' in 'new_classes' has empty content.
+File 'path/to/BasicPerpendicularMovement.java' in 'new_classes' has empty content.
+File 'path/to/LinearRammingMovement.java' in 'new_classes' has empty content.
+File 'path/to/CircularRammingMovement.java' in 'new_classes' has empty content.
+File 'path/to/PerpendicularMirrorMovement.java' in 'new_classes' has empty content.
+File 'path/to/VerticalMirrorMovement.java' in 'new_classes' has empty content.
+File 'path/to/ButterflyMovement.java' in 'new_classes' has empty content.
+2025-04-15 07:13:49 - INFO - Retrying request to /chat/completions in 0.400811 seconds
+2025-04-15 07:18:50 - INFO - Retrying request to /chat/completions in 0.884044 seconds
+2025-04-15 07:23:50 - ERROR - Error during co-evolution: Request timed out.

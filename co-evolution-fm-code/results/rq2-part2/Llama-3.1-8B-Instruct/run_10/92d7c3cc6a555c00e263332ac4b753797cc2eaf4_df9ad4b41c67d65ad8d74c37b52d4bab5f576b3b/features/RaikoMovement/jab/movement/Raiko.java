@@ -1,0 +1,1 @@
+package jab.movement; import java.util.Random; public class Raiko extends AntiGravityMovement { protected double angle; public Raiko(Module bot) { super(bot); angle = 0; } public void update() { angle += 0.01; super.update(); } }

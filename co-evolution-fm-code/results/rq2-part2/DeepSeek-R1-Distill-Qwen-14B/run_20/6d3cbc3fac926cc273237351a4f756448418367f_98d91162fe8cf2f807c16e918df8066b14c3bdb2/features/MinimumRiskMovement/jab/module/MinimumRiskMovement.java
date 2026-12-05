@@ -1,0 +1,1 @@
+package jab.module; public class MinimumRiskMovement extends Movement { public MinimumRiskMovement(Module bot) { super(bot); } public void move() { // Implementation that minimizes risk based on enemy positions } }

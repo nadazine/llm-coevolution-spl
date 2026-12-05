@@ -1,0 +1,1 @@
+public class RandomTargeting extends Targeting {... // Content of RandomTargeting here ...}

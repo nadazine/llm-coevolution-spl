@@ -1,0 +1,1 @@
+public class MouseClickGun extends Gun {\n    // Existing content...\n    public void detectMouseClick() {\n        // AI decision to charge\n        if (detectMouseClickPressed()) {\n            fireGun();\n        }\n    }\n    // Implementation of mouseClickDetectedListener\n}

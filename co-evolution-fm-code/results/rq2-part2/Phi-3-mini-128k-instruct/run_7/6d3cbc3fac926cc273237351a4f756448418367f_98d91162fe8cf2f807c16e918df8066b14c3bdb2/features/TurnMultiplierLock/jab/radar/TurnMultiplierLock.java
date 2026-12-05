@@ -1,0 +1,1 @@
+// Refactored radar and locks functionality for turn management

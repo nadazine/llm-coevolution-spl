@@ -1,0 +1,16 @@
+2025-04-14 19:25:02 - INFO - Application started.
+2025-04-14 19:25:09 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:25:09 - INFO - Response received from LLM.
+2025-04-14 19:25:09 - INFO - Response parsed
+2025-04-14 19:25:09 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_10/result.csv
+2025-04-14 19:25:09 - INFO - Successful validation
+2025-04-14 19:25:09 - INFO - Removed: results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_10/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/KeyboardMovement/jab/movement/KeyboardMovement.java
+2025-04-14 19:25:09 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_10/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/NoMovement/jab/movement/SQLeclecticMovement.java
+2025-04-14 19:25:09 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_10/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/Gun/jab/gun/GunCeaseFire.java
+2025-04-14 19:25:09 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_10/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/WeakestSelectEnemy/jab/selectEnemy/WeakestSelectEnemy.java
+2025-04-14 19:25:09 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_10/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/WeakestSelectEnemy/jab/selectEnemy/Selector.java
+2025-04-14 19:25:09 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_10/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/StrongestSelectEnemy/jab/selectEnemy/StrongestSelectEnemy.java
+2025-04-14 19:25:09 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_10/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/LinearTargeting/jab/targeting/LinearTargeting.java
+2025-04-14 19:25:09 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_10/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/HeadOnTargeting/jab/targeting/HeadOnTargeting.java
+2025-04-14 19:25:09 - INFO - Total token count: 2866
+2025-04-14 19:25:09 - INFO - Total prompts sent: 1

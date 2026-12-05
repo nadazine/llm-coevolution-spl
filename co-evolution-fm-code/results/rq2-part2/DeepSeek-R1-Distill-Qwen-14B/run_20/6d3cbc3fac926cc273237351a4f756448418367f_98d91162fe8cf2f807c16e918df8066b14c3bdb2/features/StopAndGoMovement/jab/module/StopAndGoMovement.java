@@ -1,0 +1,1 @@
+package jab.module; public class StopAndGoMovement extends Movement { public StopAndGoMovement(Module bot) { super(bot); } public void move() { if (bot.time % 5 > 2) { bot.dx = 1; bot.dy = 1; } else { bot.dx = 0; bot.dy = 0; } } }

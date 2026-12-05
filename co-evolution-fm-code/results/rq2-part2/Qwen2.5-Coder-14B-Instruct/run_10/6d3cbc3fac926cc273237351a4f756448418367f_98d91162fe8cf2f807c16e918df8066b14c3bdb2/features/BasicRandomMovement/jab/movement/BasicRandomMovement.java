@@ -1,0 +1,1 @@
+package jab.movement; import jab.ModuleBot; public class BasicRandomMovement extends Movement { public BasicRandomMovement(ModuleBot bot) { super(bot); } }

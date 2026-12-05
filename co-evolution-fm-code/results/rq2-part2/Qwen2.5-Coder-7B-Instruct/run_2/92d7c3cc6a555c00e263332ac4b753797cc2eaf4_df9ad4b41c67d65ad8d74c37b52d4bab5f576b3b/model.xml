@@ -1,0 +1,13 @@
+<alt abstract="true" mandatory="true" name="Targeting">
+    <feature name="LinearTargeting"/>
+    <feature name="AreaTargeting"/>
+    <feature name="ChaseBullet"/>
+    <feature name="PowerAccordingToEnergyGun"/>
+    <feature name="MinimumRiskMovement"/>
+    <feature name="CeaseFireGun"/>
+    <feature name="PowerAccordingToEnemyEnergyGun"/>
+    <feature name="MaximumPowerGun"/>
+    <feature name="MinimumPowerGun"/>
+    <feature name="AnotherTargetingFeature"/>
+    <feature name="GuessFactorTargeting"/>
+</alt>

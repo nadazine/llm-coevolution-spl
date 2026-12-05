@@ -1,0 +1,1 @@
+package jab.movement; import jab.ModuleBot; public class CornerMovement extends Movement { public CornerMovement(ModuleBot bot) { super(bot); } }

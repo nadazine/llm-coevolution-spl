@@ -1,0 +1,1 @@
+public class WallsMovementWithWallSmoothing extends Movement {

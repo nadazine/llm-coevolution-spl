@@ -1,0 +1,1 @@
+package jab; import jab.movement.StopAndGoMovement; public class ModuleBot extends Module { Movement movement = new StopAndGoMovement(this); }

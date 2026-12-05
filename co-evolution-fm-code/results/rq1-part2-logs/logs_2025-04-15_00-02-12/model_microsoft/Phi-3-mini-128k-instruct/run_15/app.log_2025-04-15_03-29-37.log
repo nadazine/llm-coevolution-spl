@@ -1,0 +1,399 @@
+2025-04-15 03:29:38 - INFO - Application started.
+2025-04-15 03:29:49 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:29:49 - INFO - Response received from LLM.
+2025-04-15 03:29:49 - INFO - Response parsed
+2025-04-15 03:29:49 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_15/result.csv
+2025-04-15 03:29:49 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="PredictiveTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="AreaTargeting"/>
+        <!-- Other Targeting Features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <!-- Movement group features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <!-- Enemy selection features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+        <!-- Other Gun Features -->
+      </alt>
+    </and>
+    <and mandatory="true" name="EnemyMovement">
+      <feature name="DistancingMovement"/>
+      <feature name="KeyboardMovement"/>
+    </and>
+    <constraints/>
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+    <comments/>
+    <featureOrder userDefined="false"/>
+</featureModel>
+
+2025-04-15 03:29:49 - INFO - Validation failed: Malformed XML detected in 'result' at line 31, column 2:
+<<<PROBLEM HERE>>/featureModel>
+Original error: mismatched tag: line 31, column 2
+2025-04-15 03:30:06 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:30:06 - INFO - Response received from LLM.
+2025-04-15 03:30:06 - INFO - Response parsed
+2025-04-15 03:30:06 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_15/result.csv
+2025-04-15 03:30:06 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="PredictiveTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="AreaTargeting"/>
+        <!-- Other Targeting Features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <!-- Movement group features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <!-- Enemy selection features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+        <!-- Other Gun Features -->
+      </alt>
+    </and>
+    <and mandatory="true" name="EnemyMovement">
+      <feature name="DistancingMovement"/>
+      <feature name="KeyboardMovement"/>
+    </and>
+    <constraints/>
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+    <comments/>
+    <featureOrder userDefined="false"/>
+</featureModel>
+
+2025-04-15 03:30:06 - INFO - Validation failed: Malformed XML detected in 'result' at line 31, column 2:
+<<<PROBLEM HERE>>/featureModel>
+Original error: mismatched tag: line 31, column 2
+2025-04-15 03:30:20 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:30:20 - INFO - Response received from LLM.
+2025-04-15 03:30:20 - INFO - Response parsed
+2025-04-15 03:30:20 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_15/result.csv
+2025-04-15 03:30:20 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="PredictiveTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="AreaTargeting"/>
+        <!-- Other Targeting Features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <!-- Movement group features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <!-- Enemy selection features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+        <!-- Other Gun Features -->
+      </alt>
+    </and>
+    <and mandatory="true" name="EnemyMovement">
+      <feature name="DistancingMovement"/>
+      <feature name="KeyboardMovement"/>
+    </and>
+    <constraints/>
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+    <comments/>
+    <featureOrder userDefined="false"/>
+</featureModel>
+
+2025-04-15 03:30:20 - INFO - Validation failed: Malformed XML detected in 'result' at line 31, column 2:
+<<<PROBLEM HERE>>/featureModel>
+Original error: mismatched tag: line 31, column 2
+2025-04-15 03:30:35 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:30:35 - INFO - Response received from LLM.
+2025-04-15 03:30:35 - INFO - Response parsed
+2025-04-15 03:30:35 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_15/result.csv
+2025-04-15 03:30:35 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="PredictiveTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="AreaTargeting"/>
+        <!-- Other Targeting Features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <!-- Movement group features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <!-- Enemy selection features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+        <!-- Other Gun Features -->
+      </alt>
+    </and>
+    <and mandatory="true" name="EnemyMovement">
+      <feature name="DistancingMovement"/>
+      <feature name="KeyboardMovement"/>
+    </and>
+    <constraints/>
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+    <comments/>
+    <featureOrder userDefined="false"/>
+</featureModel>
+
+2025-04-15 03:30:35 - INFO - Validation failed: Malformed XML detected in 'result' at line 31, column 2:
+<<<PROBLEM HERE>>/featureModel>
+Original error: mismatched tag: line 31, column 2
+2025-04-15 03:30:49 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:30:49 - INFO - Response received from LLM.
+2025-04-15 03:30:49 - INFO - Response parsed
+2025-04-15 03:30:49 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_15/result.csv
+2025-04-15 03:30:49 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="PredictiveTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="AreaTargeting"/>
+        <!-- Other Targeting Features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <!-- Movement group features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <!-- Enemy selection features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+        <!-- Other Gun Features -->
+      </alt>
+    </and>
+    <and mandatory="true" name="EnemyMovement">
+      <feature name="DistancingMovement"/>
+      <feature name="KeyboardMovement"/>
+    </and>
+    <constraints/>
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+    <comments/>
+    <featureOrder userDefined="false"/>
+</featureModel>
+
+2025-04-15 03:30:49 - INFO - Validation failed: Malformed XML detected in 'result' at line 31, column 2:
+<<<PROBLEM HERE>>/featureModel>
+Original error: mismatched tag: line 31, column 2
+2025-04-15 03:31:03 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:31:03 - INFO - Response received from LLM.
+2025-04-15 03:31:03 - INFO - Response parsed
+2025-04-15 03:31:03 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_15/result.csv
+2025-04-15 03:31:03 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="PredictiveTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="AreaTargeting"/>
+        <!-- Other Targeting Features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <!-- Movement group features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <!-- Enemy selection features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+        <!-- Other Gun Features -->
+      </alt>
+    </and>
+    <and mandatory="true" name="EnemyMovement">
+      <feature name="DistancingMovement"/>
+      <feature name="KeyboardMovement"/>
+    </and>
+    <constraints/>
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+    <comments/>
+    <featureOrder userDefined="false"/>
+</featureModel>
+
+2025-04-15 03:31:03 - INFO - Validation failed: Malformed XML detected in 'result' at line 31, column 2:
+<<<PROBLEM HERE>>/featureModel>
+Original error: mismatched tag: line 31, column 2
+2025-04-15 03:31:19 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:31:19 - INFO - Response received from LLM.
+2025-04-15 03:31:19 - INFO - Response parsed
+2025-04-15 03:31:19 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_15/result.csv
+2025-04-15 03:31:19 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="PredictiveTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="AreaTargeting"/>
+        <!-- Other Targeting Features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <!-- Movement group features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <!-- Enemy selection features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+        <!-- Other Gun Features -->
+      </alt>
+    </and>
+    <and mandatory="true" name="EnemyMovement">
+      <feature name="DistancingMovement"/>
+      <feature name="KeyboardMovement"/>
+    </and>
+    <constraints/>
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+    <comments/>
+    <featureOrder userDefined="false"/>
+</featureModel>
+
+2025-04-15 03:31:19 - INFO - Validation failed: Malformed XML detected in 'result' at line 31, column 2:
+<<<PROBLEM HERE>>/featureModel>
+Original error: mismatched tag: line 31, column 2
+2025-04-15 03:36:19 - INFO - Retrying request to /chat/completions in 0.397914 seconds
+2025-04-15 03:36:35 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:36:35 - INFO - Response received from LLM.
+2025-04-15 03:36:35 - INFO - Response parsed
+2025-04-15 03:36:35 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_15/result.csv
+2025-04-15 03:36:35 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="PredictiveTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="AreaTargeting"/>
+        <!-- Other Targeting Features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <!-- Movement group features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <!-- Enemy selection features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+        <!-- Other Gun Features -->
+      </alt>
+    </and>
+    <and mandatory="true" name="EnemyMovement">
+      <feature name="DistancingMovement"/>
+      <feature name="KeyboardMovement"/>
+    </and>
+    <constraints/>
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+    <comments/>
+    <featureOrder userDefined="false"/>
+</featureModel>
+
+2025-04-15 03:36:35 - INFO - Validation failed: Malformed XML detected in 'result' at line 31, column 2:
+<<<PROBLEM HERE>>/featureModel>
+Original error: mismatched tag: line 31, column 2
+2025-04-15 03:36:48 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:36:48 - INFO - Response received from LLM.
+2025-04-15 03:36:48 - INFO - Response parsed
+2025-04-15 03:36:48 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_15/result.csv
+2025-04-15 03:36:48 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="PredictiveTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="AreaTargeting"/>
+        <!-- Other Targeting Features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <!-- Movement group features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <!-- Enemy selection features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+        <!-- Other Gun Features -->
+      </alt>
+    </and>
+    <and mandatory="true" name="EnemyMovement">
+      <feature name="DistancingMovement"/>
+      <feature name="KeyboardMovement"/>
+    </and>
+    <constraints/>
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+    <comments/>
+    <featureOrder userDefined="false"/>
+</featureModel>
+
+2025-04-15 03:36:48 - INFO - Validation failed: Malformed XML detected in 'result' at line 31, column 2:
+<<<PROBLEM HERE>>/featureModel>
+Original error: mismatched tag: line 31, column 2
+2025-04-15 03:37:01 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:37:01 - INFO - Response received from LLM.
+2025-04-15 03:37:01 - INFO - Response parsed
+2025-04-15 03:37:01 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_15/result.csv
+2025-04-15 03:37:01 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="PredictiveTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="AreaTargeting"/>
+        <!-- Other Targeting Features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <!-- Movement group features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <!-- Enemy selection features -->
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+        <!-- Other Gun Features -->
+      </alt>
+    </and>
+    <and mandatory="true" name="EnemyMovement">
+      <feature name="DistancingMovement"/>
+      <feature name="KeyboardMovement"/>
+    </and>
+    <constraints/>
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+    <comments/>
+    <featureOrder userDefined="false"/>
+</featureModel>
+
+2025-04-15 03:37:01 - INFO - Validation failed: Malformed XML detected in 'result' at line 31, column 2:
+<<<PROBLEM HERE>>/featureModel>
+Original error: mismatched tag: line 31, column 2
+2025-04-15 03:37:14 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:37:14 - INFO - Response received from LLM.
+2025-04-15 03:37:14 - INFO - Response parsed
+2025-04-15 03:37:14 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_15/result.csv
+2025-04-15 03:37:14 - INFO - Total token count after all retries: 143775
+2025-04-15 03:37:14 - INFO - Total prompts sent: 11
+2025-04-15 03:37:14 - INFO - XML file saved: results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_15/result_98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4.xml

@@ -1,0 +1,27 @@
+2025-04-15 09:20:50 - INFO - Application started.
+2025-04-15 09:21:11 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 09:21:11 - INFO - Response received from LLM.
+2025-04-15 09:21:11 - INFO - Response parsed
+2025-04-15 09:21:11 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_17/result.csv
+2025-04-15 09:21:11 - INFO - Validation failed: Issues found in code generation output:
+File ' - {  .' in 'new_classes' has empty content.
+File ' of.   and possible .    - {. {-{ {  {: ... - - and. { { - | in now - ' in 'new_classes' has empty content.
+File '0. and { {- -. - - - . { on. {. - {. and.2. . What. ' in 'modified_classes' has empty content.
+2025-04-15 09:26:11 - INFO - Retrying request to /chat/completions in 0.481772 seconds
+2025-04-15 09:26:16 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 09:26:16 - INFO - Response received from LLM.
+2025-04-15 09:26:16 - INFO - Response parsed
+2025-04-15 09:26:16 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_17/result.csv
+2025-04-15 09:26:16 - INFO - Successful validation
+2025-04-15 09:26:16 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_17/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/Movement/jab/BasicWallsMovement.java
+2025-04-15 09:26:16 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_17/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/Movement/jab/WallsMovementWithWallSmoothing.java
+2025-04-15 09:26:16 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_17/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/Movement/jab/BasicRandomMovement.java
+2025-04-15 09:26:16 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_17/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/Movement/jab/TimeBasedRandomMovement.java
+2025-04-15 09:26:16 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_17/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/Movement/jab/RandomAreaMovement.java
+2025-04-15 09:26:16 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_17/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/Movement/jab/HeadOnRammingMovement.java
+2025-04-15 09:26:16 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_17/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/Movement/jab/LinearRammingMovement.java
+2025-04-15 09:26:16 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_17/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/Movement/jab/CircularRammingMovement.java
+2025-04-15 09:26:16 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_17/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/Movement/jab/OscillatorMovement.java
+2025-04-15 09:26:16 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_17/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/Movement/jab/ClosestSelectEnemy/jab/ClosestSelectEnemy.java
+2025-04-15 09:26:16 - INFO - Total token count: 12027
+2025-04-15 09:26:16 - INFO - Total prompts sent: 2

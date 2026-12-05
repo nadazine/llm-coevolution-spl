@@ -1,0 +1,1 @@
+package jab.targeting;\n\npublic class CircularTargeting {\n    // Circular targeting behavior class\n}

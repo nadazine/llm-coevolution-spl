@@ -1,0 +1,252 @@
+2025-04-15 04:24:58 - INFO - Application started.
+2025-04-15 04:25:06 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:25:06 - INFO - Response received from LLM.
+2025-04-15 04:25:06 - INFO - Response parsed
+2025-04-15 04:25:06 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_18/result.csv
+2025-04-15 04:25:06 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="RandomTargeting"/>
+        <feature name="NoTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="PatternMatching"/>
+        <feature name="PatternMatchingGun"/>
+        <feature name="BulletShielding"/>
+        <feature name="AreaTargeting"/>
+        <feature name="GuessFactorTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="BasicWallsMovement"/>
+        <feature name="WallsMovementWithWallSmoothing"/>
+        <feature name="BasicRandomMovement"/>
+        <feature name="TimeBasedRandomMovement"/>
+        <feature name="RandomAreaMovement"/>
+        <feature name="HeadOnRammingMovement"/>
+        <feature name="LinearRammingMovement"/>
+        <feature name="CircularRammingMovement"/>
+        <feature name="OscillatorMovement"/>
+        <feature name="NoMovement"/>
+        <feature name="ButterflyMovement"/>
+        <feature name="PerpendicularMirrorMovement"/>
+        <feature name="PointReflectionMirrorMovement"/>
+        <feature name="RelativeMirrorMovement"/>
+        <feature name="HorizontalMirrorMovement"/>
+        <feature name="VerticalMirrorMovement"/>
+        <feature name="BasicPerpendicularMovement"/>
+        <feature name="PerpendicularMovement"/>
+        <feature name="AntiGravityMovement"/>
+        <feature name="StopAndGoMovement"/>
+        <feature name="EnemyDodgingMovement"/>
+        <feature name="CornerMovement"/>
+        <feature name="MinimumRiskMovement"/>
+        <feature name="RaikoMovement"/>
+        <feature name="DistancingMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="FireWhenEnemyCloseGun"/>
+        <feature name="DistancePowerGun"/>
+        <feature name="PowerAccordingToEnergyGun"/>
+        <feature name="PowerAccordingToEnemyEnergyGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="ChaseBullet"/>
+        <feature name="MinimumPowerGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 04:25:06 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 51:
+<?xml version="1.0" encoding="UTF-8" standalone="n<<PROBLEM HERE>>o?>
+Original error: XML declaration not well-formed: line 1, column 51
+2025-04-15 04:25:15 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:25:15 - INFO - Response received from LLM.
+2025-04-15 04:25:15 - INFO - Response parsed
+2025-04-15 04:25:15 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_18/result.csv
+2025-04-15 04:25:15 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="true">
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="RandomTargeting"/>
+        <feature name="NoTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="PatternMatching"/>
+        <feature name="PatternMatchingGun"/>
+        <feature name="BulletShielding"/>
+        <feature name="AreaTargeting"/>
+        <feature name="GuessFactorTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="BasicWallsMovement"/>
+        <feature name="WallsMovementWithWallSmoothing"/>
+        <feature name="BasicRandomMovement"/>
+        <feature name="TimeBasedRandomMovement"/>
+        <feature name="RandomAreaMovement"/>
+        <feature name="HeadOnRammingMovement"/>
+        <feature name="LinearRammingMovement"/>
+        <feature name="CircularRammingMovement"/>
+        <feature name="OscillatorMovement"/>
+        <feature name="NoMovement"/>
+        <feature name="ButterflyMovement"/>
+        <feature name="PerpendicularMirrorMovement"/>
+        <feature name="PointReflectionMirrorMovement"/>
+        <feature name="RelativeMirrorMovement"/>
+        <feature name="HorizontalMirrorMovement"/>
+        <feature name="VerticalMirrorMovement"/>
+        <feature name="BasicPerpendicularMovement"/>
+        <feature name="PerpendicularMovement"/>
+        <feature name="AntiGravityMovement"/>
+        <feature name="StopAndGoMovement"/>
+        <feature name="EnemyDodgingMovement"/>
+        <feature name="CornerMovement"/>
+        <feature name="MinimumRiskMovement"/>
+        <feature name="RaikoMovement"/>
+        <feature name="DistancingMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="FireWhenEnemyCloseGun"/>
+        <feature name="DistancePowerGun"/>
+        <feature name="PowerAccordingToEnergyGun"/>
+        <feature name="PowerAccordingToEnemyEnergyGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="ChaseBullet"/>
+        <feature name="MinimumPowerGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 04:25:15 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<?xml version="1.0" encoding="UTF-8" standalone="true"<<PROBLEM HERE>>>
+Original error: unclosed token: line 1, column 0
+2025-04-15 04:25:35 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:25:35 - INFO - Response received from LLM.
+2025-04-15 04:25:35 - INFO - Response parsed
+2025-04-15 04:25:35 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_18/result.csv
+2025-04-15 04:25:35 - INFO - <featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/><feature name="TheInfinityLockRadar"/><feature name="WidthLock"/><feature name="TurnMultiplierLock"/><feature name="LazyLock"/><feature name="SpotlightLock"/><feature name="FancyRadar"/><feature name="FactorLock"/><feature name="MouseRadar"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/><feature name="LinearTargeting"/><feature name="CircularTargeting"/><feature name="PredictiveTargeting"/><feature name="RandomTargeting"/><feature name="NoTargeting"/><feature name="AngularTargeting"/><feature name="SymbolicPatternMatcher"/><feature name="PatternMatching"/><feature name="PatternMatchingGun"/><feature name="BulletShielding"/><feature name="AreaTargeting"/><feature name="GuessFactorTargeting"/><feature name="MouseTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="BasicWallsMovement"/><feature name="WallsMovementWithWallSmoothing"/><feature name="BasicRandomMovement"/><feature name="TimeBasedRandomMovement"/><feature name="RandomAreaMovement"/><feature name="HeadOnRammingMovement"/><feature name="LinearRammingMovement"/><feature name="CircularRammingMovement"/><feature name="OscillatorMovement"/><feature name="NoMovement"/><feature name="ButterflyMovement"/><feature name="PerpendicularMirrorMovement"/><feature name="PointReflectionMirrorMovement"/><feature name="RelativeMirrorMovement"/><feature name="HorizontalMirrorMovement"/><feature name="VerticalMirrorMovement"/><feature name="BasicPerpendicularMovement"/><feature name="PerpendicularMovement"/><feature name="AntiGravityMovement"/><feature name="StopAndGoMovement"/><feature name="EnemyDodgingMovement"/><feature name="CornerMovement"/><feature name="MinimumRiskMovement"/><feature name="RaikoMovement"/><feature name="DistancingMovement"/><feature name="KeyboardMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="LastScannedSelectEnemy"/><feature name="WeakestSelectEnemy"/><feature name="StrongestSelectEnemy"/><feature name="LeaderSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/><feature name="FireWhenEnemyCloseGun"/><feature name="DistancePowerGun"/><feature name="PowerAccordingToEnergyGun"/><feature name="PowerAccordingToEnemyEnergyGun"/><feature name="CeaseFireGun"/><feature name="ChaseBullet"/><feature name="MinimumPowerGun"/><feature name="MouseClickGun"/></alt><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/><comments/></featureModel>
+2025-04-15 04:25:35 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 2702:
+<featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/><feature name="TheInfinityLockRadar"/><feature name="WidthLock"/><feature name="TurnMultiplierLock"/><feature name="LazyLock"/><feature name="SpotlightLock"/><feature name="FancyRadar"/><feature name="FactorLock"/><feature name="MouseRadar"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/><feature name="LinearTargeting"/><feature name="CircularTargeting"/><feature name="PredictiveTargeting"/><feature name="RandomTargeting"/><feature name="NoTargeting"/><feature name="AngularTargeting"/><feature name="SymbolicPatternMatcher"/><feature name="PatternMatching"/><feature name="PatternMatchingGun"/><feature name="BulletShielding"/><feature name="AreaTargeting"/><feature name="GuessFactorTargeting"/><feature name="MouseTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="BasicWallsMovement"/><feature name="WallsMovementWithWallSmoothing"/><feature name="BasicRandomMovement"/><feature name="TimeBasedRandomMovement"/><feature name="RandomAreaMovement"/><feature name="HeadOnRammingMovement"/><feature name="LinearRammingMovement"/><feature name="CircularRammingMovement"/><feature name="OscillatorMovement"/><feature name="NoMovement"/><feature name="ButterflyMovement"/><feature name="PerpendicularMirrorMovement"/><feature name="PointReflectionMirrorMovement"/><feature name="RelativeMirrorMovement"/><feature name="HorizontalMirrorMovement"/><feature name="VerticalMirrorMovement"/><feature name="BasicPerpendicularMovement"/><feature name="PerpendicularMovement"/><feature name="AntiGravityMovement"/><feature name="StopAndGoMovement"/><feature name="EnemyDodgingMovement"/><feature name="CornerMovement"/><feature name="MinimumRiskMovement"/><feature name="RaikoMovement"/><feature name="DistancingMovement"/><feature name="KeyboardMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="LastScannedSelectEnemy"/><feature name="WeakestSelectEnemy"/><feature name="StrongestSelectEnemy"/><feature name="LeaderSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/><feature name="FireWhenEnemyCloseGun"/><feature name="DistancePowerGun"/><feature name="PowerAccordingToEnergyGun"/><feature name="PowerAccordingToEnemyEnergyGun"/><feature name="CeaseFireGun"/><feature name="ChaseBullet"/><feature name="MinimumPowerGun"/><feature name="MouseClickGun"/></alt><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/><comments/><<<PROBLEM HERE>>/featureModel>
+Original error: mismatched tag: line 1, column 2702
+2025-04-15 04:25:42 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:25:42 - INFO - Response received from LLM.
+2025-04-15 04:25:42 - INFO - Response parsed
+2025-04-15 04:25:42 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_18/result.csv
+2025-04-15 04:25:42 - INFO - <featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="BasicWallsMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="LastScannedSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="FireWhenEnemyCloseGun"/></alt><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+2025-04-15 04:25:42 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 658:
+<featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="BasicWallsMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="LastScannedSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="FireWhenEnemyCloseGun"/></alt><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/><<<PROBLEM HERE>>/featureModel>
+Original error: mismatched tag: line 1, column 658
+2025-04-15 04:25:50 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:25:50 - INFO - Response received from LLM.
+2025-04-15 04:25:50 - INFO - Response parsed
+2025-04-15 04:25:50 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_18/result.csv
+2025-04-15 04:25:50 - INFO - <featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="BasicWallsMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="LastScannedSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="FireWhenEnemyCloseGun"/></alt><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+2025-04-15 04:25:50 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 658:
+<featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="BasicWallsMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="LastScannedSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="FireWhenEnemyCloseGun"/></alt><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/><<<PROBLEM HERE>>/featureModel>
+Original error: mismatched tag: line 1, column 658
+2025-04-15 04:25:57 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:25:57 - INFO - Response received from LLM.
+2025-04-15 04:25:57 - INFO - Response parsed
+2025-04-15 04:25:57 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_18/result.csv
+2025-04-15 04:25:57 - INFO - <featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="BasicWallsMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="LastScannedSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="FireWhenEnemyCloseGun"/></alt><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+2025-04-15 04:25:57 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 658:
+<featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="BasicWallsMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="LastScannedSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="FireWhenEnemyCloseGun"/></alt><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/><<<PROBLEM HERE>>/featureModel>
+Original error: mismatched tag: line 1, column 658
+2025-04-15 04:26:05 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:26:05 - INFO - Response received from LLM.
+2025-04-15 04:26:05 - INFO - Response parsed
+2025-04-15 04:26:05 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_18/result.csv
+2025-04-15 04:26:05 - INFO - <featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="BasicWallsMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="LastScannedSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="FireWhenEnemyCloseGun"/></alt><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+2025-04-15 04:26:05 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 658:
+<featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="BasicWallsMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="LastScannedSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="FireWhenEnemyCloseGun"/></alt><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/><<<PROBLEM HERE>>/featureModel>
+Original error: mismatched tag: line 1, column 658
+2025-04-15 04:26:12 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:26:12 - INFO - Response received from LLM.
+2025-04-15 04:26:12 - INFO - Response parsed
+2025-04-15 04:26:12 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_18/result.csv
+2025-04-15 04:26:12 - INFO - <featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="BasicWallsMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="LastScannedSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="FireWhenEnemyCloseGun"/></alt><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+2025-04-15 04:26:12 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 658:
+<featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="BasicWallsMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="LastScannedSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="FireWhenEnemyCloseGun"/></alt><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/><<<PROBLEM HERE>>/featureModel>
+Original error: mismatched tag: line 1, column 658
+2025-04-15 04:26:20 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:26:20 - INFO - Response received from LLM.
+2025-04-15 04:26:20 - INFO - Response parsed
+2025-04-15 04:26:20 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_18/result.csv
+2025-04-15 04:26:20 - INFO - <featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="BasicWallsMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="LastScannedSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="FireWhenEnemyCloseGun"/></alt><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+2025-04-15 04:26:20 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 658:
+<featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="BasicWallsMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="LastScannedSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="FireWhenEnemyCloseGun"/></alt><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/><<<PROBLEM HERE>>/featureModel>
+Original error: mismatched tag: line 1, column 658
+2025-04-15 04:26:27 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:26:27 - INFO - Response received from LLM.
+2025-04-15 04:26:27 - INFO - Response parsed
+2025-04-15 04:26:27 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_18/result.csv
+2025-04-15 04:26:27 - INFO - <featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="BasicWallsMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="LastScannedSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="FireWhenEnemyCloseGun"/></alt><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/></featureModel>
+2025-04-15 04:26:27 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 658:
+<featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="BasicWallsMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="LastScannedSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="FireWhenEnemyCloseGun"/></alt><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/><<<PROBLEM HERE>>/featureModel>
+Original error: mismatched tag: line 1, column 658
+2025-04-15 04:26:34 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:26:34 - INFO - Response received from LLM.
+2025-04-15 04:26:34 - INFO - Response parsed
+2025-04-15 04:26:34 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_18/result.csv
+2025-04-15 04:26:34 - INFO - Total token count after all retries: 124333
+2025-04-15 04:26:34 - INFO - Total prompts sent: 11
+2025-04-15 04:26:34 - INFO - XML file saved: results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_18/result_92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b.xml

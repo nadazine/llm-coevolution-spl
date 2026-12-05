@@ -1,0 +1,19 @@
+2025-04-14 14:11:19 - INFO - Application started.
+2025-04-14 14:11:26 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 14:11:26 - INFO - Response received from LLM.
+2025-04-14 14:11:26 - INFO - Response parsed
+2025-04-14 14:11:26 - INFO - Saved file to results/results_2025-04-14_13-48-53/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_15/result.csv
+2025-04-14 14:11:26 - INFO - Validation failed: Issues found in code generation output:
+File 'features/ClosestSelectEnemy/jab/ModuleBot.java' in 'modified_classes' has empty content.
+2025-04-14 14:11:33 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 14:11:33 - INFO - Response received from LLM.
+2025-04-14 14:11:33 - INFO - Response parsed
+2025-04-14 14:11:33 - INFO - Saved file to results/results_2025-04-14_13-48-53/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_15/result.csv
+2025-04-14 14:11:33 - INFO - Successful validation
+2025-04-14 14:11:33 - INFO - Removed: results/results_2025-04-14_13-48-53/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_15/4d16aa06303f7d062d6aa4de8ba11e292ba78688_28436cbb52b555edde365374abaf59f40db6ab74/features/ClosestSelectEnemy/jab/ModuleBot.java
+2025-04-14 14:11:33 - INFO - Removed: results/results_2025-04-14_13-48-53/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_15/4d16aa06303f7d062d6aa4de8ba11e292ba78688_28436cbb52b555edde365374abaf59f40db6ab74/features/ClosestSelectEnemy/jab/selectEnemy/ClosestSelectEnemy.java
+2025-04-14 14:11:33 - INFO - Written (new_classe): results/results_2025-04-14_13-48-53/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_15/4d16aa06303f7d062d6aa4de8ba11e292ba78688_28436cbb52b555edde365374abaf59f40db6ab74/features/LastScannedSelectEnemy/jab/selectEnemy/LastScannedSelectEnemy.java
+2025-04-14 14:11:33 - INFO - Written (new_classe): results/results_2025-04-14_13-48-53/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_15/4d16aa06303f7d062d6aa4de8ba11e292ba78688_28436cbb52b555edde365374abaf59f40db6ab74/features/LeaderSelectEnemy/jab/selectEnemy/LeaderSelectEnemy.java
+2025-04-14 14:11:33 - INFO - Written (modified_classe): results/results_2025-04-14_13-48-53/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_15/4d16aa06303f7d062d6aa4de8ba11e292ba78688_28436cbb52b555edde365374abaf59f40db6ab74/features/ModuleBot/jab/ModuleBot.java
+2025-04-14 14:11:33 - INFO - Total token count: 4968
+2025-04-14 14:11:33 - INFO - Total prompts sent: 2

@@ -1,0 +1,20 @@
+2025-04-15 02:36:57 - INFO - Application started.
+2025-04-15 02:37:00 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 02:37:00 - INFO - Response received from LLM.
+2025-04-15 02:37:00 - INFO - Response parsed
+2025-04-15 02:37:00 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_5/result.csv
+2025-04-15 02:37:00 - INFO - Validation failed: Issues found in code generation output:
+File 'features/ClosestSelectEnemy/jab/movement/NoMovement.java' in 'new_classes' has empty content.
+File 'features/ClosestSelectEnemy/jab/module/BotInfo.java' in 'modified_classes' has empty content.
+2025-04-15 02:37:06 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 02:37:06 - INFO - Response received from LLM.
+2025-04-15 02:37:06 - INFO - Response parsed
+2025-04-15 02:37:06 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_5/result.csv
+2025-04-15 02:37:07 - INFO - Successful validation
+2025-04-15 02:37:07 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_5/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/ClosestSelectEnemy/jab/movement/NoMovement.java
+2025-04-15 02:37:07 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_5/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/MaximumPowerGun/jab/gun/CeaseFireGun.java
+2025-04-15 02:37:07 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_5/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/ClosestSelectEnemy/jab/movement/QuietMovement.java
+2025-04-15 02:37:07 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_5/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/Module/jab/ModuleBot.java
+2025-04-15 02:37:07 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_5/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/ClosestSelectEnemy/jab/module/BotInfo.java
+2025-04-15 02:37:07 - INFO - Total token count: 6468
+2025-04-15 02:37:07 - INFO - Total prompts sent: 2

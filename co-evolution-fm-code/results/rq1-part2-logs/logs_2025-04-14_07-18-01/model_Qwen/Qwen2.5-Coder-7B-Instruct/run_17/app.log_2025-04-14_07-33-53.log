@@ -1,0 +1,10 @@
+2025-04-14 07:33:53 - INFO - Application started.
+2025-04-14 07:33:55 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 07:33:55 - INFO - Response received from LLM.
+2025-04-14 07:33:55 - INFO - Response parsed
+2025-04-14 07:33:55 - INFO - Saved file to results/results_2025-04-14_07-18-01/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_17/result.csv
+2025-04-14 07:33:55 - INFO - <featureModel xmlns:is="http://www.example.com/is"><properties /></featureModel>
+2025-04-14 07:33:55 - INFO - Successful validation
+2025-04-14 07:33:55 - INFO - Total token count: 6537
+2025-04-14 07:33:55 - INFO - Total prompts sent: 1
+2025-04-14 07:33:55 - INFO - XML file saved: results/results_2025-04-14_07-18-01/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_17/result_98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4.xml

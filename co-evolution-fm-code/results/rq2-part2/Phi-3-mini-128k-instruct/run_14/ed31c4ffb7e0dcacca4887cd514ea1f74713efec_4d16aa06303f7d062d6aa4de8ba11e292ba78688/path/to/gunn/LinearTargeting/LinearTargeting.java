@@ -1,0 +1,1 @@
+Extend the LinearTargeting class to accommodate FancyRadar features. Enhance precision by adding smoother turning capabilities and integrate the SpotlightLock to provide clearer visual cues in crucial moments. The FactorLock feature can modify targeting intensity.

@@ -1,0 +1,13 @@
+2025-04-15 02:57:01 - INFO - Application started.
+2025-04-15 03:02:01 - INFO - Retrying request to /chat/completions in 0.474049 seconds
+2025-04-15 03:07:02 - INFO - Retrying request to /chat/completions in 0.870516 seconds
+2025-04-15 03:07:05 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:07:05 - INFO - Response received from LLM.
+2025-04-15 03:07:05 - INFO - Response parsed
+2025-04-15 03:07:05 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_6/result.csv
+2025-04-15 03:07:05 - INFO - Successful validation
+2025-04-15 03:07:05 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_6/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/new_project_path/BasicRandomMovement.java
+2025-04-15 03:07:05 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_6/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/new_project_path/TimeBasedRandomMovement.java
+2025-04-15 03:07:05 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_6/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/new_project_path/jab/WallsMovementWithWallSmoothing.java
+2025-04-15 03:07:05 - INFO - Total token count: 3016
+2025-04-15 03:07:05 - INFO - Total prompts sent: 1

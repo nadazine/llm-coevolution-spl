@@ -1,0 +1,1 @@
+package jab.movement; import java.util.Random; public abstract class Stopped extends AntiGravityMovement { protected boolean stopped; public Stopped(Module bot) { super(bot); stopped = false; } public void update() { if (stopped) return; super.update(); } public abstract void stop(); }

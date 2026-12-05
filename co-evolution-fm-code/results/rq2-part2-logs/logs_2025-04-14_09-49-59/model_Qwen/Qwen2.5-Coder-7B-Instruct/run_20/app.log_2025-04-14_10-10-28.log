@@ -1,0 +1,11 @@
+2025-04-14 10:10:29 - INFO - Application started.
+2025-04-14 10:10:33 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 10:10:33 - INFO - Response received from LLM.
+2025-04-14 10:10:33 - INFO - Response parsed
+2025-04-14 10:10:33 - INFO - Saved file to results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_20/result.csv
+2025-04-14 10:10:33 - INFO - Successful validation
+2025-04-14 10:10:33 - INFO - Written (new_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_20/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/NoMovement/jab/movement/NoMovement.java
+2025-04-14 10:10:33 - INFO - Written (modified_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_20/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/ClosestSelectEnemy/jab/selectEnemy/ClosestSelectEnemy.java
+2025-04-14 10:10:33 - INFO - Written (modified_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_20/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/MouseClickGun/jab/gun/MouseClickGun.java
+2025-04-14 10:10:33 - INFO - Total token count: 2404
+2025-04-14 10:10:33 - INFO - Total prompts sent: 1

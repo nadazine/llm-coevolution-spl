@@ -1,0 +1,1 @@
+// This class remains unchanged as it was already available in the feature model.

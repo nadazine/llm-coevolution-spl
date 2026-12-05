@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<featureModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://featureide.cs.ovgu.de/1.0">
+    <!-- Other parts of the model are omitted for brevity -->
+    <group abstract="true" mandatory="true" name="Targeting">
+        <alt mandatory="true">
+            <feature name="RandomTargeting"/>
+            <feature name="NoTargeting"/>
+            <feature name="AngularTargeting"/>
+            <feature name="GuessFactorTargeting"/>
+            <feature name="SymbolicPatternMatcher"/>
+            <feature name="PatternMatching"/>
+            <feature name="PatternMatchingGun"/>
+            <feature name="BulletShielding"/>
+            <feature name="AreaTargeting"/>
+            <feature name="MouseTargeting"/>
+        </alt>
+    </group>
+    <group abstract="true" mandatory="true" name="Movement">
+        <alt mandatory="true">
+            <feature name="CircularRammingMovement"/>
+            <feature name="ChaseBullet"/>
+            <feature name="HeadOnRammingMovement"/>
+            <feature name="LinearRammingMovement"/>
+            <feature name="RandomAreaMovement"/>
+            <feature name="TimeBasedRandomMovement"/>
+            <feature name="BasicRandomMovement"/>
+            <feature name="BasicWallsMovement"/>
+            <feature name="CircularMovement"/>
+            <feature name="ButterflyMovement"/>
+            <feature name="DistanceBasedMovement"/>
+            <feature name="PerpendicularMirrorMovement"/>
+            <feature name="HorizontalMirrorMovement"/>
+            <feature name="VerticalMirrorMovement"/>
+            <feature name="PerpendicularMovement"/>
+            <feature name="AntiGravityMovement"/>
+            <feature name="StopAndGoMovement"/>
+            <feature name="EnemyDodgingMovement"/>
+            <feature name="CornerMovement"/>
+            <feature name="DistancingMovement"/>
+            <feature name="KeyboardMovement"/>
+        </alt>
+    </group>
+    <!-- Other parts of the model are omitted for brevity -->
+</featureModel>

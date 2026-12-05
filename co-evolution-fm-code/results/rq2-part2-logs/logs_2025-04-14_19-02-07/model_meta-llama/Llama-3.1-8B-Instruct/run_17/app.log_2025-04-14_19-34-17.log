@@ -1,0 +1,24 @@
+2025-04-14 19:34:17 - INFO - Application started.
+2025-04-14 19:34:20 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:34:20 - INFO - Response received from LLM.
+2025-04-14 19:34:20 - INFO - Response parsed
+2025-04-14 19:34:20 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_17/result.csv
+2025-04-14 19:34:20 - INFO - Validation failed: Issues found in code generation output:
+File path '/features/GuessFactorTargeting/jab/targeting/GuessFactorTargeting.java' in 'new_classes' is not valid or safe.
+File '/features/PerpendicularPerpendicularMovement/jab/movement/PerpendicularPerpendicularMovement.java"',' in 'new_classes' has empty content.
+File path '/features/MinimumRiskMovement/jab/movement/MinimumRiskMovement.java"' in 'new_classes' is not valid or safe.
+File path '/features/Module/jab/module/BotInfo.java"' in 'modified_classes' is not valid or safe.
+File '/features/MouseTargeting/jab/targeting/MouseTargeting.java"' in 'modified_classes' has empty content.
+File path '/features/BasicPerpendicularMovement/jab/movement/BasicPerpendicularMovement.java"' in 'removed_classes' is not valid or safe.
+File path '/features/RaikoMovement/jab/movement/RaikoMovement.java"' in 'removed_classes' is not valid or safe.
+2025-04-14 19:34:22 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:34:22 - INFO - Response received from LLM.
+2025-04-14 19:34:22 - INFO - Response parsed
+2025-04-14 19:34:22 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_17/result.csv
+2025-04-14 19:34:22 - INFO - Successful validation
+2025-04-14 19:34:22 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_17/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/GuessFactorTargeting/jab/targeting/GuessFactorTargeting.java
+2025-04-14 19:34:22 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_17/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/PerpendicularPerpendicularMovement/jab/movement/PerpendicularPerpendicularMovement.java
+2025-04-14 19:34:22 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_17/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/MinimumRiskMovement/jab/movement/MinimumRiskMovement.java
+2025-04-14 19:34:22 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_17/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/MouseTargeting/jab/targeting/MouseTargeting.java"
+2025-04-14 19:34:22 - INFO - Total token count: 6944
+2025-04-14 19:34:22 - INFO - Total prompts sent: 2

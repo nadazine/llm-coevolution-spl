@@ -1,0 +1,1 @@
+package jab.radar; import jab.module.Radar; public class FancyRadar extends Radar { public FancyRadar() { // Initialize FancyRadar } public void scan() { // Implement FancyRadar scanning logic } }

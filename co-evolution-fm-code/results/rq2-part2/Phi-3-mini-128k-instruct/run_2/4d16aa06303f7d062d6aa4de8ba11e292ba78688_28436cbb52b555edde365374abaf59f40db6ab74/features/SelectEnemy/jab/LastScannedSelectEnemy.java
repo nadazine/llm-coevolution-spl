@@ -1,0 +1,1 @@
+public class LastScannedSelectEnemy extends SelectEnemy {\n    // Class content to be implemented\n}

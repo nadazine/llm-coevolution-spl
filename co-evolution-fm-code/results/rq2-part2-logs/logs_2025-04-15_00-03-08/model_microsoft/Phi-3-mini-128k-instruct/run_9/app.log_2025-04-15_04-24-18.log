@@ -1,0 +1,15 @@
+2025-04-15 04:24:19 - INFO - Application started.
+2025-04-15 04:24:23 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:24:23 - INFO - Response received from LLM.
+2025-04-15 04:24:23 - INFO - Response parsed
+2025-04-15 04:24:23 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/result.csv
+2025-04-15 04:24:23 - INFO - Successful validation
+2025-04-15 04:24:23 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/robocode/modules/jab/modules/MouseRadar.java
+2025-04-15 04:24:23 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/robocode/modules/jab/modules/NoFireGun.java
+2025-04-15 04:24:23 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/robocode/libs/robocode.jar
+2025-04-15 04:24:23 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/HeadOnTargeting/jab/module/HeadOnTargeting.java
+2025-04-15 04:24:23 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/LinearTargeting/jab/module/LinearTargeting.java
+2025-04-15 04:24:23 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/MouseTargeting/jab/module/MouseTargeting.java
+2025-04-15 04:24:23 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/QuietMovement/jab/module/QuietMovement.java
+2025-04-15 04:24:23 - INFO - Total token count: 2893
+2025-04-15 04:24:23 - INFO - Total prompts sent: 1

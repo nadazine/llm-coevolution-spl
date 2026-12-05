@@ -1,0 +1,163 @@
+2025-04-14 07:35:46 - INFO - Application started.
+2025-04-14 07:35:51 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 07:35:51 - INFO - Response received from LLM.
+2025-04-14 07:35:51 - INFO - Response parsed
+2025-04-14 07:35:51 - INFO - Saved file to results/results_2025-04-14_07-18-01/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_20/result.csv
+2025-04-14 07:35:51 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+  <properties>
+    <property name="Module">
+      <abstract_feature feature="Radar"/><br>
+      <abstract_feature feature="Targeting"/><br>
+      <abstract_feature feature="Movement"/><br>
+      <abstract_feature feature="SelectEnemy"/><br>
+      <abstract_feature feature="Gun"/><br>
+    </property>
+    <property name="Radar">
+      <abstract_property feature="LinearTargeting"/><br>
+      <abstract_property feature="ClosestSelectEnemy"/><br>
+      <abstract_property feature="TurnMultiplierLock"/><br>
+      <abstract_property feature="LazyLock"/><br>
+      <abstract_property feature="SpotlightLock"/><br>
+      <abstract_property feature="FactorLock"/><br>
+      <abstract_property feature="TheInfinityLockRadar"/><br>
+      <abstract_property feature="FancyRadar"/><br>
+      <abstract_property feature="WidthLock"/><br>
+    </property>
+  </properties>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="MouseRadar"/>
+        <feature name="LinearTargeting"/>
+        <feature name="ClosestSelectEnemy"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FactorLock"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="FancyRadar"/>
+        <feature name="WidthLock"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="NoMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="ClosestSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+    </and>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-14 07:35:51 - INFO - Validation failed: Malformed XML detected in 'result' at line 10, column 6:
+    <<<PROBLEM HERE>>/property>
+Original error: mismatched tag: line 10, column 6
+2025-04-14 07:35:57 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 07:35:57 - INFO - Response received from LLM.
+2025-04-14 07:35:57 - INFO - Response parsed
+2025-04-14 07:35:57 - INFO - Saved file to results/results_2025-04-14_07-18-01/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_20/result.csv
+2025-04-14 07:35:57 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+  <properties>
+    <property name="Module">
+      <alt mandatory="true" abstract="true">
+        <feature name="Radar" mandatory="true" abstract="true"/>
+        <feature name="Targeting" mandatory="true" abstract="true"/>
+        <feature name="Movement" mandatory="true" abstract="true"/>
+        <feature name="SelectEnemy" mandatory="true" abstract="true"/>
+        <feature name="Gun" mandatory="true" abstract="true"/>
+      </alt>
+    </property>
+    <property name="Radar">
+      <feature name="LinearTargeting"/>
+      <feature name="ClosestSelectEnemy"/>
+      <feature name="TurnMultiplierLock"/>
+      <feature name="LazyLock"/>
+      <feature name="SpotlightLock"/>
+      <feature name="FactorLock"/>
+      <feature name="TheInfinityLockRadar"/>
+      <feature name="FancyRadar"/>
+      <feature name="WidthLock"/>
+    </property>
+    <property name="Targeting">
+      <feature name="HeadOnTargeting"/>
+      <feature name="LinearTargeting"/>
+      <feature name="MouseTargeting"/>
+    </property>
+    <property name="Movement">
+      <feature name="NoMovement"/>
+      <feature name="KeyboardMovement"/>
+    </property>
+    <property name="SelectEnemy">
+      <feature name="WeakestSelectEnemy"/>
+      <feature name="StrongestSelectEnemy"/>
+      <feature name="ClosestSelectEnemy"/>
+    </property>
+    <property name="Gun">
+      <feature name="MaximumPowerGun"/>
+      <feature name="CeaseFireGun"/>
+      <feature name="MouseClickGun"/>
+    </property>
+  </properties>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt mandatory="true" abstract="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="MouseRadar"/>
+        <feature name="LinearTargeting"/>
+        <feature name="ClosestSelectEnemy"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FactorLock"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="FancyRadar"/>
+        <feature name="WidthLock"/>
+      </alt>
+      <alt mandatory="true" abstract="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt mandatory="true" abstract="true" name="Movement">
+        <feature name="NoMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt mandatory="true" abstract="true" name="SelectEnemy">
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="ClosestSelectEnemy"/>
+      </alt>
+      <alt mandatory="true" abstract="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+    </and>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-14 07:35:57 - INFO - Successful validation
+2025-04-14 07:35:57 - INFO - Total token count: 10369
+2025-04-14 07:35:57 - INFO - Total prompts sent: 2
+2025-04-14 07:35:57 - INFO - XML file saved: results/results_2025-04-14_07-18-01/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_20/result_ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688.xml

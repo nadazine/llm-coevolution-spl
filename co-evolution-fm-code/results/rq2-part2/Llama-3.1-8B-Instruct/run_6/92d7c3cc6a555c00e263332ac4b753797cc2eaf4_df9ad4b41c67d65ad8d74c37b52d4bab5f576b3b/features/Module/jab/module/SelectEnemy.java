@@ -1,0 +1,6 @@
+package jab.module; public abstract class SelectEnemy {
+    protected Module bot;
+    public SelectEnemy(Module bot) {
+        this.bot = bot;
+    }
+}

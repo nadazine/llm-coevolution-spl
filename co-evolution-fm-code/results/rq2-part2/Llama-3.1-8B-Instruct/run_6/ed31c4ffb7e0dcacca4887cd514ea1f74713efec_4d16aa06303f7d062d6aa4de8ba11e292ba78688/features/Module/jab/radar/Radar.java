@@ -1,0 +1,1 @@
+package jab.radar;\n\npublic abstract class Radar {\n\n    public abstract void setRadar();\n}\n

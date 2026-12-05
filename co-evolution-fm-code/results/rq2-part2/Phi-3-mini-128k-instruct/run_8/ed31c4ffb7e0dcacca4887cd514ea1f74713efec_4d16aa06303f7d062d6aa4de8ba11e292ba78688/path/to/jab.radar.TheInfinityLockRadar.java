@@ -1,0 +1,1 @@
+public class TheInfinityLockRadar extends SpinningRadar { /* Implement new locked feature functionality */}

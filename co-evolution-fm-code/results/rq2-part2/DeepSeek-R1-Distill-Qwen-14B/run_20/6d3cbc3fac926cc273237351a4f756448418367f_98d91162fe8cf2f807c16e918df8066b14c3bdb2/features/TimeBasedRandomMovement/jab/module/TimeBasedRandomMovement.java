@@ -1,0 +1,1 @@
+package jab.module; public class TimeBasedRandomMovement extends Movement { public TimeBasedRandomMovement(Module bot) { super(bot); } public void move() { bot.dx += (Math.random() - 0.5) * bot.getTime(); bot.dy += (Math.random() - 0.5) * bot.getTime(); } }

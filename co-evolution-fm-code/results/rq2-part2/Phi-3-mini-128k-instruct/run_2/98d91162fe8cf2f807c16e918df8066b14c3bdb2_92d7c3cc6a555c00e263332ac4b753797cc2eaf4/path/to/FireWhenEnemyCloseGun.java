@@ -1,0 +1,1 @@
+public class FireWhenEnemyCloseGun extends Gun { /* New Feature Implementation */ }

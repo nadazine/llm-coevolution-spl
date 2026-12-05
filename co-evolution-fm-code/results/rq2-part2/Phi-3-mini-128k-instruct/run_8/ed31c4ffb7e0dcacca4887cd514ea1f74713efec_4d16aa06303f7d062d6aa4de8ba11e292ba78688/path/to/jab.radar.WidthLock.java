@@ -1,0 +1,1 @@
+public class WidthLock extends SpinningRadar { /* Implement new locked feature functionality */}

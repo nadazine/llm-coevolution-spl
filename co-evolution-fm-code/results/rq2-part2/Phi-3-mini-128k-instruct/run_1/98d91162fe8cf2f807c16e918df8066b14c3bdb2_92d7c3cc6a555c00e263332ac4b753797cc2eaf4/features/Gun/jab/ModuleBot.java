@@ -1,0 +1,1 @@
+public class ModuleBot extends Module {\n    // Existing content...\n    private Gun gun;\n    \n    // Newly added features such as FireWhenEnemyCloseGun\n    public void fireWhenEnemyCloseGun() {\n        // Method implementation...\n    }\n    // More method implementations for the new features\n}

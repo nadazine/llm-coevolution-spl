@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+<properties/>
+<struct>
+<and mandatory="true" name="Module">
+<alt abstract="true" mandatory="true" name="Radar">
+<feature name="SpinningRadar"
+parent="radar/spinningRadar"
+version="1.0.0"
+abbreviation="sR" />
+<feature name="TheInfinityLockRadar"
+parent="radar/theInfinityLockRadar"
+version="1.0.0"
+abbreviation="tILR" />
+<feature name="WidthLock"
+parent="radar/widthLock"
+version="1.0.0"
+abbreviation="wL" />
+<feature name="TurnMultiplierLock"
+parent="radar/turnMultiplierLock"
+version="1.0.0"
+abbreviation="tML" />
+<feature name="LazyLock"
+parent="radar/lazyLock"
+version="1.0.0"
+abbreviation="lL" />
+<feature name="SpotlightLock"
+parent="radar/spotlightLock"
+version="1.0.0"
+abbreviation="sL" />
+<feature name="FancyRadar"
+parent="radar/fancyRadar"
+version="1.0.0"
+abbreviation="fR" />
+<feature name="FactorLock"
+parent="radar/factorLock"
+version="1.0.0"
+abbreviation="fL" />
+<feature name="MouseRadar"
+parent="radar/mouseRadar"
+version="1.0.0"
+abbreviation="mR" />
+</alt>
+<alt abstract="true" mandatory="true" name="Targeting">
+<feature name="HeadOnTargeting"
+parent="targeting/headOnTargeting"
+version="1.0.0"
+abbreviation="hT" />
+<feature name="LinearTargeting"
+parent="targeting/linearTargeting"
+version="1.0.0"
+abbreviation="lT" />
+<feature name="MouseTargeting"
+parent="targeting/mouseTargeting"
+version="1.0.0"
+abbreviation="mT" />
+</alt>
+<alt abstract="true" mandatory="true" name="Movement">
+<feature name="NoMovement"
+parent="movement/noMovement"
+version="1.0.0"
+abbreviation="nM" />
+<feature name="KeyboardMovement"
+parent="movement/keyboardMovement"
+version="1.0.0"
+abbreviation="kM" />
+</alt>
+<alt abstract="true" mandatory="true" name="SelectEnemy">
+<feature name="WeakestSelectEnemy"
+parent="selectEnemy/weakestSelectEnemy"
+version="1.0.0"
+abbreviation="wSE" />
+<feature name="StrongestSelectEnemy"
+parent="selectEnemy/strongestSelectEnemy"
+version="1.0.0"
+abbreviation="sSE" />
+<feature name="LastScannedSelectEnemy"
+parent="selectEnemy/lastScannedSelectEnemy"
+version="1.0.0"
+abbreviation="lSSE" />
+<feature name="LeaderSelectEnemy"
+parent="selectEnemy/leaderSelectEnemy"
+version="1.0.0"
+abbreviation="lSE" />
+</alt>
+<alt abstract="true" mandatory="true" name="Gun">
+<feature name="MaximumPowerGun"
+parent="gun/maximumPowerGun"
+version="1.0.0"
+abbreviation="mPG" />
+<feature name="CeaseFireGun"
+parent="gun/ceaseFireGun"
+version="1.0.0"
+abbreviation="cFG" />
+<feature name="MouseClickGun"
+parent="gun/mouseClickGun"
+version="1.0.0"
+abbreviation="mCG" />
+</alt>
+</and>
+</struct>
+<constraints/>
+<calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true" />
+<comments/>
+<featureOrder userDefined="false" />
+</featureModel>

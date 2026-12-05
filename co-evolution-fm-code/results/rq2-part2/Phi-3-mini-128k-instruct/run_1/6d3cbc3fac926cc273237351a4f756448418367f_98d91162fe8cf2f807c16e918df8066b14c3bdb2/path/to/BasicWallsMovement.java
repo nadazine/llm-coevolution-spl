@@ -1,0 +1,1 @@
+// This class represents a simple movement pattern where Robot follows a preset path with walls

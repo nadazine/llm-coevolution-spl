@@ -1,0 +1,13 @@
+2025-04-14 09:57:08 - INFO - Application started.
+2025-04-14 09:57:15 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 09:57:15 - INFO - Response received from LLM.
+2025-04-14 09:57:15 - INFO - Response parsed
+2025-04-14 09:57:15 - INFO - Saved file to results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_10/result.csv
+2025-04-14 09:57:15 - INFO - Successful validation
+2025-04-14 09:57:15 - INFO - Removed: results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_10/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/ClosestSelectEnemy/jab/ModuleBot.java
+2025-04-14 09:57:15 - INFO - Removed: results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_10/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/ClosestSelectEnemy/jab/selectEnemy/ClosestSelectEnemy.java
+2025-04-14 09:57:15 - INFO - Written (new_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_10/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/ReactiveRadarModule/jab/Radar.java
+2025-04-14 09:57:15 - INFO - Written (new_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_10/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/ReactiveRadarModule/jab/Main.java
+2025-04-14 09:57:15 - INFO - Written (modified_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_10/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/ReactiveRadarModule/jab/Module.java
+2025-04-14 09:57:15 - INFO - Total token count: 2315
+2025-04-14 09:57:15 - INFO - Total prompts sent: 1

@@ -1,0 +1,14 @@
+2025-04-14 19:30:06 - INFO - Application started.
+2025-04-14 19:30:11 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:30:11 - INFO - Response received from LLM.
+2025-04-14 19:30:11 - INFO - Response parsed
+2025-04-14 19:30:11 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/result.csv
+2025-04-14 19:30:11 - INFO - Successful validation
+2025-04-14 19:30:11 - INFO - Removed: results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/LastScannedSelectEnemy/jab/selectEnemy/LastScannedSelectEnemy.java
+2025-04-14 19:30:11 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/ModifiedNewFeatureAndClass1/jab/ModifiedNewFeature.java
+2025-04-14 19:30:11 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/ModifiedNewFeatureAndClass2/jab/ModifiedNewFeature.java
+2025-04-14 19:30:11 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/HeadOnTargeting/jab/TargetingModule.java
+2025-04-14 19:30:11 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/LinearTargeting/jab/TargetingModule.java
+2025-04-14 19:30:11 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/NewFeatureAndClass1/jab/NewFeature.java
+2025-04-14 19:30:11 - INFO - Total token count: 2293
+2025-04-14 19:30:11 - INFO - Total prompts sent: 1

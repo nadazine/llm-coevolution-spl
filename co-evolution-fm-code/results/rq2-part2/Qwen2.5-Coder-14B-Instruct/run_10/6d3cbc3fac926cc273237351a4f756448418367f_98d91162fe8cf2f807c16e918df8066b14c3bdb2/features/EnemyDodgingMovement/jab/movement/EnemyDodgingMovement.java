@@ -1,0 +1,1 @@
+package jab.movement; import jab.ModuleBot; public class EnemyDodgingMovement extends Movement { public EnemyDodgingMovement(ModuleBot bot) { super(bot); } }

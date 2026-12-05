@@ -1,0 +1,12 @@
+2025-04-14 13:52:35 - INFO - Application started.
+2025-04-14 13:52:39 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 13:52:39 - INFO - Response received from LLM.
+2025-04-14 13:52:39 - INFO - Response parsed
+2025-04-14 13:52:39 - INFO - Saved file to results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_3/result.csv
+2025-04-14 13:52:39 - INFO - Successful validation
+2025-04-14 13:52:39 - INFO - Removed: results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_3/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/NoMovement/jab/movement/NoMovement.java
+2025-04-14 13:52:39 - INFO - Written (new_classe): results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_3/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/HeadOnTargeting/jab/targeting/HeadOnTargeting.java
+2025-04-14 13:52:39 - INFO - Written (new_classe): results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_3/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/LinearTargeting/jab/targeting/LinearTargeting.java
+2025-04-14 13:52:39 - INFO - Written (modified_classe): results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_3/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/Module/jab/ModuleBot.java
+2025-04-14 13:52:39 - INFO - Total token count: 1955
+2025-04-14 13:52:39 - INFO - Total prompts sent: 1

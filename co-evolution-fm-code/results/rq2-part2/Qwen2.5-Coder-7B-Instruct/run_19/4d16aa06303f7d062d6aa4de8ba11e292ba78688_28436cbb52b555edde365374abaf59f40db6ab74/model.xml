@@ -1,0 +1,30 @@
+<model number="0">
+    <alt abstract="true" mandatory="true" name="Module">
+        <alt abstract="true" mandatory="true" name="Movement">
+            <alt mandatory="false" name="KeyboardMovement"/>
+            <alt mandatory="false" name="NoMovement"/>
+        </alt>
+        <alt abstract="true" mandatory="true" name="SelectEnemy">
+            <feature name="LastScannedSelectEnemy"/>
+            <feature name="WeakSelectEnemy"/>
+            <feature name="StrongSelectEnemy"/>
+            <feature name="LeaderSelectEnemy"/>
+        </alt>
+        <alt abstract="true" mandatory="true" name="Gun">
+            <feature name="MaximumPowerGun"/>
+        </alt>
+        <alt abstract="true" mandatory="true" name="Radar">
+            <alt mandatory="false" name="SpinningRadar"/>
+            <alt mandatory="false" name="FancyRadar"/>
+            <alt mandatory="false" name="MouseRadar"/>
+            <alt mandatory="false" name="SpotlightLock"/>
+            <alt mandatory="false" name="TurnMultiplierLock"/>
+            <alt mandatory="false" name="LazyLock"/>
+            <alt mandatory="false" name="FactorLock"/>
+            <alt mandatory="false" name="CeaseFireGun"/>
+            <alt mandatory="false" name="LinearTargeting"/>
+            <alt mandatory="false" name="HeadOnTargeting"/>
+        </alt>
+        <alt mandatory="false" name="ModuleTeam.team"/>
+    </alt>
+</model>

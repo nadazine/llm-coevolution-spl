@@ -1,0 +1,1 @@
+public class Gun extends Module { /* Enhanced to include 'MaximumPower' concept */ }

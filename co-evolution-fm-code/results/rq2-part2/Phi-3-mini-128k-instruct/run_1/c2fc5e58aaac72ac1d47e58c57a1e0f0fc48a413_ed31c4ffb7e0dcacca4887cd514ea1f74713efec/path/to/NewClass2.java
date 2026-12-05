@@ -1,0 +1,1 @@
+package jab.guns;\nimport jab.module.BotGun;\nimport jab.module.ModuleGun;\nimport jab.module.CeaseFireGun;\n\npublic class CeaseFireGun extends BotGun {\n    public CeaseFireGun(Module bot) {\n        super(bot);\n    }\n\n    public void fire() {\n        // Logic to represent ceasing fire action\n    }\n}\n\n// Other unchanged classes are assumed and not displayed

@@ -1,0 +1,26 @@
+package jab.selectEnemy;
+
+import jab.module.BotInfo;
+import jab.module.Module;
+
+class BaseSelectEnemy extends SelectEnemy {
+    public BaseSelectEnemy(Module bot) {
+        super(bot);
+    }
+
+    public void select() {
+        Iterator<BotInfo> iterator = bot.botsInfo.values().iterator();
+        double minDistance = Double.MAX_VALUE;
+        BotInfo selected = null;
+
+        while (iterator.hasNext()) {
+            BotInfo e = iterator.next();
+            if ((!e.teammate) && minDistance > e.distance) {
+                selected = e;
+                minDistance = e.distance;
+            }
+        }
+
+        bot.enemy = selected;
+    }
+}

@@ -1,0 +1,1 @@
+package jab.module; public class RelativeMirrorMovement extends Movement { public RelativeMirrorMovement(Module bot) { super(bot); } public void move() { bot.dx = bot.dx * Math.cos(Math.PI) - bot.dy * Math.sin(Math.PI); bot.dy = bot.dx * Math.sin(Math.PI) + bot.dy * Math.cos(Math.PI); } }

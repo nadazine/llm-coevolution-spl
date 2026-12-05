@@ -1,0 +1,41 @@
+2025-04-14 19:26:19 - INFO - Application started.
+2025-04-14 19:26:23 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:26:23 - INFO - Response received from LLM.
+2025-04-14 19:26:23 - INFO - Response parsed
+2025-04-14 19:26:23 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_11/result.csv
+2025-04-14 19:26:23 - INFO - Validation failed: Issues found in code generation output:
+File 'features/NewMovementFeatures/jab/BasicWallsMovement.java' in 'new_classes' has empty content.
+File 'features/NewMovementFeatures/jab/BasicWallsMovement.java' in 'new_classes' has empty content.
+File 'features/NewMovementFeatures/jab/RandomAreaMovement.java' in 'new_classes' has empty content.
+File 'features/NewMovementFeatures/jab/LinearRammingMovement.java' in 'new_classes' has empty content.
+File 'features/NewMovementFeatures/jab/CircularRammingMovement.java' in 'new_classes' has empty content.
+File 'features/NewMovementFeatures/jab/OscillatorMovement.java' in 'new_classes' has empty content.
+File 'features/NewMovementFeatures/jab/ButterflyMovement.java' in 'new_classes' has empty content.
+File 'features/NewMovementFeatures/jab/PerpendicularMirrorMovement.java' in 'new_classes' has empty content.
+File 'features/NewMovementFeatures/jab/PointReflectionMirrorMovement.java' in 'new_classes' has empty content.
+File 'features/NewMovementFeatures/jab/RelativeMirrorMovement.java' in 'new_classes' has empty content.
+File 'features/NewMovementFeatures/jab/HorizontalMirrorMovement.java' in 'new_classes' has empty content.
+File 'features/NewMovementFeatures/jab/VerticalMirrorMovement.java' in 'new_classes' has empty content.
+File 'features/NewMovementFeatures/jab/BasicPerpendicularMovement.java' in 'new_classes' has empty content.
+File 'features/NewMovementFeatures/jab/PerpendicularMovement.java' in 'new_classes' has empty content.
+File 'features/NewMovementFeatures/jab/AntiGravityMovement.java' in 'new_classes' has empty content.
+File 'features/NewMovementFeatures/jab/StopAndGoMovement.java' in 'new_classes' has empty content.
+File 'features/NewMovementFeatures/jab/EnemyDodgingMovement.java' in 'new_classes' has empty content.
+File 'features/NewMovementFeatures/jab/CornerMovement.java' in 'new_classes' has empty content.
+File 'features/NewMovementFeatures/jab/MinimumRiskMovement.java' in 'new_classes' has empty content.
+File 'features/NewMovementFeatures/jab/RaikoMovement.java' in 'new_classes' has empty content.
+File 'features/NewMovementFeatures/jab/DistancingMovement.java' in 'new_classes' has empty content.
+File 'features/Module/jab/module/Movement.java' in 'modified_classes' has empty content.
+File 'features/Module/jab/module/Movement.java' in 'modified_classes' has empty content.
+File 'features/Module/jab/ModuleBot.java' in 'modified_classes' has empty content.
+File 'features/Module/jab/ModuleBot.java' in 'modified_classes' has empty content.
+2025-04-14 19:26:25 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:26:25 - INFO - Response received from LLM.
+2025-04-14 19:26:25 - INFO - Response parsed
+2025-04-14 19:26:25 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_11/result.csv
+2025-04-14 19:26:25 - INFO - Successful validation
+2025-04-14 19:26:25 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_11/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/NewMovementFeatures/jab/BasicWallsMovement.java
+2025-04-14 19:26:25 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_11/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/Module/jab/module/Movement.java
+2025-04-14 19:26:25 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_11/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/NewMovementFeatures/jab/BasicWallsMovement.java
+2025-04-14 19:26:25 - INFO - Total token count: 6238
+2025-04-14 19:26:25 - INFO - Total prompts sent: 2

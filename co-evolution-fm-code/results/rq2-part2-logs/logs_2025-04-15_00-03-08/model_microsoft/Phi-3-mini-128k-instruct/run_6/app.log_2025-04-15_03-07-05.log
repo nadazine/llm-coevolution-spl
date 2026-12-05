@@ -1,0 +1,29 @@
+2025-04-15 03:07:06 - INFO - Application started.
+2025-04-15 03:12:07 - INFO - Retrying request to /chat/completions in 0.389873 seconds
+2025-04-15 03:17:07 - INFO - Retrying request to /chat/completions in 0.976756 seconds
+2025-04-15 03:17:24 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:17:24 - INFO - Response received from LLM.
+2025-04-15 03:17:24 - INFO - Response parsed
+2025-04-15 03:17:24 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_6/result.csv
+2025-04-15 03:17:24 - INFO - Validation failed: Issues found in code generation output:
+File ': first. and, and and: and uses - - and -{ -(-     and- and.(.( and(() and at- stable - End - forms -(      - and parts and.      ( and and- and-{} and,   and and potential - ad. dat and and+( speech and les(( and- and(( all where - ' in 'new_classes' has empty content.
+File ' and - and - and p( {{}() and and. by((((((((.(). indicate as: and( - -9 by:(:(0((' in 'new_classes' has empty content.
+File '0 in hy_ i: with(( bym:. and it: and R and in and{' in 'modified_classes' has empty content.
+File '(-1{}, - -- - edit - components -1 field double],( -- cod( in. tree to_. {}..lst0({ such{-_send -{} -- at--      red_ and60 power - inside -- -_ such. such in( such about { not such and t- ' in 'modified_classes' has empty content.
+File '0 - FI: and gets in-           bat---: like:- with - such such--{}--3 from such such as ns.-{} in - is such and and in- direct- and:-  algorithm such on- assets hand0 such{ by..( in.-({} and [.  - -----  in-  + and--- as(0 by((.as({.  like -.- like collection                .}- such- adapt-- n- bear ' in 'modified_classes' has empty content.
+File '---------{} class0.--(((. happens..} file..= parts has{ in---- forms ' in 'modified_classes' has empty content.
+2025-04-15 03:17:51 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 03:17:51 - INFO - Response received from LLM.
+2025-04-15 03:17:51 - INFO - Response parsed
+2025-04-15 03:17:51 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_6/result.csv
+2025-04-15 03:17:51 - INFO - Successful validation
+2025-04-15 03:17:52 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_6/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/GuessFactorTargeting/jab/ModuleBot.java
+2025-04-15 03:17:52 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_6/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/FireWhenEnemyCloseGun/jab/ModuleBot.java
+2025-04-15 03:17:52 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_6/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/DistancePowerGun/jab/ModuleBot.java
+2025-04-15 03:17:52 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_6/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/ClosestSelectEnemy/jab/ModuleBot.java
+2025-04-15 03:17:52 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_6/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/MouseClickGun/jab/ModuleBot.java
+2025-04-15 03:17:52 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_6/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/MinimumPowerGun/jab/ModuleBot.java
+2025-04-15 03:17:52 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_6/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/StrongestSelectEnemy/jab/ModuleBot.java
+2025-04-15 03:17:52 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_6/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/WidthLock/jab/ModuleBot.java
+2025-04-15 03:17:52 - INFO - Total token count: 14937
+2025-04-15 03:17:52 - INFO - Total prompts sent: 2

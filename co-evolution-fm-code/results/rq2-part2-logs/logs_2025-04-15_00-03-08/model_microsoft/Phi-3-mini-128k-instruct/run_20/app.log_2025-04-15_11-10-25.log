@@ -1,0 +1,4 @@
+2025-04-15 11:10:26 - INFO - Application started.
+2025-04-15 11:15:26 - INFO - Retrying request to /chat/completions in 0.487680 seconds
+2025-04-15 11:20:27 - INFO - Retrying request to /chat/completions in 0.863927 seconds
+2025-04-15 11:25:28 - ERROR - Error during co-evolution: Request timed out.

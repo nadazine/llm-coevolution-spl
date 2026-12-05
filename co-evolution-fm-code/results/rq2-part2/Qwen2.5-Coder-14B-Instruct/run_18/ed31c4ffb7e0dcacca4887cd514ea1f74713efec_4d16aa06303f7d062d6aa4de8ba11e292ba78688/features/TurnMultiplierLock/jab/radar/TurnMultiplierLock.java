@@ -1,0 +1,1 @@
+package jab.radar; import jab.module.Radar; public class TurnMultiplierLock extends Radar { public TurnMultiplierLock() { // Initialize TurnMultiplierLock } public void scan() { // Implement TurnMultiplierLock scanning logic } }

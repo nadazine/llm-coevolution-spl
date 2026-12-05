@@ -1,0 +1,1 @@
+public class LazyLock extends SpinningRadar { /* Implement new locked feature functionality */}

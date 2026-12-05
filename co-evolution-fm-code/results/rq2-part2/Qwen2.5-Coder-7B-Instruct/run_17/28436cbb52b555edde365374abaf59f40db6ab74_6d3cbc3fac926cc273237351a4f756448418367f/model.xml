@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet type="text/xsl" href="robocode/xml/dtd/robocode-1.9.dtd"?>
+<robocode featuremodel xmlns="http://robocode.sourceforge.net/featuremodel"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://robocode.sourceforge.net/featuremodel http://robocode.sourceforge.net/featuremodel/robocode-1.9.featuremodel.xsd"
+          version="1.9" width="800" height="600" init="500" gens="20" pop="150">
+    <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="RandomTargeting"/>
+        <feature name="NoTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="PatternMatching"/>
+        <feature name="PatternMatchingGun"/>
+        <feature name="BulletShielding"/>
+        <feature name="AreaTargeting"/>
+        <feature name="MouseTargeting"/>
+    </alt>
+    <!-- Other alternates and feature declarations -->
+</robocode>

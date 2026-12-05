@@ -1,0 +1,1 @@
+WallsMovementWithWallSmoothing movement = new WallsMovementWithWallSmoothing(this);

@@ -1,0 +1,15 @@
+2025-04-14 19:15:58 - INFO - Application started.
+2025-04-14 19:17:20 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:17:20 - INFO - Response received from LLM.
+2025-04-14 19:17:20 - INFO - Response parsed
+2025-04-14 19:17:20 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_7/result.csv
+2025-04-14 19:17:20 - INFO - Successful validation
+2025-04-14 19:17:20 - INFO - Removed: results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_7/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/NoTargeting/jab/targeting/NoTargeting.java
+2025-04-14 19:17:20 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_7/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/NewMovement/jab/NewMovement.java
+2025-04-14 19:17:20 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_7/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/RandomTargeting/jab/targeting/RandomTargeting.java
+2025-04-14 19:17:20 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_7/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/HeadOnTargeting/jab/targeting/HeadOnTargeting.java
+2025-04-14 19:17:20 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_7/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/Module/jab/module/BotInfo.java
+2025-04-14 19:17:20 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_7/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/Module/jab/module/SelectEnemy.java
+2025-04-14 19:17:20 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_7/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/KeyboardMovement/jab/movement/KeyboardMovement.java
+2025-04-14 19:17:20 - INFO - Total token count: 10962
+2025-04-14 19:17:20 - INFO - Total prompts sent: 1

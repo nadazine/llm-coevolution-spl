@@ -1,0 +1,1 @@
+public class ModuleBot extends Module {

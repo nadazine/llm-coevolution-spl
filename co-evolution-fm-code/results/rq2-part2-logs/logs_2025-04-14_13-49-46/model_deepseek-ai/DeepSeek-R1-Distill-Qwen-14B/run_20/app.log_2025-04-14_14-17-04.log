@@ -1,0 +1,20 @@
+2025-04-14 14:17:05 - INFO - Application started.
+2025-04-14 14:17:19 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 14:17:19 - INFO - Response received from LLM.
+2025-04-14 14:17:19 - INFO - Response parsed
+2025-04-14 14:17:19 - INFO - Saved file to results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_20/result.csv
+2025-04-14 14:17:19 - INFO - Successful validation
+2025-04-14 14:17:19 - INFO - Removed: results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_20/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/LinearTargeting/jab/targeting/LinearTargeting.java
+2025-04-14 14:17:19 - INFO - Written (new_classe): results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_20/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/AreaTargeting/jab/targeting/AreaTargeting.java
+2025-04-14 14:17:19 - INFO - Written (new_classe): results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_20/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/BulletShielding/jab/targeting/BulletShielding.java
+2025-04-14 14:17:19 - INFO - Written (new_classe): results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_20/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/CircularTargeting/jab/targeting/CircularTargeting.java
+2025-04-14 14:17:19 - INFO - Written (new_classe): results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_20/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/PatternMatchingGun/jab/targeting/PatternMatchingGun.java
+2025-04-14 14:17:19 - INFO - Written (new_classe): results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_20/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/PatternMatching/jab/targeting/PatternMatching.java
+2025-04-14 14:17:19 - INFO - Written (new_classe): results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_20/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/PredictiveTargeting/jab/targeting/PredictiveTargeting.java
+2025-04-14 14:17:19 - INFO - Written (new_classe): results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_20/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/RandomTargeting/jab/targeting/RandomTargeting.java
+2025-04-14 14:17:19 - INFO - Written (new_classe): results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_20/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/NoTargeting/jab/targeting/NoTargeting.java
+2025-04-14 14:17:19 - INFO - Written (new_classe): results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_20/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/AngularTargeting/jab/targeting/AngularTargeting.java
+2025-04-14 14:17:19 - INFO - Written (new_classe): results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_20/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/SymbolicPatternMatcher/jab/targeting/SymbolicPatternMatcher.java
+2025-04-14 14:17:19 - INFO - Written (modified_classe): results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_20/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/Module/jab/ModuleBot.java
+2025-04-14 14:17:19 - INFO - Total token count: 2829
+2025-04-14 14:17:19 - INFO - Total prompts sent: 1

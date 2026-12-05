@@ -1,0 +1,78 @@
+2025-04-14 19:30:13 - INFO - Application started.
+2025-04-14 19:30:29 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:30:29 - INFO - Response received from LLM.
+2025-04-14 19:30:29 - INFO - Response parsed
+2025-04-14 19:30:29 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/result.csv
+2025-04-14 19:30:29 - INFO - Validation failed: Issues found in code generation output:
+File 'features/SelectEnemyButton/jab/.DS_Store' in 'modified_classes' has empty content.
+File 'features/SelectEnemyButton/jab/.DS_Store' in 'modified_classes' has empty content.
+File 'features/SelectEnemyButton/jab/SelectEnemyGUI.java' in 'modified_classes' has empty content.
+File 'features/SelectEnemyButton/jab/QueueingSelectEnemy.java' in 'modified_classes' has empty content.
+File 'features/Signpost/jab/Tool.inf' in 'modified_classes' has empty content.
+File 'features/Signpost/jab/Settings.java' in 'modified_classes' has empty content.
+File 'features/SelectEnemyButton/jab/CachingSelectEnemy.java' in 'modified_classes' has empty content.
+2025-04-14 19:30:40 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:30:40 - INFO - Response received from LLM.
+2025-04-14 19:30:40 - INFO - Response parsed
+2025-04-14 19:30:40 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/result.csv
+2025-04-14 19:30:40 - INFO - Validation failed: Issues found in code generation output:
+File 'features/ProductA/ProductA/jab/ProductA.java' in 'modified_classes' has empty content.
+File 'features/SelectEnemyButton/jab/SelectEnemyGUI.java' in 'modified_classes' has empty content.
+File 'features/SelectEnemyButton/jab/QueueingSelectEnemy.java' in 'modified_classes' has empty content.
+File 'features/SelectEnemyButton/jab/CachingSelectEnemy.java' in 'modified_classes' has empty content.
+2025-04-14 19:30:49 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:30:49 - INFO - Response received from LLM.
+2025-04-14 19:30:49 - INFO - Response parsed
+2025-04-14 19:30:49 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/result.csv
+2025-04-14 19:30:49 - INFO - Validation failed: Issues found in code generation output:
+File 'features/ProductA/ProductA/jab/ProductA.java' in 'modified_classes' has empty content.
+2025-04-14 19:31:08 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:31:08 - INFO - Response received from LLM.
+2025-04-14 19:31:08 - INFO - Response parsed
+2025-04-14 19:31:08 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/result.csv
+2025-04-14 19:31:08 - INFO - Validation failed: Issues found in code generation output:
+File 'features/SelectEnemyButton/jab/SelectEnemyGUI.java' in 'modified_classes' has empty content.
+File 'features/SelectEnemyButton/jab/QueueingSelectEnemy.java' in 'modified_classes' has empty content.
+File 'features/SelectEnemyButton/jab/CachingSelectEnemy.java' in 'modified_classes' has empty content.
+2025-04-14 19:31:31 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:31:31 - INFO - Response received from LLM.
+2025-04-14 19:31:31 - INFO - Response parsed
+2025-04-14 19:31:31 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/result.csv
+2025-04-14 19:31:31 - INFO - Successful validation
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/BasicWallsMovement/jab/ModuleBot.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/BasicRandomMovement/jab/ModuleBot.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/HeadOnRammingMovement/jab/ModuleBot.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/BasicPerpendicularMovement/jab/Movement.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/PerpendicularMovement/jab/Movement.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/AntiGravityMovement/jab/Movement.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/StopAndGoMovement/jab/Movement.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/EnemyDodgingMovement/jab/Movement.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/CornerMovement/jab/Movement.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/MinimumRiskMovement/jab/Movement.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/RaikoMovement/jab/Movement.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/DistancingMovement/jab/Movement.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/KeyboardMovement/jab/Movement.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/WallsMovementWithWallSmoothing/jab/ModuleBot.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/TimeBasedRandomMovement/jab/ModuleBot.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/RandomAreaMovement/jab/Movement.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/OscillatorMovement/jab/ModuleBot.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/ButterflyMovement/jab/ModuleBot.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/PerpendicularMirrorMovement/jab/Movement.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/PointReflectionMirrorMovement/jab/Movement.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/RelativeMirrorMovement/jab/Movement.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/HorizontalMirrorMovement/jab/Movement.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/VerticalMirrorMovement/jab/Movement.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/LinearRammingMovement/jab/Movement.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/CircularRammingMovement/jab/Movement.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/MoveAround/jab/ModuleBot.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/KeyboardMovement/jab/ModuleBot.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/SelectEnemyButton/jab/Properties/SelectEnemy.properties
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/SelectEnemyButton/jab/SelectEnemyGUI.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/SelectEnemyButton/jab/QueueingSelectEnemy.java
+2025-04-14 19:31:31 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/SelectEnemyButton/jab/CachingSelectEnemy.java
+2025-04-14 19:31:31 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/Module/jab/ModuleBot.java
+2025-04-14 19:31:31 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/Module/jab/Module.java
+2025-04-14 19:31:31 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/Module/jab/Module.java
+2025-04-14 19:31:31 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_14/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/Module/jab/ModuleBot.java
+2025-04-14 19:31:31 - INFO - Total token count: 38710
+2025-04-14 19:31:31 - INFO - Total prompts sent: 5

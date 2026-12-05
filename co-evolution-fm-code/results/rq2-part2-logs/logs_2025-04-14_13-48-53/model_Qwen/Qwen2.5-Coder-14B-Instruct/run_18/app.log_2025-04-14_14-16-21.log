@@ -1,0 +1,19 @@
+2025-04-14 14:16:22 - INFO - Application started.
+2025-04-14 14:16:40 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 14:16:40 - INFO - Response received from LLM.
+2025-04-14 14:16:40 - INFO - Response parsed
+2025-04-14 14:16:40 - INFO - Saved file to results/results_2025-04-14_13-48-53/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_18/result.csv
+2025-04-14 14:16:40 - INFO - Successful validation
+2025-04-14 14:16:40 - INFO - Written (new_classe): results/results_2025-04-14_13-48-53/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_18/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/Module/jab/targeting/CircularTargeting.java
+2025-04-14 14:16:40 - INFO - Written (new_classe): results/results_2025-04-14_13-48-53/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_18/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/Module/jab/targeting/PredictiveTargeting.java
+2025-04-14 14:16:40 - INFO - Written (new_classe): results/results_2025-04-14_13-48-53/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_18/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/Module/jab/targeting/RandomTargeting.java
+2025-04-14 14:16:40 - INFO - Written (new_classe): results/results_2025-04-14_13-48-53/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_18/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/Module/jab/targeting/NoTargeting.java
+2025-04-14 14:16:40 - INFO - Written (new_classe): results/results_2025-04-14_13-48-53/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_18/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/Module/jab/targeting/AngularTargeting.java
+2025-04-14 14:16:40 - INFO - Written (new_classe): results/results_2025-04-14_13-48-53/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_18/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/Module/jab/targeting/SymbolicPatternMatcher.java
+2025-04-14 14:16:40 - INFO - Written (new_classe): results/results_2025-04-14_13-48-53/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_18/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/Module/jab/targeting/PatternMatching.java
+2025-04-14 14:16:40 - INFO - Written (new_classe): results/results_2025-04-14_13-48-53/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_18/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/Module/jab/targeting/PatternMatchingGun.java
+2025-04-14 14:16:40 - INFO - Written (new_classe): results/results_2025-04-14_13-48-53/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_18/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/Module/jab/targeting/BulletShielding.java
+2025-04-14 14:16:40 - INFO - Written (new_classe): results/results_2025-04-14_13-48-53/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_18/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/Module/jab/targeting/AreaTargeting.java
+2025-04-14 14:16:40 - INFO - Written (modified_classe): results/results_2025-04-14_13-48-53/model_Qwen/Qwen2.5-Coder-14B-Instruct/run_18/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/Module/jab/ModuleBot.java
+2025-04-14 14:16:40 - INFO - Total token count: 3356
+2025-04-14 14:16:40 - INFO - Total prompts sent: 1

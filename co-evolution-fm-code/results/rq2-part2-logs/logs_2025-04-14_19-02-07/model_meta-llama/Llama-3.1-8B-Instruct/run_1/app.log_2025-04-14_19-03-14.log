@@ -1,0 +1,67 @@
+2025-04-14 19:03:15 - INFO - Application started.
+2025-04-14 19:03:31 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:03:31 - INFO - Response received from LLM.
+2025-04-14 19:03:31 - ERROR - Failed to validate response: 1 validation error for FMToCode
+  Invalid JSON: control character (\u0000-\u001F) found while parsing a string at line 96 column 231 [type=json_invalid, input_value='{ "explanations": "This ...n      }\n    ]\n  }\n}', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/json_invalid
+2025-04-14 19:03:31 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/result.csv
+2025-04-14 19:03:31 - INFO - Got errors during automatic parsing
+2025-04-14 19:03:38 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:03:38 - INFO - Response received from LLM.
+2025-04-14 19:03:38 - INFO - Response parsed
+2025-04-14 19:03:38 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/result.csv
+2025-04-14 19:03:38 - INFO - Validation failed: Issues found in code generation output:
+File 'features/GuessFactorTargeting/jab/ModuleBot.java' in 'new_classes' has empty content.
+File 'features/GuessFactorTargeting/jab/targeting/GuessFactorTargeting.java' in 'new_classes' has empty content.
+File 'features/GuessFactorTargeting/jab/targeting/Base.java' in 'new_classes' has empty content.
+File 'features/GuessFactorTargeting/jab/gun/FireWhenEnemyCloseGun.java' in 'new_classes' has empty content.
+File 'features/DistancePowerGun/jab/gun/DistancePowerGun.java' in 'new_classes' has empty content.
+File 'features/PowerAccordingToEnergyGun/jab/gun/PowerAccordingToEnergyGun.java' in 'new_classes' has empty content.
+File 'features/PowerAccordingToEnemyEnergyGun/jab/gun/PowerAccordingToEnemyEnergyGun.java' in 'new_classes' has empty content.
+File 'features/MaximumPowerGun/jab/gun/CEFGun.java' in 'new_classes' has empty content.
+File 'features/FireWhenEnemyCloseGun/jab/gun/FireWhenEnemyCloseGun.java' in 'new_classes' has empty content.
+File 'features/MinimumPowerGun/jab/gun/MinimumPowerGun.java' in 'new_classes' has empty content.
+File 'features/GuessFactorTargeting/jab/module/BulletInfo.java' in 'new_classes' has empty content.
+File 'features/Module/jab/module/GuessFactorGun.java' in 'new_classes' has empty content.
+File 'features/MouseTargeting/jab/module/BulletInfoEnemy.java' in 'new_classes' has empty content.
+File 'features/GuessFactorTargeting/jab/targeting/GuessFactorTargeting.java' in 'modified_classes' has empty content.
+File 'features/MouseTargeting/jab/module/Module.java' in 'modified_classes' has empty content.
+File 'features/AreaTargeting/jab/movement/AreaTargeting.java' in 'modified_classes' has empty content.
+File 'features/MouseRadar/jab/radar/MouseRadar.java' in 'modified_classes' has empty content.
+File 'features/CeaseFireGun/jab/gun/CeaseFireGun.java' in 'modified_classes' has empty content.
+File 'features/LinearTargeting/jab/targeting/LinearTargeting.java' in 'modified_classes' has empty content.
+File 'features/FancyRadar/jab/radar/FancyRadar.java' in 'modified_classes' has empty content.
+File 'features/LastScannedSelectEnemy/jab/selectEnemy/LastScannedSelectEnemy.java' in 'modified_classes' has empty content.
+File 'features/TheInfinityLockRadar/jab/radar/TheInfinityLockRadar.java' in 'modified_classes' has empty content.
+File 'features/MiniMaxMassSum/jab/MiniMaxMassSum.java' in 'modified_classes' has empty content.
+File 'features/StoreWithGameState/JabbasStore.java' in 'modified_classes' has empty content.
+File 'features/KeyboardMovement/jab/movement/KeyboardMovement.java' in 'modified_classes' has empty content.
+2025-04-14 19:03:53 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:03:53 - INFO - Response received from LLM.
+2025-04-14 19:03:53 - INFO - Response parsed
+2025-04-14 19:03:53 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/result.csv
+2025-04-14 19:03:53 - INFO - Successful validation
+2025-04-14 19:03:53 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/GuessFactorTargeting/jab/ModuleBot.java
+2025-04-14 19:03:53 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/GuessFactorTargeting/jab/targeting/GuessFactorTargeting.java
+2025-04-14 19:03:53 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/GuessFactorTargeting/jab/gun/FireWhenEnemyCloseGun.java
+2025-04-14 19:03:53 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/DistancePowerGun/jab/gun/DistancePowerGun.java
+2025-04-14 19:03:53 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/PowerAccordingToEnergyGun/jab/gun/PowerAccordingToEnergyGun.java
+2025-04-14 19:03:53 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/PowerAccordingToEnemyEnergyGun/jab/gun/PowerAccordingToEnemyEnergyGun.java
+2025-04-14 19:03:53 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/FireWhenEnemyCloseGun/jab/gun/FireWhenEnemyCloseGun.java
+2025-04-14 19:03:53 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/MinimumPowerGun/jab/gun/MinimumPowerGun.java
+2025-04-14 19:03:53 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/GuessFactorTargeting/jab/module/BulletInfo.java
+2025-04-14 19:03:53 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/Module/jab/module/GuessFactorGun.java
+2025-04-14 19:03:53 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/MouseTargeting/jab/module/BulletInfoEnemy.java
+2025-04-14 19:03:53 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/MouseTargeting/jab/module/Module.java
+2025-04-14 19:03:53 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/AreaTargeting/jab/movement/AreaTargeting.java
+2025-04-14 19:03:53 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/MouseRadar/jab/radar/MouseRadar.java
+2025-04-14 19:03:53 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/CeaseFireGun/jab/gun/CeaseFireGun.java
+2025-04-14 19:03:53 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/LinearTargeting/jab/targeting/LinearTargeting.java
+2025-04-14 19:03:53 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/FancyRadar/jab/radar/FancyRadar.java
+2025-04-14 19:03:53 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/LastScannedSelectEnemy/jab/selectEnemy/LastScannedSelectEnemy.java
+2025-04-14 19:03:53 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/TheInfinityLockRadar/jab/radar/TheInfinityLockRadar.java
+2025-04-14 19:03:53 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/MiniMaxMassSum/jab/MiniMaxMassSum.java
+2025-04-14 19:03:53 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/StoreWithGameState/JabbasStore.java
+2025-04-14 19:03:53 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_1/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/KeyboardMovement/jab/movement/KeyboardMovement.java
+2025-04-14 19:03:53 - INFO - Total token count: 19728
+2025-04-14 19:03:53 - INFO - Total prompts sent: 3

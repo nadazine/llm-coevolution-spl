@@ -1,0 +1,1 @@
+package jab.movement; import jab.ModuleBot; public class PointReflectionMirrorMovement extends Movement { public PointReflectionMirrorMovement(ModuleBot bot) { super(bot); } }

@@ -1,0 +1,1 @@
+package jab.selectEnemy; // new Java class implementing 'OneElipScorer' feature behaviour.

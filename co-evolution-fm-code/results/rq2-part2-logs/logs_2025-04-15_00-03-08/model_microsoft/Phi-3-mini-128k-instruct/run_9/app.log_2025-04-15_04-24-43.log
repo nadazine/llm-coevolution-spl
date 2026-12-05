@@ -1,0 +1,47 @@
+2025-04-15 04:24:44 - INFO - Application started.
+2025-04-15 04:29:45 - INFO - Retrying request to /chat/completions in 0.405708 seconds
+2025-04-15 04:34:45 - INFO - Retrying request to /chat/completions in 0.786699 seconds
+2025-04-15 04:37:20 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:37:20 - INFO - Response received from LLM.
+2025-04-15 04:37:20 - INFO - Response parsed
+2025-04-15 04:37:20 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/result.csv
+2025-04-15 04:37:20 - INFO - Validation failed: Issues found in code generation output:
+File 'path/to/RemovedClass1.java' in 'new_classes' has empty content.
+File '   -    - -  -  - ever  .  -  and  m ...   .  The    ,         .  .  -   as = . - on -  -  - // -   
+.   - ' in 'modified_classes' has empty content.
+2025-04-15 04:42:20 - INFO - Retrying request to /chat/completions in 0.467414 seconds
+2025-04-15 04:47:21 - INFO - Retrying request to /chat/completions in 0.913909 seconds
+2025-04-15 04:48:58 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:48:58 - INFO - Response received from LLM.
+2025-04-15 04:48:58 - INFO - Response parsed
+2025-04-15 04:48:58 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/result.csv
+2025-04-15 04:48:58 - INFO - Successful validation
+2025-04-15 04:48:59 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/new/features/Movement/BasicWallsMovement.java
+2025-04-15 04:48:59 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/new/features/Movement/WallsMovementWithWallSmoothing.java
+2025-04-15 04:48:59 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/new/features/Movement/BasicRandomMovement.java
+2025-04-15 04:48:59 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/new/features/Movement/TimeBasedRandomMovement.java
+2025-04-15 04:48:59 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/new/features/Movement/RandomAreaMovement.java
+2025-04-15 04:48:59 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/new/features/Movement/HeadOnRammingMovement.java
+2025-04-15 04:48:59 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/new/features/Movement/LinearRammingMovement.java
+2025-04-15 04:48:59 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/new/features/Movement/CircularRammingMovement.java
+2025-04-15 04:48:59 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/new/features/Movement/OscillatorMovement.java
+2025-04-15 04:48:59 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/new/features/Movement/PerpendicularMirrorMovement.java
+2025-04-15 04:48:59 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/new/features/Movement/HorizontalMirrorMovement.java
+2025-04-15 04:48:59 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/new/features/Movement/VerticalMirrorMovement.java
+2025-04-15 04:48:59 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/new/features/Movement/ButterflyMovement.java
+2025-04-15 04:48:59 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/new/features/Movement/RelativeMirrorMovement.java
+2025-04-15 04:48:59 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/new/features/Movement/PerpendicularMirrorMovement.java
+2025-04-15 04:48:59 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/new/features/Movement/BasicPerpendicularMovement.java
+2025-04-15 04:48:59 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/new/features/Movement/AntiGravityMovement.java
+2025-04-15 04:48:59 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/new/features/Movement/StopAndGoMovement.java
+2025-04-15 04:48:59 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/new/features/Movement/EnemyDodgingMovement.java
+2025-04-15 04:48:59 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/new/features/Movement/CornerMovement.java
+2025-04-15 04:48:59 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/new/features/Movement/MinimumRiskMovement.java
+2025-04-15 04:48:59 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/new/features/Movement/RaikoMovement.java
+2025-04-15 04:48:59 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/new/features/Movement/DistancingMovement.java
+2025-04-15 04:48:59 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/new/features/KeyboardMovement.java
+2025-04-15 04:48:59 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/removed_classes_path_to_modified_class1.java
+2025-04-15 04:48:59 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/removed_classes_path_to_modified_class2.java
+2025-04-15 04:48:59 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_9/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/removed_classes_path_to_modified_class3.java
+2025-04-15 04:48:59 - INFO - Total token count: 26750
+2025-04-15 04:48:59 - INFO - Total prompts sent: 2

@@ -1,0 +1,12 @@
+2025-04-14 19:36:56 - INFO - Application started.
+2025-04-14 19:36:58 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:36:58 - INFO - Response received from LLM.
+2025-04-14 19:36:58 - INFO - Response parsed
+2025-04-14 19:36:58 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_20/result.csv
+2025-04-14 19:36:58 - INFO - Successful validation
+2025-04-14 19:36:58 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_20/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/GuessFactorTargeting/jab/SelectEnemy/GuessFactorSelectEnemy.java
+2025-04-14 19:36:58 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_20/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/Module/jab/module/SelectEnemy.java
+2025-04-14 19:36:58 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_20/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/ModuleBot.java
+2025-04-14 19:36:58 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_20/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/MouseTargeting/jab/selectEnemy/MouseTargetingSelectEnemy.java
+2025-04-14 19:36:58 - INFO - Total token count: 3205
+2025-04-14 19:36:58 - INFO - Total prompts sent: 1

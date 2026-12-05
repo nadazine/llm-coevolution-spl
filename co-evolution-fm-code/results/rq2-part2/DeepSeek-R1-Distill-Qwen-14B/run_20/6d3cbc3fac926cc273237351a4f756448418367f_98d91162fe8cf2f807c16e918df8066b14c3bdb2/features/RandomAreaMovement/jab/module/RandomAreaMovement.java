@@ -1,0 +1,1 @@
+package jab.module; public class RandomAreaMovement extends Movement { public RandomAreaMovement(Module bot) { super(bot); } public void move() { double angle = Math.random() * 360; bot.dx = Math.cos(angle) * 2; bot.dy = Math.sin(angle) * 2; } }

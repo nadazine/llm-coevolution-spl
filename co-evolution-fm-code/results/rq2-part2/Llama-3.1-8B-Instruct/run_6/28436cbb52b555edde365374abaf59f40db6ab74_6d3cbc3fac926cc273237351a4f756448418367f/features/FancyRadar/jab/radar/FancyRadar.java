@@ -1,0 +1,1 @@
+package jab.radar; import java.util.Iterator; import jab.module.BotInfo; import jab.module.Module; import jab.module.Radar; public class FancyRadar extends Radar { private ModuleBot bot; public FancyRadar(Module bot) { super(bot); this.bot = bot; } public void scan() { // Fancy radar logic here } }

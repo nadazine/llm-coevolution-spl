@@ -1,0 +1,408 @@
+2025-04-15 01:51:39 - INFO - Application started.
+2025-04-15 01:51:43 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:51:43 - INFO - Response received from LLM.
+2025-04-15 01:51:43 - INFO - Response parsed
+2025-04-15 01:51:43 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_9/result.csv
+2025-04-15 01:51:43 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="NoMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="ClosestSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 01:51:43 - INFO - Validation failed: Malformed XML detected in 'result' at line 28, column 4:
+  <<<PROBLEM HERE>>/struct>
+Original error: mismatched tag: line 28, column 4
+2025-04-15 01:51:47 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:51:47 - INFO - Response received from LLM.
+2025-04-15 01:51:47 - INFO - Response parsed
+2025-04-15 01:51:47 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_9/result.csv
+2025-04-15 01:51:47 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="NoMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="ClosestSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 01:51:47 - INFO - Validation failed: Malformed XML detected in 'result' at line 28, column 4:
+  <<<PROBLEM HERE>>/struct>
+Original error: mismatched tag: line 28, column 4
+2025-04-15 01:51:51 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:51:51 - INFO - Response received from LLM.
+2025-04-15 01:51:51 - INFO - Response parsed
+2025-04-15 01:51:51 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_9/result.csv
+2025-04-15 01:51:51 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="NoMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="ClosestSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 01:51:51 - INFO - Validation failed: Malformed XML detected in 'result' at line 28, column 4:
+  <<<PROBLEM HERE>>/struct>
+Original error: mismatched tag: line 28, column 4
+2025-04-15 01:52:01 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:52:01 - INFO - Response received from LLM.
+2025-04-15 01:52:01 - INFO - Response parsed
+2025-04-15 01:52:01 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_9/result.csv
+2025-04-15 01:52:01 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="NoMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="ClosestSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+    </and>
+    <!-- Beginning of comment block to maintain clarity and readability -->
+    <!-- Internationalization specifics for French translations go here -->
+    <i18n text-domain="robopedia_modules">
+      <lang tags="fr" code="fr-fr">
+        <instructions>
+          <header>Modules pour Rosobotique (module pour RoboPedia en français)</header>
+          <!-- Begin instructions for French -->
+          <instruction>
+            <x>Cette section contient des instructions spécifiques pour les utilisateurs anglophones francophones.</x>
+          </instruction>
+          <instruction>
+            <x>Veuillez vous référer aux notes d'aide, disponibles dans une section séparée, pour les instructions supplémentaires.</x>
+          </instruction>
+        </instructions>
+      </lang>
+    </i18n>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments>
+    <!-- Commit metadata comments -->
+    <!-- Author: Sara BENALLA
+    Commit Date: 2023-03-15
+    Commit Message: feat: Add new radar features
+    Code Changed: features/ModuleBot.java, features/FancyRadar.java, features/WidthLock/ModuleBot.java, features/SpotlightLock/ModuleBot.java, features/TheInfinityLockRadar/ModuleBot.java, features/TurnMultiplierLock/ModuleBot.java, features/WidthLock/radar/WidthLock.java, features/SpotlightLock/radar/SpotlightLock.java -->
+    <!-- Comments in German translated by a native speaker -->
+    <c comments lang="de">
+      <author>Team RoboPedia_KilianFM</author>
+      <committer><committerName>KilianFM</committerName>
+      <committerEmail>kilian.dm@robo-pom.de</committerEmail>
+      <date>2023-03-15</date>
+      <message>Feat: Neuer Radar Funktionsbereich hinzugefügt. Codeänderungen: features/ModuleBot.java, features/FancyRadar.java, features/WidthLock/ModuleBot.java, features/SpotlightLock/ModuleBot.java, features/TheInfinityLockRadar/ModuleBot.java, features/TurnMultiplierLock/ModuleBot.java, features/WidthLock/radar/WidthLock.java, features/SpotlightLock/radar/SpotlightLock.java</message>
+    </c>
+  </comments>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 01:52:01 - INFO - Validation failed: Malformed XML detected in 'result' at line 55, column 16:
+    <c comments<<PROBLEM HERE>> lang="de">
+Original error: not well-formed (invalid token): line 55, column 16
+2025-04-15 01:52:25 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:52:25 - INFO - Response received from LLM.
+2025-04-15 01:52:25 - INFO - Response parsed
+2025-04-15 01:52:25 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_9/result.csv
+2025-04-15 01:52:25 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="NoMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="ClosestSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+    </and>
+    <!-- Beginning of i18n for internationalization, French translations -->
+    <i18n text-domain="robopedia_modules">
+      <lang tags="fr" code="fr-fr">
+        <instructions>
+          <header>Conseils pour les utilisateurs francophones de RoboPedia</header>
+          <!-- Start of French instructions -->
+          <instruction>
+            <x>Il est recommandé de consulter les <x>notes d'aide</x> fournies dans une section <x>d'aide</x>, pour des explications supplémentaires.</x>
+          </instruction>
+        </instructions>
+      </lang>
+    </i18n>
+    <!-- Internationalization specifics for French -->
+    <i18n>
+      <!-- Internationalization block for German translations -->
+      <lang lang="de">
+        <lang id="de" code="de" if="(language == 'de')">
+          <message>
+            <x>Gemeinsam mit dem Master >= Version 2.8c-2 können Sie die <x>FireTeam-Funktionen</x> integrieren
+            in Ihre Robobots. Und damit ist ihre Integration in das Battleregionssimulationssystem möglich, das im 9/25/2013 veröffentlichte Master-Release enthält.</x>
+            <x>Verwenden Sie die <x>FireTeamAssistant</x>, um sich <x>FireTeam-Funktionen</x> zu erstellen.</x>
+            <x>Lesen Sie die Dokumentation zum Herunterladen von <x>FireTeam-Assistant</x> und zur Nutzung der <x>FireTeam-Funktionen</x> im Robovector.
+            <x>Jeder Spieler erhält durch das Abonnement Partnerschaften Pakete, und für diese müssen Sie keine PayPal-Kopie von der RoboPedia-Seite bereitstellen.</x>
+            <x>Das <x>CustomLookFeaturesProvider</x> dient zum Erstellen von gewinnenden Szenarien, die das <x>FireTeam-Assistant</x> Benutzeroberfläche unterstützen oder zusätzliche <x>FireTeam-Funktionen</x> integrieren.</x>
+        </message>
+        <!-- End of German instructions block -->
+      </lang>
+    </i18n>
+    <!-- Beginning of host authority directives -->
+    <host_authority author="ledoyenne" descri="fireteam">
+      <directive code="
+2025-04-15 01:52:25 - INFO - Validation failed: Malformed XML detected in 'result' at line 53, column 10:
+        <<<PROBLEM HERE>>/message>
+Original error: mismatched tag: line 53, column 10
+2025-04-15 01:52:52 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:52:52 - INFO - Response received from LLM.
+2025-04-15 01:52:52 - INFO - Response parsed
+2025-04-15 01:52:52 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_9/result.csv
+2025-04-15 01:52:52 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="NoMovement"/>
+        <feature name="KeyboardMovement"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="ClosestSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+    </and>
+    <!-- Internationalization specifics for French -->
+    <i18n text-domain="robopedia_modules">
+      <lang tags="fr" code="fr-fr">
+        <instructions>
+          <header>Conseils pour les utilisateurs francophones de RoboPedia</header>
+          <!-- Begin instructions -->
+          <instruction>
+            <x>Il est recommandé de consulter les <x>notes d'aide</x> fournies dans une section <x>d'aide</x>, ciblée pour les experts pour des explications supplémentaires.</x>
+          </instruction>
+        </instructions>
+      </lang>
+    </i18n>
+    <!-- Internationalization specifics for German -->
+    <i18n>
+      <lang lang="de">
+        <lang id="de" code="de" if="(language == 'de')">
+          <message>
+            <x>Mit Masterversion >= 2.8c-2 können Sie FireTeam-Funktionen in Ihre Robos in die FireTeamAssistant integrieren.</x>
+            <x>Sie können sich FireTeam-Funktionen mit der FireTeamAssistant erstellen.</x>
+            <x>Anleitung zum Herunterladen der FireTeam-Assistant findbar in der Robovector-Dokumentation.</x>
+            <x>Jeder hört sich ein Backofficeprojektierungsassistant an, wenn er das FireTeam-Assistant lizenziert, aber ohne das FlowTeam-Tool vordringen.</x>
+            <x>Vergessen Sie nicht, zur visuellen Erstellung gewinnender Szenarien das <x>CustomLookFeaturesProvider</x> zu benutzen.</x>
+          </message>
+        </lang>
+      </i18n>
+    </i18n>
+    <!-- End of i18n blocks -->
+    <host_authority author="ledoyenne" descri="fireteam">
+      <directive code="leadOnyenneDeJardin" scope="contrib">
+        <directive>
+          <title>Feature</title>
+          <text>
+            <x><x>FireTeamVanDerHuys: Music Based Fireteam You Won;T</x> <x>FireTeamNow: Fireteam Now - 12</x></x>
+            <x></x>
+        </text>
+        <restriction>cannotUseWithLiveTeam-Files</restriction>
+      </directive>
+    </host_authority>
+    <!-- Additional resource for zero-docking -->
+    <host_authority author="marcellus" descri="zero-docking">
+      <directive code="marcellusZeroDocking">
+        <directive>
+          <title>Features</title>
+          <text>
+            <x>Zero docking technologies allow robot 2 and 4 to move between robots without a central hub</x>
+            <x>If each robot is made with at least 27 mm docking points, and robot 2 docks at either robot 1 or 4</x>
+            <x>Then with a connector that is suitable for robots 1 and/or 4, robot 2 can freely move</x>
+          </text>
+        </directive>
+      </host_authority>
+2025-04-15 01:52:52 - INFO - Validation failed: Malformed XML detected in 'result' at line 53, column 8:
+      <<<PROBLEM HERE>>/i18n>
+Original error: mismatched tag: line 53, column 8
+2025-04-15 01:52:58 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:52:58 - INFO - Response received from LLM.
+2025-04-15 01:52:58 - INFO - Response parsed
+2025-04-15 01:52:58 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_9/result.csv
+2025-04-15 01:52:58 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      ...
+2025-04-15 01:52:58 - INFO - Validation failed: Malformed XML detected in 'result' at line 9, column 9:
+      ..<<PROBLEM HERE>>.
+Original error: no element found: line 9, column 9
+2025-04-15 01:53:04 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:53:04 - INFO - Response received from LLM.
+2025-04-15 01:53:04 - INFO - Response parsed
+2025-04-15 01:53:04 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_9/result.csv
+2025-04-15 01:53:04 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      ...
+2025-04-15 01:53:04 - INFO - Validation failed: Malformed XML detected in 'result' at line 9, column 9:
+      ..<<PROBLEM HERE>>.
+Original error: no element found: line 9, column 9
+2025-04-15 01:53:09 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:53:09 - INFO - Response received from LLM.
+2025-04-15 01:53:09 - INFO - Response parsed
+2025-04-15 01:53:09 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_9/result.csv
+2025-04-15 01:53:09 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        ...
+2025-04-15 01:53:09 - INFO - Validation failed: Malformed XML detected in 'result' at line 6, column 11:
+        ..<<PROBLEM HERE>>.
+Original error: no element found: line 6, column 11
+2025-04-15 01:53:13 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:53:13 - INFO - Response received from LLM.
+2025-04-15 01:53:13 - INFO - Response parsed
+2025-04-15 01:53:13 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_9/result.csv
+2025-04-15 01:53:13 - INFO - <featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        ...
+2025-04-15 01:53:13 - INFO - Validation failed: Malformed XML detected in 'result' at line 6, column 11:
+        ..<<PROBLEM HERE>>.
+Original error: no element found: line 6, column 11
+2025-04-15 01:53:17 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:53:17 - INFO - Response received from LLM.
+2025-04-15 01:53:17 - INFO - Response parsed
+2025-04-15 01:53:17 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_9/result.csv
+2025-04-15 01:53:17 - INFO - Total token count after all retries: 107786
+2025-04-15 01:53:17 - INFO - Total prompts sent: 11
+2025-04-15 01:53:17 - INFO - XML file saved: results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_9/result_ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688.xml

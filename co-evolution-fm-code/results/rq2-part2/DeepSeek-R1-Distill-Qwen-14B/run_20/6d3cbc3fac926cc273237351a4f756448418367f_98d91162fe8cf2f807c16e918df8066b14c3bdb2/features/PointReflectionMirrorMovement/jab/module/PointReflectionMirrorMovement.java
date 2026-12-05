@@ -1,0 +1,1 @@
+package jab.module; public class PointReflectionMirrorMovement extends Movement { public PointReflectionMirrorMovement(Module bot) { super(bot); } public void move() { bot.dx = -bot.dx; bot.dy = -bot.dy; } }

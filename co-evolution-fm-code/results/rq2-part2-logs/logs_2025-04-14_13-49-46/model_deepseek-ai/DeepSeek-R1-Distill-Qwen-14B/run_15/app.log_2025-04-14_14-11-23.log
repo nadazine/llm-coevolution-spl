@@ -1,0 +1,10 @@
+2025-04-14 14:11:24 - INFO - Application started.
+2025-04-14 14:11:27 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 14:11:27 - INFO - Response received from LLM.
+2025-04-14 14:11:27 - INFO - Response parsed
+2025-04-14 14:11:27 - INFO - Saved file to results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_15/result.csv
+2025-04-14 14:11:27 - INFO - Successful validation
+2025-04-14 14:11:27 - INFO - Written (new_classe): results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_15/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/GuessFactorTargeting/jab/GuessFactorTargeting.java
+2025-04-14 14:11:27 - INFO - Written (modified_classe): results/results_2025-04-14_13-49-46/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_15/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/RaikoMovement/jab/RaikoMovement.java
+2025-04-14 14:11:27 - INFO - Total token count: 3116
+2025-04-14 14:11:27 - INFO - Total prompts sent: 1

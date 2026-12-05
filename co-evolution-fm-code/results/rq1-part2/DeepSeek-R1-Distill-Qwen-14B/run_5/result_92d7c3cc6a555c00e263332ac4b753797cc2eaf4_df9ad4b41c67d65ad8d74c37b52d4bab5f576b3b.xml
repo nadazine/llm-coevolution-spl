@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+<properties/>
+<struct>
+<and mandatory="true" name="Module">
+<alt abstract="true" mandatory="true" name="Radar">
+<feature name="SpinningRadar">
+</feature>
+<feature name="TheInfinityLockRadar">
+</feature>
+<feature name="WidthLock">
+</feature>
+<feature name="TurnMultiplierLock">
+</feature>
+<feature name="LazyLock">
+</feature>
+<feature name="SpotlightLock">
+</feature>
+<feature name="FancyRadar">
+</feature>
+<feature name="FactorLock">
+</feature>
+<feature name="MouseRadar">
+</feature>
+</alt>
+<alt abstract="true" mandatory="true" name="Targeting">
+<feature name="HeadOnTargeting">
+</feature>
+<feature name="LinearTargeting">
+</feature>
+<feature name="CircularTargeting">
+</feature>
+<feature name="PredictiveTargeting">
+</feature>
+<feature name="RandomTargeting">
+</feature>
+<feature name="NoTargeting">
+</feature>
+<feature name="AngularTargeting">
+</feature>
+<feature name="SymbolicPatternMatcher">
+</feature>
+<feature name="PatternMatching">
+</feature>
+<feature name="PatternMatchingGun">
+</feature>
+<feature name="BulletShielding">
+</feature>
+<feature name="AreaTargeting">
+</feature>
+<feature name="GuessFactorTargeting">
+</feature>
+<feature name="MouseTargeting">
+</feature>
+</alt>
+<alt abstract="true" mandatory="true" name="Movement">
+<feature name="BasicWallsMovement">
+</feature>
+<feature name="WallsMovementWithWallSmoothing">
+</feature>
+<feature name="BasicRandomMovement">
+</feature>
+<feature name="TimeBasedRandomMovement">
+</feature>
+<feature name="RandomAreaMovement">
+</feature>
+<feature name="HeadOnRammingMovement">
+</feature>
+<feature name="LinearRammingMovement">
+</feature>
+<feature name="CircularRammingMovement">
+</feature>
+<feature name="OscillatorMovement">
+</feature>
+<feature name="NoMovement">
+</feature>
+<feature name="ButterflyMovement">
+</feature>
+<feature name="PerpendicularMirrorMovement">
+</feature>
+<feature name="PointReflectionMirrorMovement">
+</feature>
+<feature name="RelativeMirrorMovement">
+</feature>
+<feature name="HorizontalMirrorMovement">
+</feature>
+<feature name="VerticalMirrorMovement">
+</feature>
+<feature name="AntiGravityMovement">
+</feature>
+<feature name="StopAndGoMovement">
+</feature>
+<feature name="EnemyDodgingMovement">
+</feature>
+<feature name="CornerMovement">
+</feature>
+<feature name="DistancingMovement">
+</feature>
+<feature name="KeyboardMovement">
+</feature>
+</alt>
+<alt abstract="true" mandatory="true" name="SelectEnemy">
+<feature name="LastScannedSelectEnemy">
+</feature>
+<feature name="WeakestSelectEnemy">
+</feature>
+<feature name="StrongestSelectEnemy">
+</feature>
+<feature name="LeaderSelectEnemy">
+</feature>
+</alt>
+<alt abstract="true" mandatory="true" name="Gun">
+<feature name="MaximumPowerGun">
+</feature>
+<feature name="FireWhenEnemyCloseGun">
+</feature>
+<feature name="DistancePowerGun">
+</feature>
+<feature name="PowerAccordingToEnergyGun">
+</feature>
+<feature name="PowerAccordingToEnemyEnergyGun">
+</feature>
+<feature name="CeaseFireGun">
+</feature>
+<feature name="ChaseBullet">
+</feature>
+<feature name="MinimumPowerGun">
+</feature>
+<feature name="MouseClickGun">
+</feature>
+</alt>
+</and>
+</struct>
+<constraints/>
+<calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+<comments/>
+<featureOrder userDefined="false"/>
+</featureModel>

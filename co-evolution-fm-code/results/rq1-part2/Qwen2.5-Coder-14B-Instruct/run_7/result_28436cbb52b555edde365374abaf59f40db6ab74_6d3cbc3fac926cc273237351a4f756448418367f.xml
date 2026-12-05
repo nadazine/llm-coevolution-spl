@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+<properties/>
+<struct>
+<and mandatory="true" name="Module">
+<alt abstract="true" mandatory="true" name="Radar">
+<feature name="SpinningRadar"/>
+<feature name="TheInfinityLockRadar"/>
+<feature name="WidthLock"/>
+<feature name="TurnMultiplierLock"/>
+<feature name="LazyLock"/>
+<feature name="SpotlightLock"/>
+<feature name="FancyRadar"/>
+<feature name="FactorLock"/>
+<feature name="MouseRadar"/>
+</alt>
+<alt abstract="true" mandatory="true" name="Targeting">
+<feature name="HeadOnTargeting"/>
+<feature name="LinearTargeting"/>
+<feature name="MouseTargeting"/>
+<feature name="AngularTargeting"> <!-- New feature -->
+</feature>
+<feature name="AreaTargeting"> <!-- New feature -->
+</feature>
+<feature name="BulletShielding"> <!-- New feature -->
+</feature>
+<feature name="CircularTargeting"> <!-- New feature -->
+</feature>
+<feature name="NoTargeting"> <!-- New feature -->
+</feature>
+<feature name="PatternMatching"> <!-- New feature -->
+</feature>
+<feature name="PredictiveTargeting"> <!-- New feature -->
+</feature>
+</alt>
+<alt abstract="true" mandatory="true" name="Movement">
+<feature name="NoMovement"/>
+<feature name="KeyboardMovement"/>
+</alt>
+<alt abstract="true" mandatory="true" name="SelectEnemy">
+<feature name="LastScannedSelectEnemy"/>
+<feature name="WeakestSelectEnemy"/>
+<feature name="StrongestSelectEnemy"/>
+<feature name="LeaderSelectEnemy"/>
+</alt>
+<alt abstract="true" mandatory="true" name="Gun">
+<feature name="MaximumPowerGun"/>
+<feature name="CeaseFireGun"/>
+<feature name="MouseClickGun"/>
+</alt>
+</and>
+</struct>
+<constraints/>
+<calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+<comments>
+<!-- Introduced AngularTargeting in commit feat: added new targeting features -->
+<!-- Introduced AreaTargeting in commit feat: added new targeting features -->
+<!-- Introduced BulletShielding in commit feat: added new targeting features -->
+<!-- Introduced CircularTargeting in commit feat: added new targeting features -->
+<!-- Introduced NoTargeting in commit feat: added new targeting features -->
+<!-- Introduced PatternMatching in commit feat: added new targeting features -->
+<!-- Introduced PredictiveTargeting in commit feat: added new targeting features -->
+</comments>
+<featureOrder userDefined="false"/>
+</featureModel>

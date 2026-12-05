@@ -1,0 +1,1 @@
+public class TheInfinityLockRadar extends Radar { /* implementation for TheInfinityLockRadar */ }

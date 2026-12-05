@@ -1,0 +1,157 @@
+2025-04-14 13:11:13 - INFO - Application started.
+2025-04-14 13:11:32 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 13:11:32 - INFO - Response received from LLM.
+2025-04-14 13:11:32 - INFO - Response parsed
+2025-04-14 13:11:32 - INFO - Saved file to results/results_2025-04-14_12-34-12/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_14/result.csv
+2025-04-14 13:11:32 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"
+                 providedFeature="radars:SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"
+                 providedFeature="radars:TheInfinityLockRadar"/>
+        <feature name="WidthLock"
+                 providedFeature="radars:WidthLock"/>
+        <feature name="TurnMultiplierLock"
+                 providedFeature="radars:TurnMultiplierLock"/>
+        <feature name="LazyLock"
+                 providedFeature="radars:LazzyLock"/>
+        <feature name="SpotlightLock"
+                 providedFeature="radars:SpotlightLock"/>
+        <feature name="FancyRadar"
+                 providedFeature="radars:FancyRadar"/>
+        <feature name="FactorLock"
+                 providedFeature="radars:FactorLock"/>
+        <feature name="MouseRadar"
+                 providedFeature="radars:MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"
+                 providedFeature="targeting:HeadOn"/>
+        <feature name="LinearTargeting"
+                 providedFeature="targeting:Linear"/>
+        <feature name="CircularTargeting"
+                 providedFeature="targeting:Circular"/>
+        <feature name="PredictiveTargeting"
+                 providedFeature="targeting:Predictive"/>
+        <feature name="RandomTargeting"
+                 providedFeature="targeting:Random"/>
+        <feature name="NoTargeting"
+                 providedFeature="targeting:None"/>
+        <feature name="AngularTargeting"
+                 providedFeature="targeting:Angular"/>
+        <feature name="SymbolicPatternMatcher"
+                 providedFeature="targeting:Symbolic"/>
+        <feature name="PatternMatching"
+                 providedFeature="targeting:PatternMatching"/>
+        <feature name="PatternMatchingGun"
+                 providedFeature="targeting:PatternMatchingGun"/>
+        <feature name="BulletShielding"
+                 providedFeature="targeting:BulletShielding"/>
+        <feature name="AreaTargeting"
+                 providedFeature="targeting:Area"/>
+        <feature name="MouseTargeting"
+                 providedFeature="targeting:Mouse"/>
+        <feature name="GuessFactorTargeting"
+                 providedFeature="targeting:GuessFactor"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="BasicWallsMovement"
+                 providedFeature="movement:BasicWalls"/>
+        <feature name="WallsMovementWithWallSmoothing"
+                 providedFeature="movement:WallsSmooth"/>
+        <feature name="BasicRandomMovement"
+                 providedFeature="movement:BasicRandom"/>
+        <feature name="TimeBasedRandomMovement"
+                 providedFeature="movement:TimeRandom"/>
+        <feature name="RandomAreaMovement"
+                 providedFeature="movement:RandomArea"/>
+        <feature name="HeadOnRammingMovement"
+                 providedFeature="movement:HeadOnRamming"/>
+        <feature name="LinearRammingMovement"
+                 providedFeature="movement:LinearRamming"/>
+        <feature name="CircularRammingMovement"
+                 providedFeature="movement:CircularRamming"/>
+        <feature name="OscillatorMovement"
+                 providedFeature="movement:Oscillator"/>
+        <feature name="NoMovement"
+                 providedFeature="movement:None"/>
+        <feature name="ButterflyMovement"
+                 providedFeature="movement:Butterfly"/>
+        <feature name="PerpendicularMirrorMovement"
+                 providedFeature="movement:PerpMirror"/>
+        <feature name="PointReflectionMirrorMovement"
+                 providedFeature="movement:PointReflect"/>
+        <feature name="RelativeMirrorMovement"
+                 providedFeature="movement:RelativeMirror"/>
+        <feature name="HorizontalMirrorMovement"
+                 providedFeature="movement:HorizontalMirror"/>
+        <feature name="VerticalMirrorMovement"
+                 providedFeature="movement:VerticalMirror"/>
+        <feature name="BasicPerpendicularMovement"
+                 providedFeature="movement:BasicPerp"/>
+        <feature name="PerpendicularMovement"
+                 providedFeature="movement:Perp"/>
+        <feature name="AntiGravityMovement"
+                 providedFeature="movement:AntiGravity"/>
+        <feature name="StopAndGoMovement"
+                 providedFeature="movement:StopAndGo"/>
+        <feature name="EnemyDodgingMovement"
+                 providedFeature="movement:EnemyDodge"/>
+        <feature name="CornerMovement"
+                 providedFeature="movement:Corner"/>
+        <feature name="MinimumRiskMovement"
+                 providedFeature="movement:MinRisk"/>
+        <feature name="RaikoMovement"
+                 providedFeature="movement:Raiko"/>
+        <feature name="DistancingMovement"
+                 providedFeature="movement:Distancing"/>
+        <feature name="KeyboardMovement"
+                 providedFeature="movement:Keyboard"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"
+                 providedFeature="selectEnemy:LastScanned"/>
+        <feature name="WeakestSelectEnemy"
+                 providedFeature="selectEnemy:Weakest"/>
+        <feature name="StrongestSelectEnemy"
+                 providedFeature="selectEnemy:Strongest"/>
+        <feature name="LeaderSelectEnemy"
+                 providedFeature="selectEnemy:Leader"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"
+                 providedFeature="gun:Maximum"/>
+        <feature name="CeaseFireGun"
+                 providedFeature="gun:CeaseFire"/>
+        <feature name="MouseClickGun"
+                 providedFeature="gun:MouseClick"/>
+        <feature name="ChaseBullet"
+                 providedFeature="gun:ChaseBullet"/>
+        <feature name="DistancePowerGun"
+                 providedFeature="gun:DistancePower"/>
+        <feature name="FireWhenEnemyCloseGun"
+                 providedFeature="gun:FireWhenClose"/>
+        <feature name="GuessFactorTargeting"
+                 providedFeature="gun:GuessFactor"/>
+        <feature name="MinimumPowerGun"
+                 providedFeature="gun:Minimum"/>
+        <feature name="PowerAccordingToEnemyEnergyGun"
+                 providedFeature="gun:PowerToEnemyEnergy"/>
+        <feature name="PowerAccordingToEnergyGun"
+                 providedFeature="gun:PowerToEnergy"/>
+      </alt>
+    </and>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-14 13:11:32 - INFO - Successful validation
+2025-04-14 13:11:32 - INFO - Total token count: 8086
+2025-04-14 13:11:32 - INFO - Total prompts sent: 1
+2025-04-14 13:11:32 - INFO - XML file saved: results/results_2025-04-14_12-34-12/model_deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/run_14/result_98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4.xml

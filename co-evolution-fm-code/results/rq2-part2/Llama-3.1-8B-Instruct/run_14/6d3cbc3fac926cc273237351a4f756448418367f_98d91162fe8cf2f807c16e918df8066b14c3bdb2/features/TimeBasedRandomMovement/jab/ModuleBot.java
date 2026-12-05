@@ -1,0 +1,1 @@
+TimeBasedRandomMovement movement = new TimeBasedRandomMovement(this);

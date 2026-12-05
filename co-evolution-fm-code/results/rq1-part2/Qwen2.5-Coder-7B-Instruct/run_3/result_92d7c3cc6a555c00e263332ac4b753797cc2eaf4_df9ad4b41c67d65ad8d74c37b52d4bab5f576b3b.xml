@@ -1,0 +1,29 @@
+<featureModel>
+<properties/>
+<struct>
+<and mandatory="true" name="Module">
+<alt abstract="true" mandatory="true" name="Radar">
+<!-- Other radar features remain unchanged -->
+</alt>
+<alt abstract="true" mandatory="true" name="Targeting">
+<!-- Other targeting features remain unchanged -->
+</alt>
+<alt abstract="true" mandatory="true" name="Movement">
+<feature name="BasicPerpendicularMovement" deleted="true"/>
+<feature name="MinimumRiskMovement" deleted="true"/>
+<feature name="RaikoMovement" deleted="true"/>
+<!-- Other movement features remain unchanged -->
+</alt>
+<alt abstract="true" mandatory="true" name="SelectEnemy">
+<!-- Other select enemy features remain unchanged -->
+</alt>
+<alt abstract="true" mandatory="true" name="Gun">
+<!-- Other gun features remain unchanged -->
+</alt>
+</and>
+</struct>
+<constraints/>
+<calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+<comments/>
+<featureOrder userDefined="false"/>
+</featureModel>

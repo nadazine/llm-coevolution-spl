@@ -1,0 +1,17 @@
+2025-04-14 19:35:59 - INFO - Application started.
+2025-04-14 19:36:04 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:36:04 - INFO - Response received from LLM.
+2025-04-14 19:36:04 - INFO - Response parsed
+2025-04-14 19:36:04 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_19/result.csv
+2025-04-14 19:36:04 - INFO - Successful validation
+2025-04-14 19:36:05 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_19/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/GuessFactorTargeting/jab/selectEnemy/GuessFactorSelectEnemy.java
+2025-04-14 19:36:05 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_19/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/Remove features/G.*
+2025-04-14 19:36:05 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_19/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/NoTargeting/jab/ModuleBot.java
+2025-04-14 19:36:05 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_19/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/RandomTargeting/jab/selectEnemy/RandomTargetingSelectEnemy.java
+2025-04-14 19:36:05 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_19/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/AngularTargeting/jab/ModuleBot.java
+2025-04-14 19:36:05 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_19/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/ BanguloTargeting/jab/selectEnemy/AngularTargetingSelectEnemy.java
+2025-04-14 19:36:05 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_19/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/SymbolicPatternMatcher/jab/SelectEnemy/SymbolicPatternMatcherSelectEnemy.java
+2025-04-14 19:36:05 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_19/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/AngularTargeting/jab/selectEnemy/AngularTargetingSelectEnemy.java
+2025-04-14 19:36:05 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_19/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/PredictionTargeting/jab/selectEnemy/PredictionTargetingSelectEnemy.java
+2025-04-14 19:36:05 - INFO - Total token count: 3756
+2025-04-14 19:36:05 - INFO - Total prompts sent: 1

@@ -1,0 +1,1 @@
+package jab.gun; import java.util.Iterator; import jab.module.BotInfo; import jab.module.Module; import jab.gun.Gun; public class BulletShielding extends Gun { private ModuleBot bot; public BulletShielding(Module bot) { super(bot); this.bot = bot; } public void fire() { // Bullet shielding logic here } }

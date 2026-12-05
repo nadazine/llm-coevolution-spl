@@ -1,0 +1,1 @@
+[Full content of the new class LastScannedSelectEnemy with necessary logic]

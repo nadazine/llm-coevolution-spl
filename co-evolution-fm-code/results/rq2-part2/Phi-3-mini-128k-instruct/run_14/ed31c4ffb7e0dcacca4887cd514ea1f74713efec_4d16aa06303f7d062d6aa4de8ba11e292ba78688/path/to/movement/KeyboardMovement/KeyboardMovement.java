@@ -1,0 +1,1 @@
+The KeyboardMovement class should be updated to enable integration with the newly introduced radar features like SpotlightLock and LazyLock for a smoother experience. Adapt the module to facilitate any new features such as FancyRadar.

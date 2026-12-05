@@ -1,0 +1,1 @@
+public class SpotlightLock extends Radar { /* implementation for SpotlightLock */ }

@@ -1,0 +1,2 @@
+'use case' remains unchanged and is necessary to continue working with the existing project architecture.
+  public class ModuleBot extends Module {\n    Movement selectedMovement = new NoMovement();\n'\n}"

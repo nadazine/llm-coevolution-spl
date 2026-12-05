@@ -1,0 +1,1 @@
+// Modified BotInfo.java to reflect any changes brought by the new feature model, such as different threat levels or data handling.\n\npublic class BotInfo {\n    private bot\u2026// getter and setter methods\n\n    // New field or method related to the new feature 'ClosestSelectEnemy' if any\n}

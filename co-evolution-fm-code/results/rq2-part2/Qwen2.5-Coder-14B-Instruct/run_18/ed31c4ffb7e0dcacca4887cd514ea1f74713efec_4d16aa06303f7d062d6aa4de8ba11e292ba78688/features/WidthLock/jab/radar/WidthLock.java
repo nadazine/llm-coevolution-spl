@@ -1,0 +1,1 @@
+package jab.radar; import jab.module.Radar; public class WidthLock extends Radar { public WidthLock() { // Initialize WidthLock } public void scan() { // Implement WidthLock scanning logic } }

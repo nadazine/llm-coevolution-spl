@@ -1,0 +1,1 @@
+public class SpotlightLock extends SpinningRadar { /* Implement new locked feature functionality */}

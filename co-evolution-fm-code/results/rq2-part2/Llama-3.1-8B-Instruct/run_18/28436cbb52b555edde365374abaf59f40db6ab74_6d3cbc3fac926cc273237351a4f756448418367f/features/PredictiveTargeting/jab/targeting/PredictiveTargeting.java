@@ -1,0 +1,1 @@
+package jab.targeting;\n\npublic class PredictiveTargeting {\n    // Predictive targeting behavior class\n}

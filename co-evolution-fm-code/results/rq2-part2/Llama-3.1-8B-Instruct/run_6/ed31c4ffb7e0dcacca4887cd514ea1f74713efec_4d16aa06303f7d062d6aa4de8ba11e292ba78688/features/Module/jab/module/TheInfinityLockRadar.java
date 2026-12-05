@@ -1,0 +1,1 @@
+package jab.module;\npublic class TheInfinityLockRadar {\n\n    public void setInfinityLock(boolean infinityLock) {\n        // implement infinity lock radar\n    }\n}\n

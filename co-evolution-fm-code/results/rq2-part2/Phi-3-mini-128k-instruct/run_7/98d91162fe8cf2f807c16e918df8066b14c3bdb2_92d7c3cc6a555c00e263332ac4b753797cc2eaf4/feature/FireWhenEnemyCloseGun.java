@@ -1,0 +1,1 @@
+public class FireWhenEnemyCloseGun implements Gun { ... }

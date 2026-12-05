@@ -1,0 +1,1 @@
+package jab.movement; import jab.ModuleBot; public class OscillatorMovement extends Movement { public OscillatorMovement(ModuleBot bot) { super(bot); } }

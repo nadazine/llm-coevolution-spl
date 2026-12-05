@@ -1,0 +1,1 @@
+public class FactorLock extends SpinningRadar { /* Implement new locked feature functionality */}

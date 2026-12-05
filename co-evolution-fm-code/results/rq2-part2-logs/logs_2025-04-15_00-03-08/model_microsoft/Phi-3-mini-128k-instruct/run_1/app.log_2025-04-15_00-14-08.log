@@ -1,0 +1,12 @@
+2025-04-15 00:14:09 - INFO - Application started.
+2025-04-15 00:19:09 - INFO - Retrying request to /chat/completions in 0.400249 seconds
+2025-04-15 00:19:13 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 00:19:13 - INFO - Response received from LLM.
+2025-04-15 00:19:13 - INFO - Response parsed
+2025-04-15 00:19:13 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_1/result.csv
+2025-04-15 00:19:13 - INFO - Successful validation
+2025-04-15 00:19:13 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_1/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/GuessFactorTargeting/jab/ModuleBot.java
+2025-04-15 00:19:13 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_1/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/Gun/jab/ModuleBot.java
+2025-04-15 00:19:13 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_1/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/Gun/jab/MouseClickGun.java
+2025-04-15 00:19:13 - INFO - Total token count: 4038
+2025-04-15 00:19:13 - INFO - Total prompts sent: 1

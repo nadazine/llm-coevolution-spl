@@ -1,0 +1,1 @@
+package jab.movement; import jab.ModuleBot; public class AntiGravityMovement extends Movement { public AntiGravityMovement(ModuleBot bot) { super(bot); } }

@@ -1,0 +1,1 @@
+package jab.module;\npublic class LazyLock {\n\n    public void setLazyLock(double lazyLock) {\n        // implement lazy lock radar\n    }\n}\n

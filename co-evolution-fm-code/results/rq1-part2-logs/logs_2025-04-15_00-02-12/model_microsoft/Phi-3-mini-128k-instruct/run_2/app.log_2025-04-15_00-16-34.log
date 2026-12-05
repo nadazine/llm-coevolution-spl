@@ -1,0 +1,10 @@
+2025-04-15 00:16:36 - INFO - Application started.
+2025-04-15 00:16:40 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 00:16:40 - INFO - Response received from LLM.
+2025-04-15 00:16:40 - INFO - Response parsed
+2025-04-15 00:16:40 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_2/result.csv
+2025-04-15 00:16:40 - INFO - <featureModel><properties/></featureModel>
+2025-04-15 00:16:40 - INFO - Successful validation
+2025-04-15 00:16:40 - INFO - Total token count: 37036
+2025-04-15 00:16:40 - INFO - Total prompts sent: 1
+2025-04-15 00:16:40 - INFO - XML file saved: results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_2/result_6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2.xml

@@ -1,0 +1,21 @@
+2025-04-15 02:40:56 - INFO - Application started.
+2025-04-15 02:41:01 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 02:41:01 - INFO - Response received from LLM.
+2025-04-15 02:41:01 - INFO - Response parsed
+2025-04-15 02:41:01 - INFO - Saved file to results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_5/result.csv
+2025-04-15 02:41:01 - INFO - Successful validation
+2025-04-15 02:41:02 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_5/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/HeadOnTargeting/jab/targeting/CircularTargeting.java
+2025-04-15 02:41:02 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_5/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/HeadOnTargeting/jab/targeting/PredictiveTargeting.java
+2025-04-15 02:41:02 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_5/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/HeadOnTargeting/jab/targeting/RandomTargeting.java
+2025-04-15 02:41:02 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_5/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/HeadOnTargeting/jab/targeting/NoTargeting.java
+2025-04-15 02:41:02 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_5/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/AngularTargeting/jab/targeting/AngularTargeting.java
+2025-04-15 02:41:02 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_5/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/SymbolicPatternMatcher/jab/targeting/SymbolicPatternMatcher.java
+2025-04-15 02:41:02 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_5/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/PatternMatching/jab/targeting/PatternMatchingGun.java
+2025-04-15 02:41:02 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_5/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/BulletShielding/jab/targeting/BulletShielding.java
+2025-04-15 02:41:02 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_5/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/AreaTargeting/jab/targeting/AreaTargeting.java
+2025-04-15 02:41:02 - INFO - Written (new_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_5/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/MouseTargeting/jab/targeting/MouseTargeting.java
+2025-04-15 02:41:02 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_5/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/HeadOnTargeting/jab/targeting/HeadOnTargeting.java
+2025-04-15 02:41:02 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_5/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/LinearTargeting/jab/targeting/LinearTargeting.java
+2025-04-15 02:41:02 - INFO - Written (modified_classe): results/results_2025-04-15_00-03-08/model_microsoft/Phi-3-mini-128k-instruct/run_5/28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f/features/MouseTargeting/jab/targeting/MouseTargeting.java
+2025-04-15 02:41:02 - INFO - Total token count: 2812
+2025-04-15 02:41:02 - INFO - Total prompts sent: 1

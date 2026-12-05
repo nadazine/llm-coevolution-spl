@@ -1,0 +1,262 @@
+2025-04-14 19:13:48 - INFO - Application started.
+2025-04-14 19:13:50 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:13:50 - INFO - Response received from LLM.
+2025-04-14 19:13:50 - INFO - Response parsed
+2025-04-14 19:13:50 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_6/result.csv
+2025-04-14 19:13:50 - INFO - Validation failed: Issues found in code generation output:
+File 'features/BasicWallsMovement/jab/ModuleBot.java' in 'new_classes' has empty content.
+File 'features/KeyboardMovement/jab/ModuleBot.java' in 'modified_classes' has empty content.
+File 'features/KeyboardMovement/jab/movement/KeyboardMovement.java' in 'modified_classes' has empty content.
+File 'features/Movement/ModuleBot.java' in 'modified_classes' has empty content.
+File 'model.xml' in 'modified_classes' has empty content.
+2025-04-14 19:13:57 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:13:57 - INFO - Response received from LLM.
+2025-04-14 19:13:57 - INFO - Response parsed
+2025-04-14 19:13:57 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_6/result.csv
+2025-04-14 19:13:57 - INFO - Validation failed: Issues found in code generation output:
+File 'features/BasicWallsMovement/jab/ModuleBot.java' in 'new_classes' has empty content.
+File 'features/BasicRandomMovement/jab/ModuleBot.java' in 'new_classes' has empty content.
+File 'features/WallsMovementWithWallSmoothing/jab/ModuleBot.java' in 'new_classes' has empty content.
+File 'features/BasicPerpendicularMovement/jab/ModuleBot.java' in 'new_classes' has empty content.
+File 'features/PerpendicularMovement/jab/ModuleBot.java' in 'new_classes' has empty content.
+File 'features/TimeBasedRandomMovement/jab/ModuleBot.java' in 'new_classes' has empty content.
+File 'features/RaikoMovement/jab/ModuleBot.java' in 'new_classes' has empty content.
+File 'features/StopAndGoMovement/jab/ModuleBot.java' in 'new_classes' has empty content.
+File 'features/EnemyDodgingMovement/jab/ModuleBot.java' in 'new_classes' has empty content.
+File 'features/CornerMovement/jab/ModuleBot.java' in 'new_classes' has empty content.
+File 'features/Movement/jab/ModuleBot.java' in 'new_classes' has empty content.
+File 'features/MinimumRiskMovement/jab/ModuleBot.java' in 'new_classes' has empty content.
+File 'features/DistancingMovement/jab/ModuleBot.java' in 'new_classes' has empty content.
+File 'features/PerpendicularMirrorMovement/jab/ModuleBot.java' in 'new_classes' has empty content.
+File 'features/PointReflectionMirrorMovement/jab/ModuleBot.java' in 'new_classes' has empty content.
+File 'features/HorizontalMirrorMovement/jab/ModuleBot.java' in 'new_classes' has empty content.
+File 'features/RelativeMirrorMovement/jab/ModuleBot.java' in 'new_classes' has empty content.
+File 'features/OscillatorMovement/jab/ModuleBot.java' in 'new_classes' has empty content.
+File 'features/LinearRammingMovement/jab/ModuleBot.java' in 'new_classes' has empty content.
+File 'features/CircularRammingMovement/jab/ModuleBot.java' in 'new_classes' has empty content.
+File 'features/ButterflyMovement/jab/ModuleBot.java' in 'new_classes' has empty content.
+File 'features/HeadOnRammingMovement/jab/ModuleBot.java' in 'new_classes' has empty content.
+File 'features/AntiGravityMovement/jab/ModuleBot.java' in 'new_classes' has empty content.
+File 'features/RandomAreaMovement/jab/ModuleBot.java' in 'new_classes' has empty content.
+File 'features/HeadOnTargeting/jab/targeting/HeadOnTargeting.java' in 'new_classes' has empty content.
+File 'features/MouseTargeting/jab/ModuleBot.java' in 'modified_classes' has empty content.
+File 'features/MouseTargeting/jab/targeting/MouseTargeting.java' in 'modified_classes' has empty content.
+2025-04-14 19:14:04 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:14:04 - INFO - Response received from LLM.
+2025-04-14 19:14:04 - INFO - Response parsed
+2025-04-14 19:14:04 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_6/result.csv
+2025-04-14 19:14:04 - INFO - Validation failed: Issues found in code generation output:
+File 'features/BasicsWallsMovement/jab/BaseWallsMovement.java' in 'new_classes' has empty content.
+File 'features/BasicRandomWallsMovement/jab/BasicRandomWallsMovement.java' in 'new_classes' has empty content.
+File 'features/WallsMovementWithWallSmoothing/jab/WallsMovementWithWallSmoothing.java' in 'new_classes' has empty content.
+File 'features/BasicPerpendicularMovement/jab/BasicPerpendicularMovement.java' in 'new_classes' has empty content.
+File 'features/PerpendicularMovement/jab/PerpendicularMovement.java' in 'new_classes' has empty content.
+File 'features/TimeBasedRandomMovement/jab/TimeBasedRandomMovement.java' in 'new_classes' has empty content.
+File 'features/RaikoMovement/jab/RaikoMovement.java' in 'new_classes' has empty content.
+File 'features/StopAndGoMovement/jab/StopAndGoMovement.java' in 'new_classes' has empty content.
+File 'features/EnemyDodgingMovement/jab/EnemyDodgingMovement.java' in 'new_classes' has empty content.
+File 'features/CornerMovement/jab/CornerMovement.java' in 'new_classes' has empty content.
+File 'features/MovementFeatures/Movement.java' in 'new_classes' has empty content.
+File 'features/MinimumRiskMovement/jab/MinimumRiskMovement.java' in 'new_classes' has empty content.
+File 'features/DistancingMovement/jab/DistancingMovement.java' in 'new_classes' has empty content.
+File 'features/PerpendicularMirrorMovement/jab/PerpendicularMirrorMovement.java' in 'new_classes' has empty content.
+File 'features/PointReflectionMirrorMovement/jab/PointReflectionMirrorMovement.java' in 'new_classes' has empty content.
+File 'features/HorizontalMirrorMovement/jab/HorizontalMirrorMovement.java' in 'new_classes' has empty content.
+File 'features/RelativeMirrorMovement/jab/RelativeMirrorMovement.java' in 'new_classes' has empty content.
+File 'features/OscillatorMovement/jab/OscillatorMovement.java' in 'new_classes' has empty content.
+File 'features/LinearRammingMovement/jab/LinearRammingMovement.java' in 'new_classes' has empty content.
+File 'features/CircularRammingMovement/jab/CircularRammingMovement.java' in 'new_classes' has empty content.
+File 'features/ButterflyMovement/jab/ButterflyMovement.java' in 'new_classes' has empty content.
+File 'features/HeadOnRammingMovement/jab/HeadOnRammingMovement.java' in 'new_classes' has empty content.
+File 'features/AntiGravityMovement/jab/AntiGravityMovement.java' in 'new_classes' has empty content.
+File 'features/RandomAreaMovement/jab/RandomAreaMovement.java' in 'new_classes' has empty content.
+File 'features/HeadOnTargeting/jab/HeadOnTargeting.java' in 'new_classes' has empty content.
+File 'features/MouseTargeting/jab/MouseTargetingModuleBot.java' in 'new_classes' has empty content.
+File 'features/MouseTargeting/jab/MouseTargeting.java' in 'new_classes' has empty content.
+File ' features/MovementFeatures/Movement.java' in 'modified_classes' has empty content.
+2025-04-14 19:14:12 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:14:12 - INFO - Response received from LLM.
+2025-04-14 19:14:12 - INFO - Response parsed
+2025-04-14 19:14:12 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_6/result.csv
+2025-04-14 19:14:12 - INFO - Validation failed: Issues found in code generation output:
+File 'features/BasicsWallsMovement/jab/movement/BaseWallsMovement.java' in 'new_classes' has empty content.
+File 'features/BasicRandomMovement/jab/movement/BasicRandomMovement.java' in 'new_classes' has empty content.
+File 'features/WallsMovementWithWallSmoothing/jab/movement/WallsMovementWithWallSmoothing.java' in 'new_classes' has empty content.
+File 'features/BasicPerpendicularMovement/jab/movement/BasicPerpendicularMovement.java' in 'new_classes' has empty content.
+File 'features/PerpendicularMovement/jab/movement/PerpendicularMovement.java' in 'new_classes' has empty content.
+File 'features/TimedRandomWallsMovement/jab/movement/TimeBasedRandomMovement.java' in 'new_classes' has empty content.
+File 'features/RaikoMovement/jab/movement/RaikoMovement.java' in 'new_classes' has empty content.
+File 'features/StopAndGoMovement/jab/movement/StopAndGoMovement.java' in 'new_classes' has empty content.
+File 'features/EnemyDodgingMovement/jab/movement/EnemyDodgingMovement.java' in 'new_classes' has empty content.
+File 'features/CornerMovement/jab/movement/CornerMovement.java' in 'new_classes' has empty content.
+File 'features/RandomAreaMovement/jab/movement/RandomAreaMovement.java' in 'new_classes' has empty content.
+File 'features/MinimumRiskMovement/jab/movement/MinimumRiskMovement.java' in 'new_classes' has empty content.
+File 'features/DistancingMovement/jab/movement/DistancingMovement.java' in 'new_classes' has empty content.
+File 'features/PerpendicularMirrorMovement/jab/movement/PerpendicularMirrorMovement.java' in 'new_classes' has empty content.
+File 'features/PointReflectionMirrorMovement/jab/movement/PointReflectionMirrorMovement.java' in 'new_classes' has empty content.
+File 'features/HorizontalMirrorMovement/jab/movement/HorizontalMirrorMovement.java' in 'new_classes' has empty content.
+File 'features/RelativeMirrorMovement/jab/movement/RelativeMirrorMovement.java' in 'new_classes' has empty content.
+File 'features/OscillatorMovement/jab/movement/OscillatorMovement.java' in 'new_classes' has empty content.
+File 'features/LinearRammingMovement/jab/movement/LinearRammingMovement.java' in 'new_classes' has empty content.
+File 'features/CircularRammingMovement/jab/movement/CircularRammingMovement.java' in 'new_classes' has empty content.
+File 'features/ButterflyMovement/jab/movement/ButterflyMovement.java' in 'new_classes' has empty content.
+File 'features/HeadOnRammingMovement/jab/movement/HeadOnRammingMovement.java' in 'new_classes' has empty content.
+File 'features/AntiGravityMovement/jab/movement/AntiGravityMovement.java' in 'new_classes' has empty content.
+File 'features/HeadOnTargeting/jab/targeting/HeadOnTargeting.java' in 'new_classes' has empty content.
+File 'features/MouseTargeting/jab/MouseTargetingModuleBot.java' in 'new_classes' has empty content.
+File 'features/MouseTargeting/jab/MouseTargeting.java' in 'new_classes' has empty content.
+File 'features/ModuleBot.java' in 'modified_classes' has empty content.
+File 'features/MouseTargeting/jab/ModuleBot.java' in 'modified_classes' has empty content.
+File 'features/MouseTargeting/jab/targeting/MouseTargeting.java' in 'modified_classes' has empty content.
+2025-04-14 19:14:29 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:14:29 - INFO - Response received from LLM.
+2025-04-14 19:14:29 - INFO - Response parsed
+2025-04-14 19:14:29 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_6/result.csv
+2025-04-14 19:14:29 - INFO - Validation failed: Issues found in code generation output:
+File 'features/BasicsWallsMovement/jab/movement/BaseWallsMovement.java' in 'new_classes' has empty content.
+File 'features/BasicWallsMovement/jab/movement/BasicWallsMovement.java' in 'new_classes' has empty content.
+File 'features/WallsMovementWithWallSmoothing/jab/movement/WallsMovementWithWallSmoothing.java' in 'new_classes' has empty content.
+File 'features/BasicPerpendicularMovement/jab/movement/BasicPerpendicularMovement.java' in 'new_classes' has empty content.
+File 'features/PerpendicularMovement/jab/movement/PerpendicularMovement.java' in 'new_classes' has empty content.
+File 'features/TimeBasedRandomMovement/jab/movement/TimeBasedRandomMovement.java' in 'new_classes' has empty content.
+File 'features/RaikoMovement/jab/movement/RaikoMovement.java' in 'new_classes' has empty content.
+File 'features/StopAndGoMovement/jab/movement/StopAndGoMovement.java' in 'new_classes' has empty content.
+File 'features/EnemyDodgingMovement/jab/movement/EnemyDodgingMovement.java' in 'new_classes' has empty content.
+File 'features/CornerMovement/jab/movement/CornerMovement.java' in 'new_classes' has empty content.
+File 'features/MovementFeatures/Movement.java' in 'new_classes' has empty content.
+File 'features/MinimumRiskMovement/jab/movement/MinimumRiskMovement.java' in 'new_classes' has empty content.
+File 'features/DistancingMovement/jab/movement/DistancingMovement.java' in 'new_classes' has empty content.
+File 'features/PerpendicularMirrorMovement/jab/movement/PerpendicularMirrorMovement.java' in 'new_classes' has empty content.
+File 'features/PointReflectionMirrorMovement/jab/movement/PointReflectionMirrorMovement.java' in 'new_classes' has empty content.
+File 'features/HorizontalMirrorMovement/jab/movement/HorizontalMirrorMovement.java' in 'new_classes' has empty content.
+File 'features/RelativeMirrorMovement/jab/movement/RelativeMirrorMovement.java' in 'new_classes' has empty content.
+File 'features/OscillatorMovement/jab/movement/OscillatorMovement.java' in 'new_classes' has empty content.
+File 'features/LinearRammingMovement/jab/movement/LinearRammingMovement.java' in 'new_classes' has empty content.
+File 'features/CircularRammingMovement/jab/movement/CircularRammingMovement.java' in 'new_classes' has empty content.
+File 'features/ButterflyMovement/jab/movement/ButterflyMovement.java' in 'new_classes' has empty content.
+File 'features/HeadOnRammingMovement/jab/movement/HeadOnRammingMovement.java' in 'new_classes' has empty content.
+File 'features/AntiGravityMovement/jab/movement/AntiGravityMovement.java' in 'new_classes' has empty content.
+File 'features/RandomAreaMovement/jab/movement/RandomAreaMovement.java' in 'new_classes' has empty content.
+File 'features/HeadOnTargeting/jab/targeting/HeadOnTargeting.java' in 'new_classes' has empty content.
+File 'features/MouseTargeting/jab/targeting/MouseTargeting.java' in 'new_classes' has empty content.
+File 'features/ModuleBot.java' in 'modified_classes' has empty content.
+File 'features/MouseTargeting/jab/ModuleBot.java' in 'modified_classes' has empty content.
+File 'features/MouseTargeting/jab/targeting/MouseTargeting.java' in 'modified_classes' has empty content.
+2025-04-14 19:14:45 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:14:45 - INFO - Response received from LLM.
+2025-04-14 19:14:45 - INFO - Response parsed
+2025-04-14 19:14:45 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_6/result.csv
+2025-04-14 19:14:45 - INFO - Validation failed: Issues found in code generation output:
+File 'features/BasicWallsMovement/jab/movement/BaseWallsMovement.java' in 'new_classes' has empty content.
+File 'features/RandomWallsMovement/jab/movement/BasicRandomMovement.java' in 'new_classes' has empty content.
+File 'features/RaikoMovement/jab/movement/RaikoMovement.java' in 'new_classes' has empty content.
+File 'features/StopAndGoMovement/jab/movement/StopAndGoMovement.java' in 'new_classes' has empty content.
+File 'features/EnemyDodgingMovement/jab/movement/EnemyDodgingMovement.java' in 'new_classes' has empty content.
+File 'features/CornerMovement/jab/movement/CornerMovement.java' in 'new_classes' has empty content.
+File 'features/RandomAreaMovement/jab/movement/RandomAreaMovement.java' in 'new_classes' has empty content.
+File 'features/MovementFeatures/Movement.java' in 'new_classes' has empty content.
+File 'features/RiskMovementFeatures/WallsMovementWithWallSmoothing.java' in 'new_classes' has empty content.
+File 'features/RelativeMovementFeatures/PerpendicularMovement.java' in 'new_classes' has empty content.
+File 'features/OscillatorFeatures/OscillatorMovement.java' in 'new_classes' has empty content.
+File 'features/minimumRiskMovementFeatures/LinearMovementWithWallSmoothing.java' in 'new_classes' has empty content.
+File 'features/MinimumRiskMovementFeatures/MinimumRiskMovement.java' in 'new_classes' has empty content.
+File 'features/MouseTargetingFeatures/DistancingMovement.java' in 'new_classes' has empty content.
+File 'features/DistancingFeatures/OscillatorMovement.java' in 'new_classes' has empty content.
+File 'features/WidthFeatures/RiskReductionStrategy.java' in 'new_classes' has empty content.
+File 'features/ButterflyInstallationFeatures/AntiGravityMovement.java' in 'new_classes' has empty content.
+File 'features/ButterflyInstallationFeatures/RelativePerpendicularStructure.java' in 'new_classes' has empty content.
+File 'features/HeadOnRammingFeatures/OscillatorMovement.java' in 'new_classes' has empty content.
+File 'features/RandomAreaMovementFeatures/BaseCornerMovement.java' in 'new_classes' has empty content.
+File 'features/ButterflyInstallationFeatures/AntiGravityOscillator.java' in 'new_classes' has empty content.
+File 'features/PerpendicularInstallationFeatures/AntiGravityReflectAndMove.java' in 'new_classes' has empty content.
+File 'features/HeaderFeatures/CirclePointAndRelativeMovementCyle.java' in 'new_classes' has empty content.
+File 'features/HeaderFeatures/RadixSortStructure.java' in 'new_classes' has empty content.
+File 'features/ModuleBot.java' in 'modified_classes' has empty content.
+File 'features/MouseTargeting/jab/ModuleBot.java' in 'modified_classes' has empty content.
+File 'features/MouseTargeting/jab/targeting/MouseTargeting.java' in 'modified_classes' has empty content.
+2025-04-14 19:14:57 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:14:57 - INFO - Response received from LLM.
+2025-04-14 19:14:57 - INFO - Response parsed
+2025-04-14 19:14:57 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_6/result.csv
+2025-04-14 19:14:57 - INFO - Validation failed: Issues found in code generation output:
+File 'features/WallsMovement/jab/WallsMovement.java' in 'new_classes' has empty content.
+File 'features/RandomMovement/jab/RandomMovement.java' in 'new_classes' has empty content.
+File 'features/RaikoGame/jab/RaikoGame.java' in 'new_classes' has empty content.
+File 'features/StopAndGoGame/jab/StopAndGoGame.java' in 'new_classes' has empty content.
+File 'features/EnemyDodgingGame/jab/EnemyDodgingGame.java' in 'new_classes' has empty content.
+File 'features/CornerGame/jab/CornerGame.java' in 'new_classes' has empty content.
+File 'features/RandomAreaGame/jab/RandomAreaGame.java' in 'new_classes' has empty content.
+File 'features/Movement.jab/Movement.java' in 'new_classes' has empty content.
+File 'features/WallsMovementWithWallSmoothing.java' in 'new_classes' has empty content.
+File 'features/RiskReductionStrategy.java' in 'new_classes' has empty content.
+File 'features/OscillatorMovementGame/jab/OscillatorMovementGame.java' in 'new_classes' has empty content.
+File 'features/BasicMinimumRisk/java/MinimumRiskGame.java' in 'new_classes' has empty content.
+File 'features/MinimumRiskGameStrategy/java/MinimumRiskGameStrategy.java' in 'new_classes' has empty content.
+File 'features/Distancing 雷 jugar/DistancingGame.java' in 'new_classes' has empty content.
+File 'features/OscillatorGame/java/OscillatorGame.java' in 'new_classes' has empty content.
+File 'features/AntiGravityRelativeMovement/java/AntiGravityRelativeMovement.java' in 'new_classes' has empty content.
+File 'features/AntiGravityOscillator.java' in 'new_classes' has empty content.
+File 'features/OscillatorCollection/Game/relativeOscillatorGame.java' in 'new_classes' has empty content.
+File 'features/CircleAndExtensionGame/java/CircleAndExtensionGame.java' in 'new_classes' has empty content.
+File 'features/RiskReductionStringAnalysisGame/java/RiskReductionStringAnalysisGame.java' in 'new_classes' has empty content.
+File 'features/BasicModuleBot.java' in 'modified_classes' has empty content.
+File 'features/BasicModuleBotCritter.java' in 'modified_classes' has empty content.
+2025-04-14 19:15:05 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:15:05 - INFO - Response received from LLM.
+2025-04-14 19:15:05 - INFO - Response parsed
+2025-04-14 19:15:05 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_6/result.csv
+2025-04-14 19:15:05 - INFO - Validation failed: Issues found in code generation output:
+File 'features/RandomWallAvoidance/java/RandomWallAvoidance.java' in 'new_classes' has empty content.
+File 'features/WallFollowing/java/WallFollowing.java' in 'new_classes' has empty content.
+File 'features/MousePositionMitigation/java/MousePositionMitigation.java' in 'new_classes' has empty content.
+File 'features/AvoidDynamicGame/java/AvoidDynamicGame.java' in 'new_classes' has empty content.
+File 'features/StaticPositionMitigation/java/StaticPositionMitigation.java' in 'new_classes' has empty content.
+File 'features/TurnGame/java/TurnGame.java' in 'new_classes' has empty content.
+File 'features/StaticFollowGame/java/StaticFollowGame.java' in 'new_classes' has empty content.
+File 'features/ChaseGame/java/ChaseGame.java' in 'new_classes' has empty content.
+File 'features/ProfileGame/java/ProfileGame.java' in 'new_classes' has empty content.
+File 'features/QuickDogFeature/Game.java' in 'new_classes' has empty content.
+File 'features/AmpleSquareFeatures/AntiGravity.java' in 'new_classes' has empty content.
+File 'features/BasicModuleBot.java' in 'modified_classes' has empty content.
+File 'features/BasicModuleBotCritter.java' in 'modified_classes' has empty content.
+2025-04-14 19:15:13 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:15:13 - INFO - Response received from LLM.
+2025-04-14 19:15:13 - INFO - Response parsed
+2025-04-14 19:15:13 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_6/result.csv
+2025-04-14 19:15:13 - INFO - Validation failed: Issues found in code generation output:
+File 'features/FreeStyleMovement/java/RandomWallAvoidance.java' in 'new_classes' has empty content.
+File 'features/PathFollowingMovement/java/WallFollowing.java' in 'new_classes' has empty content.
+File 'features/AggressiveMousePositionMitigation/java/MousePositionMitigation.java' in 'new_classes' has empty content.
+File 'features/AvoidDynamicGame/java/AvoidDynamicGame.java' in 'new_classes' has empty content.
+File 'features/StaticPositionMitigationInline/java/StaticPositionMitigation.java' in 'new_classes' has empty content.
+File 'features/TurnAroundMovement/java/TurnGame.java' in 'new_classes' has empty content.
+File 'features/StaticFollowGameDynamic/java/StaticFollowGame.java' in 'new_classes' has empty content.
+File 'features/BasicChaseMovement/java/ChaseGame.java' in 'new_classes' has empty content.
+File 'features/ProfileGameInPlace/java/ProfileGame.java' in 'new_classes' has empty content.
+File 'features/QuickDogFeature87/java/QuickDogFeature.java' in 'new_classes' has empty content.
+File 'features/GravityResistance/AntiGravity.java' in 'new_classes' has empty content.
+File 'features/ModuleBotInModuleBot.java' in 'modified_classes' has empty content.
+File 'features/ModuleBotCritterInModuleBotCritter.java' in 'modified_classes' has empty content.
+2025-04-14 19:15:21 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:15:21 - INFO - Response received from LLM.
+2025-04-14 19:15:21 - INFO - Response parsed
+2025-04-14 19:15:21 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_6/result.csv
+2025-04-14 19:15:21 - INFO - Validation failed: Issues found in code generation output:
+File 'new/MouseFollowingTheme.java' in 'new_classes' has empty content.
+File 'new/UserLineSelectionOut.java' in 'new_classes' has empty content.
+File 'new/TabLeaderSeparation.java' in 'new_classes' has empty content.
+File 'new/CommandFocus.java' in 'new_classes' has empty content.
+File 'new/PortraitMode.java' in 'new_classes' has empty content.
+File 'new/AntiGravityBuffers.java' in 'new_classes' has empty content.
+File 'models/init/Avon TracksEnabledFootballGame.java' in 'new_classes' has empty content.
+File 'models/init/Save cacheWith/ModelCacheBase.java' in 'new_classes' has empty content.
+File 'models/init/convenienceаксим vận средSummaryOnece.java' in 'new_classes' has empty content.
+File 'models/init/modelAssemblyTargetingW All.java' in 'new_classes' has empty content.
+File 'initStringNotifierBootstrap.java' in 'new_classes' has empty content.
+File 'features/InitModulesBotInterfacingBotWithModule.java' in 'modified_classes' has empty content.
+2025-04-14 19:15:29 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:15:29 - INFO - Response received from LLM.
+2025-04-14 19:15:29 - INFO - Response parsed
+2025-04-14 19:15:29 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_6/result.csv
+2025-04-14 19:15:29 - INFO - Total token count after all retries: 110483
+2025-04-14 19:15:29 - INFO - Total prompts sent: 11

@@ -1,0 +1,1 @@
+public class ModuleBot extends Module {\n SelectEnemy selectedSelectEnemy = new CircularTargetingSelectEnemy(this);\n}

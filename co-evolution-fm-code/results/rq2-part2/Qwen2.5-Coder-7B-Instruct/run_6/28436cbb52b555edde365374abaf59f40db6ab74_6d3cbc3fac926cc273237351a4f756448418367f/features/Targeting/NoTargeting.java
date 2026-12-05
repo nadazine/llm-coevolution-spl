@@ -1,0 +1,1 @@
+package jab; public class NoTargeting implements Targeting { public void target(Module bot) { // Implementation for NoTargeting } }

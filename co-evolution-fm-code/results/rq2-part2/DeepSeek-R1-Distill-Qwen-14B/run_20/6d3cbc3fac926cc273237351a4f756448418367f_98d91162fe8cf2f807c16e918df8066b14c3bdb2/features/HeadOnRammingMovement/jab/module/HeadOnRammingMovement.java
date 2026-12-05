@@ -1,0 +1,1 @@
+package jab.module; public class HeadOnRammingMovement extends Movement { public HeadOnRammingMovement(Module bot) { super(bot); } public void move() { bot.dx = bot.enemy.x - bot.x; bot.dy = bot.enemy.y - bot.y; } }

@@ -1,0 +1,1 @@
+package jab; import jab.movement.PerpendicularMovement; public class ModuleBot extends Module { Movement movement = new PerpendicularMovement(this); }

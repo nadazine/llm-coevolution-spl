@@ -1,0 +1,1 @@
+package jab.module;\n\npublic class MouseTargeting {\n    // Removed feature\n}

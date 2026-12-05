@@ -1,0 +1,13 @@
+package jab.movement;
+
+import jab.module.Movement;
+
+public class BasicWallsMovement extends Movement {
+    public BasicWallsMovement(Module bot) {
+        super(bot);
+    }
+
+    public void move() {
+        // Implementation for Basic Walls Movement
+    }
+}

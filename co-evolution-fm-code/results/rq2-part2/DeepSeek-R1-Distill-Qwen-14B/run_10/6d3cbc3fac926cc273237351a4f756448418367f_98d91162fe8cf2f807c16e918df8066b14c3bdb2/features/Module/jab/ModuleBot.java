@@ -1,0 +1,1 @@
+package jab; import jab.movement.*; public class ModuleBot extends Module { Movement movement; public ModuleBot() { movement = new KeyboardMovement(this); } public void setMovement(Movement m) { movement = m; } public void move() { movement.move(); } }

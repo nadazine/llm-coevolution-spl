@@ -1,0 +1,1 @@
+package jab.targeting;\n\npublic class PatternMatching {\n    // Pattern matching targeting behavior class\n}

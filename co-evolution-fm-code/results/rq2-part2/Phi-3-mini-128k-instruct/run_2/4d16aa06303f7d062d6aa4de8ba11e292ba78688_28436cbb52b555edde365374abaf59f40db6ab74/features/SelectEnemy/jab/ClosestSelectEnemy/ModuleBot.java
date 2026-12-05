@@ -1,0 +1,1 @@
+package jab.selectEnemy;\n\npublic class ModuleBot extends Module {\n    private SelectEnemy pSelectEnemy = new ClosestSelectEnemy(this);\n    // Additional logic may be required to integrate new features/alternatives\n}\n

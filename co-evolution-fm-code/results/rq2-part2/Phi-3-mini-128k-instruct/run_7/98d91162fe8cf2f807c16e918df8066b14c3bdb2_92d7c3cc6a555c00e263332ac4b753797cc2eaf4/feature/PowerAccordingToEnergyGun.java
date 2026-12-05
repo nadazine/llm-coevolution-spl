@@ -1,0 +1,1 @@
+public class PowerAccordingToEnergyGun implements Gun { ... }

@@ -1,0 +1,1 @@
+public class Radar extends Module { /* Updated to represent 'FancyRadar' and other variations */ }

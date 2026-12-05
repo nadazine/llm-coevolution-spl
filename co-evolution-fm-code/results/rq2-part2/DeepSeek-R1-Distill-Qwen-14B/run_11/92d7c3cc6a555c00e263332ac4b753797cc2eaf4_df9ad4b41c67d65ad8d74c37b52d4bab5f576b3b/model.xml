@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robotAbstractSyntax> 
+    <alt abstract="true" mandatory="true" name="Targeting">
+        <choice>
+            <feature name="CircularTargeting" />
+            <feature name="AngularTargeting" />
+            <feature name="AreaTargeting" />
+            <feature name="GuessFactorTargeting" />
+            <feature name="MouseTargeting" />
+            <feature name="NoTargeting" />
+            <feature name="PointBlankTargeting" />
+            <feature name="PatternMatching" />
+            <feature name="SymbolicPatternMatcher" />
+        </choice>
+    </alt>
+    <alt abstract="true" mandatory="true" name="Radar">
+        <choice>
+            <feature name="BaseRadar" />
+            <feature name="FancyRadar" />
+            <feature name="SpinningRadar" />
+            <feature name="SpotlightLock" />
+        </choice>
+    </alt>
+    <alt abstract="true" mandatory="true" name="Gun">
+        <choice>
+            <feature name="BasicGun" />
+            <feature name="MaximumPowerGun" />
+            <feature name="MinimumPowerGun" />
+            <feature name="FireWhenEnemyCloseGun" />
+            <feature name="CeaseFireGun" />
+            <feature name="PowerAccordingToEnergyGun" />
+            <feature name="PowerAccordingToEnemyEnergyGun" />
+            <feature name="PatternMatchingGun" />
+        </choice>
+    </alt>
+    <alt abstract="true" mandatory="true" name="Movement">
+        <choice>
+            <feature name="WallsMovementWithWallSmoothing" />
+            <feature name="BasicRandomMovement" />
+            <feature name="AntiGravityMovement" />
+            <feature name="StopAndGoMovement" />
+            <feature name="EnemyDodgingMovement" />
+            <feature name="CornerMovement" />
+            <feature name="DistancingMovement" />
+            <feature name="KeyboardMovement" />
+            <feature name="RaikoMovement" />
+            <feature name="CircularRammingMovement" />
+            <feature name="LinearRammingMovement" />
+        </choice>
+    </alt>
+    <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <choice>
+            <feature name="ClosestSelectEnemy" />
+            <feature name="WeakestSelectEnemy" />
+            <feature name="StrongestSelectEnemy" />
+            <feature name="LeaderSelectEnemy" />
+            <feature name="LastScannedSelectEnemy" />
+            <feature name="GuessFactorTargeting" />
+        </choice>
+    </alt>
+</robotAbstractSyntax>

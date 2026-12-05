@@ -1,0 +1,86 @@
+2025-04-15 04:35:13 - INFO - Application started.
+2025-04-15 04:35:17 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:35:17 - INFO - Response received from LLM.
+2025-04-15 04:35:17 - INFO - Response parsed
+2025-04-15 04:35:17 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_19/result.csv
+2025-04-15 04:35:17 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/></alt>
+        <alt abstract="true" mandatory="true" name="TheInfinityLockRadar">
+          <feature name="WidthLock"/></alt>
+        <alt abstract="true" mandatory="true" name="TurnMultiplierLock">
+          <feature name="LazyLock"/>
+          <feature name="SpotlightLock"/>
+          <feature name="FancyRadar"/>
+          <feature name="FactorLock"/>
+          <feature name="MouseRadar"/>
+        </alt>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/></alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="NoMovement"/></alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="WeakestSelectEnemy"/></alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/></alt>
+    </and>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/></featureModel>
+2025-04-15 04:35:17 - INFO - Validation failed: Malformed XML detected in 'result' at line 17, column 8:
+      <<<PROBLEM HERE>>/alt>
+Original error: mismatched tag: line 17, column 8
+2025-04-15 04:35:22 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:35:22 - INFO - Response received from LLM.
+2025-04-15 04:35:22 - INFO - Response parsed
+2025-04-15 04:35:22 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_19/result.csv
+2025-04-15 04:35:22 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <feature name="NoMovement"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="WeakestSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+      </alt>
+    </and>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-15 04:35:22 - INFO - Successful validation
+2025-04-15 04:35:22 - INFO - Total token count: 6834
+2025-04-15 04:35:22 - INFO - Total prompts sent: 2
+2025-04-15 04:35:22 - INFO - XML file saved: results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_19/result_4d16aa06303f7d062d6aa4de8ba11e292ba78688_28436cbb52b555edde365374abaf59f40db6ab74.xml

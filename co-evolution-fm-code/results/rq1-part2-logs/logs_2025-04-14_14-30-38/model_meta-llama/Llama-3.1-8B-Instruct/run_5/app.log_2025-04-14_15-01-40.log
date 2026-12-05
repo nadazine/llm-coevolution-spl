@@ -1,0 +1,175 @@
+2025-04-14 15:01:41 - INFO - Application started.
+2025-04-14 15:06:41 - INFO - Retrying request to /chat/completions in 0.404541 seconds
+2025-04-14 15:06:47 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 15:06:47 - INFO - Response received from LLM.
+2025-04-14 15:06:47 - INFO - Response parsed
+2025-04-14 15:06:47 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_5/result.csv
+2025-04-14 15:06:47 - INFO - <featureModel>
+    <properties/>
+    <struct>
+        <and mandatory="true" name="Module">
+            <alt abstract="true" mandatory="true" name="Radar">
+                <feature name="SpinningRadar" changeDate="To Repair" seamLine="Line 1" HtmlComment="javadoc"/>
+                <feature name="MouseRadar" rel="Server Rel"/>
+            </alt>
+            <alt abstract="true" mandatory="true" name="Targeting">
+                <feature name="HeadOnTargeting" changeDate="2180659222" seamLine="Line 2" HtmlComment="javadoc"/>
+                <feature name="LinearTargeting" changeDate="2000504566" seamLine="Line 3"/>
+                <feature name="MouseTargeting" changeDate="1088382459" seamLine="" HtmlComment="javadoc"/>
+            </alt>
+            <alt abstract="true" mandatory="true" name="Movement">
+                <!-- Update feature names and attribute values below -->
+                <feature name="CeaseFire" seamLine="" HtmlComment="Rename Of Features Initiated Here"/>
+                <feature name="KeyboardMovement" HtmlComment="No Change Initiated Here" changeDate="0742361314" seamLine=""/>
+            </alt>
+            <alt abstract="true" mandatory="true" name="SelectEnemy">
+                <feature name="StrongestSelectEnemy" HtmlComment="Feature repeal was not necessary here" seamLine="Variable Presentation #" changeDate="2132094758"/>
+                <feature name="WeakestSelectEnemy" HtmlComment="Javadoc Suspended" seamLine="This is Some Line"/>
+                <feature name="ClosestSelectEnemy" seamLine="Duration"/>
+            </alt>
+            <alt abstract="true" mandatory="true" name="Gun">
+                <feature name="MaximumPowerGun" seamLine="" HtmlComment="Fix Float neglected Quantum Scripts" changeDate="1013402434"/>
+                <feature name="CeaseFireGun" seamLine="This is another Line" HtmlComment="Fix Begin planned previous design" HtmlComment="the class masih granite" changeDate="1855404455"/>
+                <feature name="MouseClickGun" HtmlComment="Hardware differs quot Feedback working '/ Pref" seamLine="line is found line " HtmlComment="There is a point translation" changeDate="1572472614"/>
+            </alt>
+        </and>
+    </struct>
+    <constraints>
+    </constraints>
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+    <comments/>
+    <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-14 15:06:47 - INFO - Validation failed: Malformed XML detected in 'result' at line 26, column 125:
+                <feature name="CeaseFireGun" seamLine="This is another Line" HtmlComment="Fix Begin planned previous design"<<PROBLEM HERE>> HtmlComment="the class masih granite" changeDate="1855404455"/>
+Original error: duplicate attribute: line 26, column 125
+2025-04-14 15:06:52 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 15:06:52 - INFO - Response received from LLM.
+2025-04-14 15:06:52 - INFO - Response parsed
+2025-04-14 15:06:52 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_5/result.csv
+2025-04-14 15:06:52 - INFO - <featureModel>
+    <properties/>
+    <struct>
+        <and mandatory="true" name="Module">
+            <alt abstract="true" mandatory="true" name="Radar">
+                <feature name="SpinningRadar" changeDate="To Repair" seamLine="Line 1" HtmlComment="javadoc"/>
+                <feature name="MouseRadar" rel="Server Rel"/>
+            </alt>
+            <alt abstract="true" mandatory="true" name="Targeting">
+                <feature name="HeadOnTargeting" changeDate="2180659222" seamLine="Line 2" HtmlComment="javadoc"/>
+                <feature name="LinearTargeting" changeDate="2000504566" seamLine="Line 3"/>
+                <feature name="MouseTargeting" changeDate="1088382459" seamLine="" HtmlComment="javadoc"/>
+            </alt>
+            <alt abstract="true" mandatory="true" name="Movement">
+                <!-- Update feature names and attribute values below -->
+                <feature name="CeaseFire" seamLine="" HtmlComment="Rename Of Features Initiated Here"/>
+                <feature name="KeyboardMovement" HtmlComment="No Change Initiated Here" changeDate="0742361314" seamLine=""/>
+            </alt>
+            <alt abstract="true" mandatory="true" name="SelectEnemy">
+                <feature name="StrongestSelectEnemy" HtmlComment="Feature repeal was not necessary here" seamLine="Variable Presentation #" changeDate="2132094758"/>
+                <feature name="WeakestSelectEnemy" HtmlComment="Javadoc Suspended" seamLine="This is Some Line"/>
+                <feature name="ClosestSelectEnemy" seamLine="Duration"/>
+            </alt>
+            <alt abstract="true" mandatory="true" name="Gun">
+                <feature name="MaximumPowerGun" seamLine="" HtmlComment="Fix Float neglected Quantum Scripts" changeDate="1013402434"/>
+                <feature name="CeaseFireGun" seamLine="This is another Line" HtmlComment="Fix Begin planned previous design"/>
+                <feature name="MouseClickGun" HtmlComment="Hardware differs quot Feedback working '/ Pref" seamLine="line is found line " HtmlComment="There is a point translation" changeDate="1572472614"/>
+            </alt>
+        </and>
+    </struct>
+    <constraints>
+    </constraints>
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+    <comments/>
+    <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-14 15:06:52 - INFO - Validation failed: Malformed XML detected in 'result' at line 27, column 138:
+                <feature name="MouseClickGun" HtmlComment="Hardware differs quot Feedback working '/ Pref" seamLine="line is found line "<<PROBLEM HERE>> HtmlComment="There is a point translation" changeDate="1572472614"/>
+Original error: duplicate attribute: line 27, column 138
+2025-04-14 15:06:57 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 15:06:57 - INFO - Response received from LLM.
+2025-04-14 15:06:57 - INFO - Response parsed
+2025-04-14 15:06:57 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_5/result.csv
+2025-04-14 15:06:57 - INFO - <featureModel>
+    <properties/>
+    <struct>
+        <and mandatory="true" name="Module">
+            <alt abstract="true" mandatory="true" name="Radar">
+                <feature name="SpinningRadar" changeDate="To Repair" seamLine="Line 1" HtmlComment="javadoc"/>
+                <feature name="MouseRadar" rel="Server Rel"/>
+            </alt>
+            <alt abstract="true" mandatory="true" name="Targeting">
+                <feature name="HeadOnTargeting" changeDate="2180659222" seamLine="Line 2" HtmlComment="javadoc"/>
+                <feature name="LinearTargeting" changeDate="2000504566" seamLine="Line 3"/>
+                <feature name="MouseTargeting" changeDate="1088382459" seamLine="" HtmlComment="javadoc"/>
+            </alt>
+            <alt abstract="true" mandatory="true" name="Movement">
+                <!-- Update feature names and attribute values below -->
+                <feature name="CeaseFire" seamLine="" HtmlComment="Rename Of Features Initiated Here"/>
+                <feature name="KeyboardMovement" HtmlComment="No Change Initiated Here" changeDate="0742361314" seamLine=""/>
+            </alt>
+            <alt abstract="true" mandatory="true" name="SelectEnemy">
+                <feature name="StrongestSelectEnemy" HtmlComment="Feature repeal was not necessary here" seamLine="Variable Presentation #" changeDate="2132094758"/>
+                <feature name="WeakestSelectEnemy" HtmlComment="Javadoc Suspended" seamLine="This is Some Line"/>
+                <feature name="ClosestSelectEnemy" seamLine="Duration"/>
+            </alt>
+            <alt abstract="true" mandatory="true" name="Gun">
+                <feature name="MaximumPowerGun" seamLine="" HtmlComment="Fix Float neglected Quantum Scripts" changeDate="1013402434"/>
+                <feature name="CeaseFireGun" seamLine="This is another Line" HtmlComment="Fix Begin planned previous design"/>
+                <feature name="MouseClickGun" seamLine="line is found line" HtmlComment="Hardware differs quot Feedback working '/ Pref" HtmlComment="There is a point translation" changeDate="1572472614"/>
+            </alt>
+        </and>
+    </struct>
+    <constraints>
+    </constraints>
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+    <comments/>
+    <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-14 15:06:57 - INFO - Validation failed: Malformed XML detected in 'result' at line 27, column 137:
+                <feature name="MouseClickGun" seamLine="line is found line" HtmlComment="Hardware differs quot Feedback working '/ Pref"<<PROBLEM HERE>> HtmlComment="There is a point translation" changeDate="1572472614"/>
+Original error: duplicate attribute: line 27, column 137
+2025-04-14 15:07:02 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 15:07:02 - INFO - Response received from LLM.
+2025-04-14 15:07:02 - INFO - Response parsed
+2025-04-14 15:07:02 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_5/result.csv
+2025-04-14 15:07:02 - INFO - <featureModel>
+    <properties/>
+    <struct>
+        <and mandatory="true" name="Module">
+            <alt abstract="true" mandatory="true" name="Radar">
+                <feature name="SpinningRadar" changeDate="To Repair" seamLine="Line 1" HtmlComment="javadoc"/>
+                <feature name="MouseRadar" rel="Server Rel"/>
+            </alt>
+            <alt abstract="true" mandatory="true" name="Targeting">
+                <feature name="HeadOnTargeting" changeDate="2180659222" seamLine="Line 2" HtmlComment="javadoc"/>
+                <feature name="LinearTargeting" changeDate="2000504566" seamLine="Line 3"/>
+                <feature name="MouseTargeting" changeDate="1088382459" seamLine="" HtmlComment="javadoc"/>
+            </alt>
+            <alt abstract="true" mandatory="true" name="Movement">
+                <!-- Update feature names and attribute values below -->
+                <feature name="CeaseFire" seamLine="" HtmlComment="Rename Of Features Initiated Here"/>
+                <feature name="KeyboardMovement" HtmlComment="No Change Initiated Here" changeDate="0742361314" seamLine=""/>
+            </alt>
+            <alt abstract="true" mandatory="true" name="SelectEnemy">
+                <feature name="StrongestSelectEnemy" HtmlComment="Feature repeal was not necessary here" seamLine="Variable Presentation #" changeDate="2132094758"/>
+                <feature name="WeakestSelectEnemy" HtmlComment="Javadoc Suspended" seamLine="This is Some Line"/>
+                <feature name="ClosestSelectEnemy" seamLine="Duration"/>
+            </alt>
+            <alt abstract="true" mandatory="true" name="Gun">
+                <feature name="MaximumPowerGun" seamLine="" HtmlComment="Fix Float neglected Quantum Scripts" changeDate="1013402434"/>
+                <feature name="CeaseFireGun" seamLine="This is another Line" HtmlComment="Fix Begin planned previous design"/>
+                <feature name="MouseClickGun" HtmlComment="Hardware differs quot Feedback working '/ Pref" changeDate="1572472614" seamLine="line is found line"/>
+            </alt>
+        </and>
+    </struct>
+    <constraints>
+    </constraints>
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+    <comments/>
+    <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-14 15:07:02 - INFO - Successful validation
+2025-04-14 15:07:02 - INFO - Total token count: 14407
+2025-04-14 15:07:02 - INFO - Total prompts sent: 4
+2025-04-14 15:07:02 - INFO - XML file saved: results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_5/result_c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec.xml

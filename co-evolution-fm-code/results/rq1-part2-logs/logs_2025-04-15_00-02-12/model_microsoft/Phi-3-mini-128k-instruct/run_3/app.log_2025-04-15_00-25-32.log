@@ -1,0 +1,88 @@
+2025-04-15 00:25:33 - INFO - Application started.
+2025-04-15 00:25:39 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 00:25:39 - INFO - Response received from LLM.
+2025-04-15 00:25:39 - INFO - Response parsed
+2025-04-15 00:25:39 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_3/result.csv
+2025-04-15 00:25:39 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstra... (truncated due to length) ... <feature name="KeyboardMovement"/>      </alt></struct><constraints Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/><comments/><featureOrder userDefined="false"/></featureModel>
+2025-04-15 00:25:39 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 51:
+<?xml version="1.0" encoding="UTF-8" standalone="n<<PROBLEM HERE>>o?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstra... (truncated due to length) ... <feature name="KeyboardMovement"/>      </alt></struct><constraints Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/><comments/><featureOrder userDefined="false"/></featureModel>
+Original error: XML declaration not well-formed: line 1, column 51
+2025-04-15 00:25:40 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 00:25:40 - INFO - Response received from LLM.
+2025-04-15 00:25:40 - INFO - Response parsed
+2025-04-15 00:25:40 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_3/result.csv
+2025-04-15 00:25:40 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>...
+2025-04-15 00:25:40 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 54:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?<<PROBLEM HERE>>>...
+Original error: syntax error: line 1, column 54
+2025-04-15 00:25:42 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 00:25:42 - INFO - Response received from LLM.
+2025-04-15 00:25:42 - INFO - Response parsed
+2025-04-15 00:25:42 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_3/result.csv
+2025-04-15 00:25:42 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>... (truncated for brevity)
+2025-04-15 00:25:42 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 54:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?<<PROBLEM HERE>>>... (truncated for brevity)
+Original error: syntax error: line 1, column 54
+2025-04-15 00:25:45 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 00:25:45 - INFO - Response received from LLM.
+2025-04-15 00:25:45 - INFO - Response parsed
+2025-04-15 00:25:45 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_3/result.csv
+2025-04-15 00:25:45 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstra... (truncated for brevity) ... <feature name="KeyboardMovement"/></alt></struct><constraints Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/><comments/><featureOrder userDefined="false"/></featureModel>
+2025-04-15 00:25:45 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<?xml version="1.0" encoding="UTF-8" standalone="no"><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstra... (truncated for brevity) ... <feature name="KeyboardMovement"/></alt></struct><constraints Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/><comments/><featureOrder userDefined="false"/></featureModel<<PROBLEM HERE>>>
+Original error: unclosed token: line 1, column 0
+2025-04-15 00:25:46 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 00:25:46 - INFO - Response received from LLM.
+2025-04-15 00:25:46 - INFO - Response parsed
+2025-04-15 00:25:46 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_3/result.csv
+2025-04-15 00:25:46 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>...
+2025-04-15 00:25:46 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 54:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?<<PROBLEM HERE>>>...
+Original error: syntax error: line 1, column 54
+2025-04-15 00:25:48 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 00:25:48 - INFO - Response received from LLM.
+2025-04-15 00:25:48 - INFO - Response parsed
+2025-04-15 00:25:48 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_3/result.csv
+2025-04-15 00:25:48 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>...
+2025-04-15 00:25:48 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 54:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?<<PROBLEM HERE>>>...
+Original error: syntax error: line 1, column 54
+2025-04-15 00:25:49 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 00:25:49 - INFO - Response received from LLM.
+2025-04-15 00:25:49 - INFO - Response parsed
+2025-04-15 00:25:49 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_3/result.csv
+2025-04-15 00:25:49 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>...
+2025-04-15 00:25:49 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 54:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?<<PROBLEM HERE>>>...
+Original error: syntax error: line 1, column 54
+2025-04-15 00:25:50 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 00:25:50 - INFO - Response received from LLM.
+2025-04-15 00:25:50 - INFO - Response parsed
+2025-04-15 00:25:50 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_3/result.csv
+2025-04-15 00:25:50 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>...
+2025-04-15 00:25:50 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 54:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?<<PROBLEM HERE>>>...
+Original error: syntax error: line 1, column 54
+2025-04-15 00:25:51 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 00:25:51 - INFO - Response received from LLM.
+2025-04-15 00:25:51 - INFO - Response parsed
+2025-04-15 00:25:51 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_3/result.csv
+2025-04-15 00:25:51 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>...
+2025-04-15 00:25:51 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 54:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?<<PROBLEM HERE>>>...
+Original error: syntax error: line 1, column 54
+2025-04-15 00:25:55 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 00:25:55 - INFO - Response received from LLM.
+2025-04-15 00:25:55 - INFO - Response parsed
+2025-04-15 00:25:55 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_3/result.csv
+2025-04-15 00:25:55 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstra... (truncated for brevity) ... <feature name="KeyboardMovement"/></alt></struct><constraints Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/><comments/><featureOrder userDefined="false"/></featureModel>
+2025-04-15 00:25:55 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 140:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstra...<<PROBLEM HERE>> (truncated for brevity) ... <feature name="KeyboardMovement"/></alt></struct><constraints Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/><comments/><featureOrder userDefined="false"/></featureModel>
+Original error: not well-formed (invalid token): line 1, column 140
+2025-04-15 00:25:56 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 00:25:56 - INFO - Response received from LLM.
+2025-04-15 00:25:56 - INFO - Response parsed
+2025-04-15 00:25:56 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_3/result.csv
+2025-04-15 00:25:56 - INFO - Total token count after all retries: 107388
+2025-04-15 00:25:56 - INFO - Total prompts sent: 11
+2025-04-15 00:25:56 - INFO - XML file saved: results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_3/result_98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4.xml

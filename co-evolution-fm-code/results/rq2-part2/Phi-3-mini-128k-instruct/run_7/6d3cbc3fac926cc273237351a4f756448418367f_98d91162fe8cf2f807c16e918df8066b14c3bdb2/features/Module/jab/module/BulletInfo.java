@@ -1,0 +1,1 @@
+// Revised to include bullets' specifics like caliber and velocity

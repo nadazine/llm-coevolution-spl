@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+<properties/>
+<struct>
+<and name="Module" mandatory="true">
+<alt name="Radar" abstract="true" mandatory="true">
+<feature name="SpinningRadar"/>
+<feature name="TheInfinityLockRadar"/>
+<feature name="WidthLock"/>
+<feature name="TurnMultiplierLock"/>
+<feature name="LazyLock"/>
+<feature name="SpotlightLock"/>
+<feature name="FancyRadar"/>
+<feature name="FactorLock"/>
+<feature name="MouseRadar"/>
+</alt>
+<alt name="Targeting" abstract="true" mandatory="true">
+<feature name="HeadOnTargeting"/>
+<feature name="LinearTargeting"/>
+<feature name="CircularTargeting"/>
+<feature name="PredictiveTargeting"/>
+<feature name="RandomTargeting"/>
+<feature name="NoTargeting"/>
+<feature name="AngularTargeting"/>
+<feature name="SymbolicPatternMatcher"/>
+<feature name="PatternMatching"/>
+<feature name="PatternMatchingGun"/>
+<feature name="BulletShielding"/>
+<feature name="AreaTargeting"/>
+<feature name="MouseTargeting"/>
+</alt>
+<alt name="Movement" abstract="true" mandatory="true">
+<feature name="NoMovement"/>
+<feature name="KeyboardMovement"/>
+<feature name="BasicPerpendicularMovement"/>
+<feature name="BasicRandomMovement"/>
+<feature name="BasicWallsMovement"/>
+<feature name="ButterflyMovement"/>
+<feature name="OpponentVectorNavigation"/>
+<feature name="MoveLinearToEnemy"/>
+<feature name="RaikoMovement"/>
+<feature name="PerpendicularMovement"/>
+<feature name="StopAndGoMovement"/>
+<feature name="AntiGravityMovement"/>
+<feature name="EnemyDodgingMovement"/>
+<feature name="HorizontalMirrorMovement"/>
+<feature name="LinearRammingMovement"/>
+<feature name="MinimumRiskMovement"/>
+<feature name="TimeBasedRandomMovement"/>
+<feature name="VerticalMirrorMovement"/>
+<feature name="WallsMovementWithWallSmoothing"/>
+</alt>
+<alt name="SelectEnemy" abstract="true" mandatory="true">
+<feature name="LastScannedSelectEnemy"/>
+<feature name="WeakestSelectEnemy"/>
+<feature name="StrongestSelectEnemy"/>
+<feature name="LeaderSelectEnemy"/>
+<feature name="AntiLeapSelectEnemy"/>
+</alt>
+<alt name="Gun" abstract="true" mandatory="true">
+<feature name="MaximumPowerGun"/>
+<feature name="CeaseFireGun"/>
+<feature name="MouseClickGun">
+<feature name="AutomaticGun"/>
+<feature name="AntiGravGun"/>
+</feature>
+</alt>
+<alt name="Other" abstract="true" mandatory="true">
+<feature name="ADesigner"/>
+<feature name="Unit">
+<feature name="Resume"/>
+</feature>
+</alt>
+</and>
+<constraints/>
+<calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+<comments/>
+<featureOrder userDefined="false"/>
+</struct>
+</featureModel>

@@ -1,0 +1,18 @@
+2025-04-14 19:35:02 - INFO - Application started.
+2025-04-14 19:35:10 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:35:10 - INFO - Response received from LLM.
+2025-04-14 19:35:10 - ERROR - Failed to validate response: 1 validation error for FMToCode
+  Invalid JSON: control character (\u0000-\u001F) found while parsing a string at line 28 column 337 [type=json_invalid, input_value='{ \n    "explanations": ...   \n        \n\n \n\n}', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/json_invalid
+2025-04-14 19:35:10 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_18/result.csv
+2025-04-14 19:35:10 - INFO - Got errors during automatic parsing
+2025-04-14 19:35:13 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:35:13 - INFO - Response received from LLM.
+2025-04-14 19:35:13 - INFO - Response parsed
+2025-04-14 19:35:13 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_18/result.csv
+2025-04-14 19:35:13 - INFO - Successful validation
+2025-04-14 19:35:13 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_18/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/GuessFactorTargeting/jab/selecting/GuessFactorTargeting.java
+2025-04-14 19:35:13 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_18/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/Module/jab/module/Targeting.java
+2025-04-14 19:35:13 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_18/98d91162fe8cf2f807c16e918df8066b14c3bdb2_92d7c3cc6a555c00e263332ac4b753797cc2eaf4/features/Module/jab/ModuleBot.java
+2025-04-14 19:35:13 - INFO - Total token count: 8062
+2025-04-14 19:35:13 - INFO - Total prompts sent: 2

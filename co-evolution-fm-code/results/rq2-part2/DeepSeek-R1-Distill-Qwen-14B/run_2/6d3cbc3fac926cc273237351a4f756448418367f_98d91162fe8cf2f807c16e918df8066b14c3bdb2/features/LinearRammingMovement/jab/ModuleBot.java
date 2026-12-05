@@ -1,0 +1,1 @@
+package jab; import jab.movement.LinearRammingMovement; public class ModuleBot extends Module { Movement movement = new LinearRammingMovement(this); }

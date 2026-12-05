@@ -1,0 +1,1 @@
+public class EnemyDodgingMovement extends Movement {

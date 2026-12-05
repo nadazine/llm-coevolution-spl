@@ -1,0 +1,1 @@
+// Movement in a random area of the map, useful for simulating exploration or search behaviors

@@ -1,0 +1,88 @@
+2025-04-15 01:30:06 - INFO - Application started.
+2025-04-15 01:30:13 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:30:13 - INFO - Response received from LLM.
+2025-04-15 01:30:13 - INFO - Response parsed
+2025-04-15 01:30:13 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_7/result.csv
+2025-04-15 01:30:13 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><alt abstract="true" mandatory="true" name="SelectEnemy"><alt abstract="true" mandatory="true" name="Gun"></struct></featureModel>
+2025-04-15 01:30:13 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 51:
+<?xml version="1.0" encoding="UTF-8" standalone="n<<PROBLEM HERE>>o?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><alt abstract="true" mandatory="true" name="SelectEnemy"><alt abstract="true" mandatory="true" name="Gun"></struct></featureModel>
+Original error: XML declaration not well-formed: line 1, column 51
+2025-04-15 01:30:23 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:30:23 - INFO - Response received from LLM.
+2025-04-15 01:30:23 - INFO - Response parsed
+2025-04-15 01:30:23 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_7/result.csv
+2025-04-15 01:30:23 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><alt abstract="true" mandatory="true" name="SelectEnemy"><alt abstract="true" mandatory="true" name="Gun"></struct></featureModel>
+2025-04-15 01:30:23 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 51:
+<?xml version="1.0" encoding="UTF-8" standalone="n<<PROBLEM HERE>>o?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><alt abstract="true" mandatory="true" name="SelectEnemy"><alt abstract="true" mandatory="true" name="Gun"></struct></featureModel>
+Original error: XML declaration not well-formed: line 1, column 51
+2025-04-15 01:30:35 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:30:35 - INFO - Response received from LLM.
+2025-04-15 01:30:35 - INFO - Response parsed
+2025-04-15 01:30:35 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_7/result.csv
+2025-04-15 01:30:35 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><alt abstract="true" mandatory="true" name="SelectEnemy"><alt abstract="true" mandatory="true" name="Gun"></struct></featureModel>
+2025-04-15 01:30:35 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 51:
+<?xml version="1.0" encoding="UTF-8" standalone="n<<PROBLEM HERE>>o?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><alt abstract="true" mandatory="true" name="SelectEnemy"><alt abstract="true" mandatory="true" name="Gun"></struct></featureModel>
+Original error: XML declaration not well-formed: line 1, column 51
+2025-04-15 01:30:46 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:30:46 - INFO - Response received from LLM.
+2025-04-15 01:30:46 - INFO - Response parsed
+2025-04-15 01:30:46 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_7/result.csv
+2025-04-15 01:30:46 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><alt abstract="true" mandatory="true" name="SelectEnemy"><alt abstract="true" mandatory="true" name="Gun"></struct></featureModel>
+2025-04-15 01:30:46 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 51:
+<?xml version="1.0" encoding="UTF-8" standalone="n<<PROBLEM HERE>>o?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><alt abstract="true" mandatory="true" name="SelectEnemy"><alt abstract="true" mandatory="true" name="Gun"></struct></featureModel>
+Original error: XML declaration not well-formed: line 1, column 51
+2025-04-15 01:30:55 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:30:55 - INFO - Response received from LLM.
+2025-04-15 01:30:55 - INFO - Response parsed
+2025-04-15 01:30:55 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_7/result.csv
+2025-04-15 01:30:55 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><alt abstract="true" mandatory="true" name="SelectEnemy"><alt abstract="true" mandatory="true" name="Gun"></struct></featureModel>
+2025-04-15 01:30:55 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 51:
+<?xml version="1.0" encoding="UTF-8" standalone="n<<PROBLEM HERE>>o?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><alt abstract="true" mandatory="true" name="SelectEnemy"><alt abstract="true" mandatory="true" name="Gun"></struct></featureModel>
+Original error: XML declaration not well-formed: line 1, column 51
+2025-04-15 01:31:05 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:31:05 - INFO - Response received from LLM.
+2025-04-15 01:31:05 - INFO - Response parsed
+2025-04-15 01:31:05 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_7/result.csv
+2025-04-15 01:31:05 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><alt abstract="true" mandatory="true" name="SelectEnemy"><alt abstract="true" mandatory="true" name="Gun"></struct></featureModel>
+2025-04-15 01:31:05 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 51:
+<?xml version="1.0" encoding="UTF-8" standalone="n<<PROBLEM HERE>>o?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><alt abstract="true" mandatory="true" name="SelectEnemy"><alt abstract="true" mandatory="true" name="Gun"></struct></featureModel>
+Original error: XML declaration not well-formed: line 1, column 51
+2025-04-15 01:31:15 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:31:15 - INFO - Response received from LLM.
+2025-04-15 01:31:15 - INFO - Response parsed
+2025-04-15 01:31:15 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_7/result.csv
+2025-04-15 01:31:15 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><alt abstract="true" mandatory="true" name="SelectEnemy"><alt abstract="true" mandatory="true" name="Gun"></struct></featureModel>
+2025-04-15 01:31:15 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 51:
+<?xml version="1.0" encoding="UTF-8" standalone="n<<PROBLEM HERE>>o?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><alt abstract="true" mandatory="true" name="SelectEnemy"><alt abstract="true" mandatory="true" name="Gun"></struct></featureModel>
+Original error: XML declaration not well-formed: line 1, column 51
+2025-04-15 01:31:24 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:31:24 - INFO - Response received from LLM.
+2025-04-15 01:31:24 - INFO - Response parsed
+2025-04-15 01:31:24 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_7/result.csv
+2025-04-15 01:31:24 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><alt abstract="true" mandatory="true" name="SelectEnemy"><alt abstract="true" mandatory="true" name="Gun"></struct></featureModel>
+2025-04-15 01:31:24 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 51:
+<?xml version="1.0" encoding="UTF-8" standalone="n<<PROBLEM HERE>>o?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><alt abstract="true" mandatory="true" name="SelectEnemy"><alt abstract="true" mandatory="true" name="Gun"></struct></featureModel>
+Original error: XML declaration not well-formed: line 1, column 51
+2025-04-15 01:31:33 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:31:33 - INFO - Response received from LLM.
+2025-04-15 01:31:33 - INFO - Response parsed
+2025-04-15 01:31:33 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_7/result.csv
+2025-04-15 01:31:33 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><alt abstract="true" mandatory="true" name="SelectEnemy"><alt abstract="true" mandatory="true" name="Gun"></struct></featureModel>
+2025-04-15 01:31:33 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 51:
+<?xml version="1.0" encoding="UTF-8" standalone="n<<PROBLEM HERE>>o?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><alt abstract="true" mandatory="true" name="SelectEnemy"><alt abstract="true" mandatory="true" name="Gun"></struct></featureModel>
+Original error: XML declaration not well-formed: line 1, column 51
+2025-04-15 01:31:43 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:31:43 - INFO - Response received from LLM.
+2025-04-15 01:31:43 - INFO - Response parsed
+2025-04-15 01:31:43 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_7/result.csv
+2025-04-15 01:31:43 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><alt abstract="true" mandatory="true" name="SelectEnemy"><alt abstract="true" mandatory="true" name="Gun"></struct></featureModel>
+2025-04-15 01:31:43 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 51:
+<?xml version="1.0" encoding="UTF-8" standalone="n<<PROBLEM HERE>>o?><featureModel><properties/></featureModel><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><alt abstract="true" mandatory="true" name="Targeting"><alt abstract="true" mandatory="true" name="Movement"><alt abstract="true" mandatory="true" name="SelectEnemy"><alt abstract="true" mandatory="true" name="Gun"></struct></featureModel>
+Original error: XML declaration not well-formed: line 1, column 51
+2025-04-15 01:31:52 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 01:31:52 - INFO - Response received from LLM.
+2025-04-15 01:31:52 - INFO - Response parsed
+2025-04-15 01:31:52 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_7/result.csv
+2025-04-15 01:31:52 - INFO - Total token count after all retries: 239775
+2025-04-15 01:31:52 - INFO - Total prompts sent: 11
+2025-04-15 01:31:52 - INFO - XML file saved: results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_7/result_28436cbb52b555edde365374abaf59f40db6ab74_6d3cbc3fac926cc273237351a4f756448418367f.xml

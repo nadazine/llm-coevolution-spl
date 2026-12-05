@@ -1,0 +1,1 @@
+public class NoTargeting extends Targeting {... // Content of NoTargeting here ...}

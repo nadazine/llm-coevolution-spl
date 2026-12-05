@@ -1,0 +1,1 @@
+package jab.module;\n\nimport jab.module.Movement;\n\npublic class NoMovement extends Movement {\n    // Implementation for NoMovement\n}

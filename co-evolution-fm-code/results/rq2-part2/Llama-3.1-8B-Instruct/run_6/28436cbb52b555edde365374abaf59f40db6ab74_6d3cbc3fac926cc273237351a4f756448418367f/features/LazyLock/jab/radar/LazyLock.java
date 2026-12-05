@@ -1,0 +1,1 @@
+package jab.radar; import java.util.Iterator; import jab.module.BotInfo; import jab.module.Module; import jab.module.Radar; public class LazyLock extends Radar { private ModuleBot bot; public LazyLock(Module bot) { super(bot); this.bot = bot; } public void scan() { // Lazy lock logic here } }

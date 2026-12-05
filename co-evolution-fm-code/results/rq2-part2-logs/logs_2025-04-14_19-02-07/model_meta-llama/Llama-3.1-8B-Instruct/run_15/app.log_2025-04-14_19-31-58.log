@@ -1,0 +1,31 @@
+2025-04-14 19:31:59 - INFO - Application started.
+2025-04-14 19:32:02 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:32:02 - INFO - Response received from LLM.
+2025-04-14 19:32:02 - INFO - Response parsed
+2025-04-14 19:32:02 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_15/result.csv
+2025-04-14 19:32:02 - INFO - Validation failed: Issues found in code generation output:
+File 'features/Module/jab/module/TheInfinityLockRadar.java' in 'new_classes' has empty content.
+File 'features/Module/jab/module/WidthLock.java' in 'new_classes' has empty content.
+File 'features/Module/jab/module/TurnMultiplierLock.java' in 'new_classes' has empty content.
+File 'features/Module/jab/module/LazyLock.java' in 'new_classes' has empty content.
+File 'features/Module/jab/module/SpotlightLock.java' in 'new_classes' has empty content.
+File 'features/Module/jab/module/FancyRadar.java' in 'new_classes' has empty content.
+File 'features/Module/jab/module/FactorLock.java' in 'new_classes' has empty content.
+2025-04-14 19:32:05 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:32:05 - INFO - Response received from LLM.
+2025-04-14 19:32:05 - INFO - Response parsed
+2025-04-14 19:32:05 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_15/result.csv
+2025-04-14 19:32:05 - INFO - Successful validation
+2025-04-14 19:32:05 - INFO - Removed: results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_15/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/MouseRadar/jab/radar/MouseRadar.java
+2025-04-14 19:32:05 - INFO - Removed: results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_15/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/Module/jab/module/Gun.java
+2025-04-14 19:32:05 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_15/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/Module/jab/module/TheInfinityLockRadar.java
+2025-04-14 19:32:05 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_15/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/Module/jab/module/WidthLock.java
+2025-04-14 19:32:05 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_15/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/Module/jab/module/TurnMultiplierLock.java
+2025-04-14 19:32:05 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_15/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/Module/jab/module/LazyLock.java
+2025-04-14 19:32:05 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_15/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/Module/jab/module/SpotlightLock.java
+2025-04-14 19:32:05 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_15/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/Module/jab/module/FancyRadar.java
+2025-04-14 19:32:05 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_15/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/Module/jab/module/FactorLock.java
+2025-04-14 19:32:05 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_15/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/Module/jab/module/Radar.java
+2025-04-14 19:32:05 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_15/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/Module/jab/module/Module.java
+2025-04-14 19:32:05 - INFO - Total token count: 3812
+2025-04-14 19:32:05 - INFO - Total prompts sent: 2

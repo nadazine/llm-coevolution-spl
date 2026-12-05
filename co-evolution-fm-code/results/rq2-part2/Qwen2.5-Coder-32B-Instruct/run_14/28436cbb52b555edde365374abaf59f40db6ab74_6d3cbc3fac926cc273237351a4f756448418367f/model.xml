@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<model name="Robocode">
+  <alt abstract="true" mandatory="true" name="Radar">
+    <feature name="FactorLock"/>
+    <feature name="CeaseFireGun"/>
+    <feature name="FancyRadar"/>
+    <feature name="LazyLock"/>
+    <feature name="LeaderSelectEnemy"/>
+    <feature name="LinearTargeting"/>
+    <feature name="MaximumPowerGun"/>
+    <feature name="MouseClickGun"/>
+    <feature name="MouseRadar"/>
+    <feature name="NoMovement"/>
+    <feature name="SpinningRadar"/>
+    <feature name="SpotlightLock"/>
+    <feature name="StrongestSelectEnemy"/>
+    <feature name="TheInfinityLockRadar"/>
+    <feature name="TurnMultiplierLock"/>
+    <feature name="WeakestSelectEnemy"/>
+    <feature name="WidthLock"/>
+  </alt>
+  <alt abstract="true" mandatory="true" name="Targeting">
+    <feature name="HeadOnTargeting"/>
+    <feature name="LinearTargeting"/>
+    <feature name="CircularTargeting"/>
+    <feature name="PredictiveTargeting"/>
+    <feature name="RandomTargeting"/>
+    <feature name="NoTargeting"/>
+    <feature name="AngularTargeting"/>
+    <feature name="SymbolicPatternMatcher"/>
+    <feature name="PatternMatching"/>
+    <feature name="PatternMatchingGun"/>
+    <feature name="BulletShielding"/>
+    <feature name="AreaTargeting"/>
+    <feature name="MouseTargeting"/>
+  </alt>
+  <alt abstract="true" mandatory="true" name="Movement">
+    <feature name="NoMovement"/>
+  </alt>
+  <alt abstract="true" mandatory="true" name="Gun">
+    <feature name="CeaseFireGun"/>
+    <feature name="MaximumPowerGun"/>
+    <feature name="MouseClickGun"/>
+  </alt>
+  <alt abstract="true" mandatory="true" name="SelectEnemy">
+    <feature name="LastScannedSelectEnemy"/>
+    <feature name="LeaderSelectEnemy"/>
+    <feature name="StrongestSelectEnemy"/>
+    <feature name="WeakestSelectEnemy"/>
+  </alt>
+</model>

@@ -1,0 +1,13 @@
+2025-04-14 09:51:35 - INFO - Application started.
+2025-04-14 09:51:38 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 09:51:38 - INFO - Response received from LLM.
+2025-04-14 09:51:38 - INFO - Response parsed
+2025-04-14 09:51:38 - INFO - Saved file to results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_3/result.csv
+2025-04-14 09:51:38 - INFO - Successful validation
+2025-04-14 09:51:38 - INFO - Removed: results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_3/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/QuietMovement/jab/movement/QuietMovement.java
+2025-04-14 09:51:38 - INFO - Written (new_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_3/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/KeyboardMovement/jab/movement/QuietMovement.java
+2025-04-14 09:51:38 - INFO - Written (new_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_3/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/MouseClickGun/jab/gun/MouseClickGun.java
+2025-04-14 09:51:38 - INFO - Written (new_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_3/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/MouseClickGun/jab/gun/CeaseFireGun.java
+2025-04-14 09:51:38 - INFO - Written (modified_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_3/c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec/features/Module/jab/ModuleBot.java
+2025-04-14 09:51:38 - INFO - Total token count: 2222
+2025-04-14 09:51:38 - INFO - Total prompts sent: 1

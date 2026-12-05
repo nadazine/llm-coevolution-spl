@@ -1,0 +1,1 @@
+public class PointReflectionMirrorMovement extends Movement {

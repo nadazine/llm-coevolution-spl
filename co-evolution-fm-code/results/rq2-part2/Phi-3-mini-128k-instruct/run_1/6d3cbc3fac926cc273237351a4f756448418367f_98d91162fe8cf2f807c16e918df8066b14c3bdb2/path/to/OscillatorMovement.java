@@ -1,0 +1,1 @@
+// Oscillation around a point, maintaining a dynamic approach while adjusting its angle

@@ -1,0 +1,1 @@
+package jab; public class ModuleBot extends Module { private final MinimumPowerGun minimumPowerGun; public ModuleBot() { minimumPowerGun = new MinimumPowerGun(this); } }

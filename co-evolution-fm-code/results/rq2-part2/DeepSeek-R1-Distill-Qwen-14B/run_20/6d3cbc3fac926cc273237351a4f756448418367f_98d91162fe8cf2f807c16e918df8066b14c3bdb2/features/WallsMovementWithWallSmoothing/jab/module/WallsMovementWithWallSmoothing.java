@@ -1,0 +1,1 @@
+package jab.module; public class WallsMovementWithWallSmoothing extends Movement { public WallsMovementWithWallSmoothing(Module bot) { super(bot); } public void move() { // Implementation with wall smoothing } }

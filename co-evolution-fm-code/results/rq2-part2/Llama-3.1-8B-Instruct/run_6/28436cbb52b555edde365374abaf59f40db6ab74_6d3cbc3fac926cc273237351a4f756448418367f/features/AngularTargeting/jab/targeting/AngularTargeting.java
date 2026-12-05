@@ -1,0 +1,1 @@
+package jab.targeting; import java.util.Iterator; import jab.module.BotInfo; import jab.module.Module; import jab.module.Targeting; public class AngularTargeting extends Targeting { private ModuleBot bot; public AngularTargeting(Module bot) { super(bot); this.bot = bot; } public void select() { // Angular targeting logic here } }

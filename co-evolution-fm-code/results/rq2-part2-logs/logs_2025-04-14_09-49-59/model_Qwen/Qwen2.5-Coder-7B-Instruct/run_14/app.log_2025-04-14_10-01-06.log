@@ -1,0 +1,11 @@
+2025-04-14 10:01:07 - INFO - Application started.
+2025-04-14 10:01:11 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 10:01:11 - INFO - Response received from LLM.
+2025-04-14 10:01:11 - INFO - Response parsed
+2025-04-14 10:01:11 - INFO - Saved file to results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_14/result.csv
+2025-04-14 10:01:11 - INFO - Successful validation
+2025-04-14 10:01:12 - INFO - Removed: results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_14/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/MinimumRiskMovement/jab/movement/MinimumRiskMovement.java
+2025-04-14 10:01:12 - INFO - Written (new_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_14/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/features/GuessFactorTargeting/jab/targeting/GuessFactorTargeting.java
+2025-04-14 10:01:12 - INFO - Written (modified_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_14/92d7c3cc6a555c00e263332ac4b753797cc2eaf4_df9ad4b41c67d65ad8d74c37b52d4bab5f576b3b/model.xml
+2025-04-14 10:01:12 - INFO - Total token count: 3703
+2025-04-14 10:01:12 - INFO - Total prompts sent: 1

@@ -1,0 +1,50 @@
+2025-04-15 04:23:31 - INFO - Application started.
+2025-04-15 04:23:36 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:23:36 - INFO - Response received from LLM.
+2025-04-15 04:23:36 - INFO - Response parsed
+2025-04-15 04:23:36 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_18/result.csv
+2025-04-15 04:23:36 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no?><featureModel><properties/></featureModel>
+2025-04-15 04:23:36 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 51:
+<?xml version="1.0" encoding="UTF-8" standalone="n<<PROBLEM HERE>>o?><featureModel><properties/></featureModel>
+Original error: XML declaration not well-formed: line 1, column 51
+2025-04-15 04:23:42 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:23:42 - INFO - Response received from LLM.
+2025-04-15 04:23:42 - INFO - Response parsed
+2025-04-15 04:23:42 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_18/result.csv
+2025-04-15 04:23:42 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"><featureModel><properties/></featureModel>
+2025-04-15 04:23:42 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<?xml version="1.0" encoding="UTF-8" standalone="no"><featureModel><properties/></featureModel<<PROBLEM HERE>>>
+Original error: unclosed token: line 1, column 0
+2025-04-15 04:23:49 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:23:49 - INFO - Response received from LLM.
+2025-04-15 04:23:49 - INFO - Response parsed
+2025-04-15 04:23:49 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_18/result.csv
+2025-04-15 04:23:49 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"><featureModel><properties/></featureModel>
+2025-04-15 04:23:49 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<?xml version="1.0" encoding="UTF-8" standalone="no"><featureModel><properties/></featureModel<<PROBLEM HERE>>>
+Original error: unclosed token: line 1, column 0
+2025-04-15 04:23:54 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:23:54 - INFO - Response received from LLM.
+2025-04-15 04:23:54 - INFO - Response parsed
+2025-04-15 04:23:54 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_18/result.csv
+2025-04-15 04:23:54 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"><featureModel><properties/></featureModel>
+2025-04-15 04:23:54 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<?xml version="1.0" encoding="UTF-8" standalone="no"><featureModel><properties/></featureModel<<PROBLEM HERE>>>
+Original error: unclosed token: line 1, column 0
+2025-04-15 04:24:00 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:24:00 - INFO - Response received from LLM.
+2025-04-15 04:24:00 - INFO - Response parsed
+2025-04-15 04:24:00 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_18/result.csv
+2025-04-15 04:24:00 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"><featureModel><properties/></featureModel>
+2025-04-15 04:24:00 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<?xml version="1.0" encoding="UTF-8" standalone="no"><featureModel><properties/></featureModel<<PROBLEM HERE>>>
+Original error: unclosed token: line 1, column 0
+2025-04-15 04:24:06 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 04:24:06 - INFO - Response received from LLM.
+2025-04-15 04:24:06 - INFO - Response parsed
+2025-04-15 04:24:06 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_18/result.csv
+2025-04-15 04:24:06 - INFO - <featureModel><properties/></featureModel>
+2025-04-15 04:24:06 - INFO - Successful validation
+2025-04-15 04:24:06 - INFO - Total token count: 227727
+2025-04-15 04:24:06 - INFO - Total prompts sent: 6
+2025-04-15 04:24:06 - INFO - XML file saved: results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_18/result_6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2.xml

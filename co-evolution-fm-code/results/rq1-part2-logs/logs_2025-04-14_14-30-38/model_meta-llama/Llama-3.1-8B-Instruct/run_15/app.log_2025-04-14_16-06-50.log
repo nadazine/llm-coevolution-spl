@@ -1,0 +1,145 @@
+2025-04-14 16:06:51 - INFO - Application started.
+2025-04-14 16:07:19 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 16:07:19 - INFO - Response received from LLM.
+2025-04-14 16:07:19 - INFO - Response parsed
+2025-04-14 16:07:19 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_15/result.csv
+2025-04-14 16:07:19 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+  <properties/>
+  <struct>
+    <and mandatory="true" name="Module">
+      <alt abstract="true" mandatory="true" name="Radar">
+        <feature name="SpinningRadar"/>
+        <feature name="TheInfinityLockRadar"/>
+        <feature name="WidthLock"/>
+        <feature name="TurnMultiplierLock"/>
+        <feature name="LazyLock"/>
+        <feature name="SpotlightLock"/>
+        <feature name="FancyRadar"/>
+        <feature name="FactorLock"/>
+        <feature name="MouseRadar"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Targeting">
+        <feature name="HeadOnTargeting"/>
+        <feature name="LinearTargeting"/>
+        <feature name="CircularTargeting"/>
+        <feature name="PredictiveTargeting"/>
+        <feature name="RandomTargeting"/>
+        <feature name="NoTargeting"/>
+        <feature name="AngularTargeting"/>
+        <feature name="SymbolicPatternMatcher"/>
+        <feature name="PatternMatching"/>
+        <feature name="PatternMatchingGun"/>
+        <feature name="BulletShielding"/>
+        <feature name="AreaTargeting"/>
+        <feature name="MouseTargeting"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Movement">
+        <!--New Movement constructor added--> 
+        <feature name="NoMovement"/>
+        <feature name="KeyboardMovement"/>
+        <alt abstract="true" name="brain">
+            <feature name="NanoPathfinding"/>
+            <feature name="SimplifiedPathfinding"/>
+            <feature name="MousePathfinding"/>
+            <feature name="RiversPoints"/>
+            <feature name="GreyAppel"/>
+            <feature name="SmartJr"/>
+            <feature name="Jack">Drakkar</feature>
+            <!-- Center point is the original point -->            <feature name="CenterPoint"/>
+            <feature name="StopPoint"/>
+            <feature name="Resalt"/>
+            <feature name="KillPoint"/>
+            <feature name="GeometaSlic"/>
+            <feature name="GridPoint"/>
+            <feature name="Wandir"/>
+            <feature name="Sardinelite"/>
+            <feature name="RiversPoint"/>
+            <feature name="AsymRect"/>
+            <feature name="DiamondPoint"/>
+            <feature name="SquareValidPoint"/>
+            <feature name="DiamondGrid"/>
+            <feature name="AvgDiamSquareSmall"/>
+            <feature name="AvgDiamSquareBig"/>
+            <feature name="AvgDiamRectSmall"/>
+            <feature name="AvgDiamRectBig"/>
+            <feature name="DistCenterPoint"/>
+            <feature name="MagShift"/>
+            <feature name="NewArcPoint"/>
+            <feature name="ArcPoint"/>
+            <feature name="DiamondPointBack"/>
+        </alt>
+        <alt abstract="true" name="smooth">
+            <feature name="LinearMovement"/>
+            <feature name="Straface"/>
+            <feature name="FSerial"/>
+            <feature name="Twitters"/>
+            <feature name="DogMovement"/>
+            <feature name="OriginalWay"/>
+            <feature name="VercinoMovement"/>
+            <feature name="ABC">Organization</feature>
+            <feature name="TvGrad"/>
+            <feature name="Line"/>
+            <feature name="ShortWall"/>
+            <feature name="SmartConsultation"/>
+            <feature name="Cons"/>
+            <feature name="AmSpUni"/>
+            <feature name="SpecialWall"/>
+            <feature name="RockPointArea"/>
+            <feature name="Linespeace"/>
+            <feature name="MSpecialWall"/>
+            <feature name="SpecialCorner"/>
+            <feature name="WallsPoint"/>
+        </alt>
+        <feature name="ButterflyMovement"/>
+        <feature name="RandomAreaMovement"/>
+        <feature name="TimeBasedRandomMovement"/>
+        <feature name="WallsMovementWithWallSmoothing"/>
+        <feature name="PerpendicularMovement"/>
+        <feature name="PointReflectionMirrorMovement"/>
+        <feature name="RelativeMirrorMovement"/>
+        <feature name="OscillatorMovement"/>
+        <feature name="SimplifiedMovement"/>
+        <feature name="BulletAttack"/>
+        <feature name="MinimumRiskMovement"/>
+        <feature name="EnemyDodgingMovement"/>
+        <feature name="HeadOnRammingMovement"/>
+        <feature name="LinearRammingMovement"/>
+        <feature name="SpamArcheriii"/>
+        <feature name="HotaruMovement"/>
+        <feature name="HorizontalMirrorMovement"/>
+        <feature name="VerticalMirrorMovement"/>
+        <feature name="CornerMovement"/>
+        <feature name="DistancingMovement"/>
+        <feature name="CircularRammingMovement"/>
+        <feature name="BasicPerpendicularMovement"/>
+        <feature name="DistinctionMovement"/>
+        <feature name="StopAndGoMovement"/>
+        <feature name="ButterflyPaper"/>
+        <feature name="NogedsFall"/>
+        <feature name="LeXười"/>
+        <feature name="SlaveFlower"/>
+        <feature name="InfluenceOfSectors"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="SelectEnemy">
+        <feature name="LastScannedSelectEnemy"/>
+        <feature name="WeakestSelectEnemy"/>
+        <feature name="StrongestSelectEnemy"/>
+        <feature name="LeaderSelectEnemy"/>
+      </alt>
+      <alt abstract="true" mandatory="true" name="Gun">
+        <feature name="MaximumPowerGun"/>
+        <feature name="CeaseFireGun"/>
+        <feature name="MouseClickGun"/>
+      </alt>
+    </and>
+  </struct>
+  <constraints/>
+  <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+  <comments/>
+  <featureOrder userDefined="false"/>
+</featureModel>
+2025-04-14 16:07:19 - INFO - Successful validation
+2025-04-14 16:07:19 - INFO - Total token count: 28072
+2025-04-14 16:07:19 - INFO - Total prompts sent: 1
+2025-04-14 16:07:19 - INFO - XML file saved: results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_15/result_6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2.xml

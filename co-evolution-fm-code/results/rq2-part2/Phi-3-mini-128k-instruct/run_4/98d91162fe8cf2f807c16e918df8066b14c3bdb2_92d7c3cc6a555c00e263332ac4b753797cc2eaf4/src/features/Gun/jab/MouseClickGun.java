@@ -1,0 +1,1 @@
+public class MouseClickGun extends GunModule {\nMouseClickListenerClickInterface mouseClickListener = new MouseClickListenerClickInterface(this);\n}"

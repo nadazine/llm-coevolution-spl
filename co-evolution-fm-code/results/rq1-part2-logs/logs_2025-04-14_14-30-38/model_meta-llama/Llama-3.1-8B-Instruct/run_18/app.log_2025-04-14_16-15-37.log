@@ -1,0 +1,98 @@
+2025-04-14 16:15:38 - INFO - Application started.
+2025-04-14 16:15:41 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 16:15:41 - INFO - Response received from LLM.
+2025-04-14 16:15:41 - INFO - Response parsed
+2025-04-14 16:15:41 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_18/result.csv
+2025-04-14 16:15:41 - INFO -   <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+2025-04-14 16:15:41 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 54:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?<<PROBLEM HERE>>>
+Original error: no element found: line 1, column 54
+2025-04-14 16:15:43 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 16:15:43 - INFO - Response received from LLM.
+2025-04-14 16:15:43 - INFO - Response parsed
+2025-04-14 16:15:43 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_18/result.csv
+2025-04-14 16:15:43 - INFO - <featureModel>
+
+2025-04-14 16:15:43 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 14:
+<featureModel<<PROBLEM HERE>>>
+Original error: no element found: line 1, column 14
+2025-04-14 16:15:46 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 16:15:46 - INFO - Response received from LLM.
+2025-04-14 16:15:46 - INFO - Response parsed
+2025-04-14 16:15:46 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_18/result.csv
+2025-04-14 16:15:46 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+2025-04-14 16:15:46 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 54:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?<<PROBLEM HERE>>>
+Original error: no element found: line 1, column 54
+2025-04-14 16:15:48 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 16:15:48 - INFO - Response received from LLM.
+2025-04-14 16:15:48 - INFO - Response parsed
+2025-04-14 16:15:48 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_18/result.csv
+2025-04-14 16:15:48 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+2025-04-14 16:15:48 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 54:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?<<PROBLEM HERE>>>
+Original error: no element found: line 1, column 54
+2025-04-14 16:15:50 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 16:15:50 - INFO - Response received from LLM.
+2025-04-14 16:15:50 - INFO - Response parsed
+2025-04-14 16:15:50 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_18/result.csv
+2025-04-14 16:15:50 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+2025-04-14 16:15:50 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 54:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?<<PROBLEM HERE>>>
+Original error: no element found: line 1, column 54
+2025-04-14 16:15:51 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 16:15:51 - INFO - Response received from LLM.
+2025-04-14 16:15:51 - INFO - Response parsed
+2025-04-14 16:15:51 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_18/result.csv
+2025-04-14 16:15:51 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+2025-04-14 16:15:51 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 54:
+<?xml version="1.0" encoding="UTF-8" standalone="no"?<<PROBLEM HERE>>>
+Original error: no element found: line 1, column 54
+2025-04-14 16:15:53 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 16:15:53 - INFO - Response received from LLM.
+2025-04-14 16:15:53 - INFO - Response parsed
+2025-04-14 16:15:53 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_18/result.csv
+2025-04-14 16:15:53 - INFO - <featuremodel>
+
+2025-04-14 16:15:53 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 14:
+<featuremodel<<PROBLEM HERE>>>
+Original error: no element found: line 1, column 14
+2025-04-14 16:15:55 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 16:15:55 - INFO - Response received from LLM.
+2025-04-14 16:15:55 - INFO - Response parsed
+2025-04-14 16:15:55 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_18/result.csv
+2025-04-14 16:15:55 - INFO - <feature_model xmlns="http://www.featbook.org/1.0">
+
+2025-04-14 16:15:55 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 51:
+<feature_model xmlns="http://www.featbook.org/1.0"<<PROBLEM HERE>>>
+Original error: no element found: line 1, column 51
+2025-04-14 16:15:57 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 16:15:57 - INFO - Response received from LLM.
+2025-04-14 16:15:57 - INFO - Response parsed
+2025-04-14 16:15:57 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_18/result.csv
+2025-04-14 16:15:57 - INFO - <feature_model>
+
+2025-04-14 16:15:57 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 15:
+<feature_model<<PROBLEM HERE>>>
+Original error: no element found: line 1, column 15
+2025-04-14 16:15:58 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 16:15:58 - INFO - Response received from LLM.
+2025-04-14 16:15:58 - INFO - Response parsed
+2025-04-14 16:15:58 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_18/result.csv
+2025-04-14 16:15:58 - INFO - <feature_model>
+
+2025-04-14 16:15:58 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 15:
+<feature_model<<PROBLEM HERE>>>
+Original error: no element found: line 1, column 15
+2025-04-14 16:16:00 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 16:16:00 - INFO - Response received from LLM.
+2025-04-14 16:16:00 - INFO - Response parsed
+2025-04-14 16:16:00 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_18/result.csv
+2025-04-14 16:16:00 - INFO - Total token count after all retries: 43389
+2025-04-14 16:16:00 - INFO - Total prompts sent: 11
+2025-04-14 16:16:00 - INFO - XML file saved: results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_18/result_4d16aa06303f7d062d6aa4de8ba11e292ba78688_28436cbb52b555edde365374abaf59f40db6ab74.xml

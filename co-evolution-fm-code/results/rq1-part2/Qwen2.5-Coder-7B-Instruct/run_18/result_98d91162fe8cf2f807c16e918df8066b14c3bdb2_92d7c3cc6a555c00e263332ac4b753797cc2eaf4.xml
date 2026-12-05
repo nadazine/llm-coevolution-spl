@@ -1,0 +1,32 @@
+<featureModel>
+<properties>
+<property name="GunFeatures" abstract="true" mandatory="true" requires="Module">
+<feature name="ChaseBullet" requires="Gun" abstract="true"/>
+<feature name="DistancePowerGun" requires="Gun" abstract="true"/>
+<feature name="FireWhenEnemyCloseGun" requires="Gun" abstract="true"/>
+<feature name="GuessFactorTargeting" requires="Targeting" abstract="true"/>
+<feature name="MinimumPowerGun" requires="Gun" abstract="true"/>
+<feature name="PowerAccordingToEnemyEnergyGun" requires="Gun" abstract="true"/>
+<feature name="PowerAccordingToEnergyGun" requires="Gun" abstract="true"/>
+</property>
+</properties>
+<struct>
+<and mandatory="true" name="Module">
+<alt abstract="true" mandatory="true" name="Gun">
+<feature name="MaximumPowerGun" requires="Gun" abstract="true"/>
+<feature name="CeaseFireGun" requires="Gun" abstract="true"/>
+<feature name="MouseClickGun" requires="Gun" abstract="true"/>
+<feature name="ChaseBullet" inherited="true"/>
+<feature name="DistancePowerGun" inherited="true"/>
+<feature name="FireWhenEnemyCloseGun" inherited="true"/>
+<feature name="GuessFactorTargeting" inherited="true"/>
+<feature name="MinimumPowerGun" inherited="true"/>
+<feature name="PowerAccordingToEnemyEnergyGun" inherited="true"/>
+</alt>
+</and>
+</struct>
+<constraints/>
+<calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+<comments/>
+<featureOrder userDefined="false"/>
+</featureModel>

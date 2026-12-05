@@ -1,0 +1,1 @@
+public class PatternMatchingGun implements TargetingBehavior { ... }

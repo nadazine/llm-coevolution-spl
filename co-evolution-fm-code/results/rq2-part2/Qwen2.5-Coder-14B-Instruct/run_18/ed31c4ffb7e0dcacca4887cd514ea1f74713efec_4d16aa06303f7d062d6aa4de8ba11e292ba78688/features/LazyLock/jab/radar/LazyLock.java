@@ -1,0 +1,1 @@
+package jab.radar; import jab.module.Radar; public class LazyLock extends Radar { public LazyLock() { // Initialize LazyLock } public void scan() { // Implement LazyLock scanning logic } }

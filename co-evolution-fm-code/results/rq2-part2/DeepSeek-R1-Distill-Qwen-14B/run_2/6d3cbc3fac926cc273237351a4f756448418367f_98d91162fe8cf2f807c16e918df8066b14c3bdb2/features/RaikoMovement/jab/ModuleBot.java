@@ -1,0 +1,1 @@
+package jab; import jab.movement.RaikoMovement; public class ModuleBot extends Module { Movement movement = new RaikoMovement(this); }

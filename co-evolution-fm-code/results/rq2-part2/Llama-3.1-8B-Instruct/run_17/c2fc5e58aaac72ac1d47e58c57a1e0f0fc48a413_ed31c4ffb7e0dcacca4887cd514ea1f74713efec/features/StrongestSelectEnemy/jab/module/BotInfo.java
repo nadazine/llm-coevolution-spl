@@ -1,0 +1,2 @@
+package jab.module;
+public class BotInfo {\n\n	private boolean teammate;\n\tprivate double distance;\n\n\n	public BotInfo(boolean teammate, double distance) {\n\t	this.teammate = teammate;\n\t	this.distance = distance;\n\n	}\n\n\tpublic boolean isTeammate() {\n\t	return teammate;\n\t}\n\n	public double getDistance() {\n\t	return distance;\n\t}\n\n\

@@ -1,0 +1,19 @@
+2025-04-14 15:48:11 - INFO - Application started.
+2025-04-14 15:53:11 - INFO - Retrying request to /chat/completions in 0.490764 seconds
+2025-04-14 15:53:26 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 15:53:26 - INFO - Response received from LLM.
+2025-04-14 15:53:26 - INFO - Response parsed
+2025-04-14 15:53:26 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_14/result.csv
+2025-04-14 15:53:26 - INFO - Programming Language: XML - Based on a feature model definition format - Fully automatic generation, no issues 
+2025-04-14 15:53:26 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+Programming Language: XML - Based on a feature model definition format - Fully automatic generation, no issue<<PROBLEM HERE>>s
+Original error: syntax error: line 1, column 0
+2025-04-14 15:53:28 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 15:53:28 - INFO - Response received from LLM.
+2025-04-14 15:53:28 - INFO - Response parsed
+2025-04-14 15:53:28 - INFO - Saved file to results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_14/result.csv
+2025-04-14 15:53:28 - INFO - <?xml version="1.0" encoding="UTF-8" standalone="no"?><featureModel><properties/><struct><and mandatory="true" name="Module"><alt abstract="true" mandatory="true" name="Radar"><feature name="SpinningRadar"/><feature name="MouseRadar"/></alt><alt abstract="true" mandatory="true" name="Targeting"><feature name="HeadOnTargeting"/><feature name="LinearTargeting"/><feature name="MouseTargeting"/></alt><alt abstract="true" mandatory="true" name="Movement"><feature name="QuietMovement"/><feature name="KeyboardMovement"/></alt><alt abstract="true" mandatory="true" name="SelectEnemy"><feature name="WeakestSelectEnemy"/><feature name="StrongestSelectEnemy"/><feature name="ClosestSelectEnemy"/></alt><alt abstract="true" mandatory="true" name="Gun"><feature name="MaximumPowerGun"/><feature name="NoFireGun"/><feature name="MouseClickGun"/></alt></and></struct><constraints/><calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/><comments/><featureOrder userDefined="false"/></featureModel>
+2025-04-14 15:53:28 - INFO - Successful validation
+2025-04-14 15:53:28 - INFO - Total token count: 7768
+2025-04-14 15:53:28 - INFO - Total prompts sent: 2
+2025-04-14 15:53:28 - INFO - XML file saved: results/results_2025-04-14_14-30-38/model_meta-llama/Llama-3.1-8B-Instruct/run_14/result_c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec.xml

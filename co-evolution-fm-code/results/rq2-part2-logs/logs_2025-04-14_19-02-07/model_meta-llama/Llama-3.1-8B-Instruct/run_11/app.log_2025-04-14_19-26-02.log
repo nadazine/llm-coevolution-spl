@@ -1,0 +1,15 @@
+2025-04-14 19:26:03 - INFO - Application started.
+2025-04-14 19:26:05 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 19:26:05 - INFO - Response received from LLM.
+2025-04-14 19:26:05 - INFO - Response parsed
+2025-04-14 19:26:05 - INFO - Saved file to results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_11/result.csv
+2025-04-14 19:26:05 - INFO - Successful validation
+2025-04-14 19:26:05 - INFO - Removed: results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_11/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/CeaseFireGun/jab/ModuleBot.java
+2025-04-14 19:26:05 - INFO - Written (new_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_11/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/Module/jab/module/TheInfinityLockRadar.java
+2025-04-14 19:26:05 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_11/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/Module/jab/module/BulletInfo.java
+2025-04-14 19:26:05 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_11/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/Module/jab/module/Module.java
+2025-04-14 19:26:05 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_11/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/Module/jab/Module.java
+2025-04-14 19:26:05 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_11/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/Foundation/caseFireGun/jab/ModuleBot.java
+2025-04-14 19:26:05 - INFO - Written (modified_classe): results/results_2025-04-14_19-02-07/model_meta-llama/Llama-3.1-8B-Instruct/run_11/ed31c4ffb7e0dcacca4887cd514ea1f74713efec_4d16aa06303f7d062d6aa4de8ba11e292ba78688/features/Foundation/caseFireGun/jab/gun/CeaseFireGun.java
+2025-04-14 19:26:05 - INFO - Total token count: 1536
+2025-04-14 19:26:05 - INFO - Total prompts sent: 1

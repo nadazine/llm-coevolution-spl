@@ -1,0 +1,1 @@
+Dependencies were updated to remove references to deprecated movement classes, ensuring compatibility with the latest feature model.

@@ -1,0 +1,68 @@
+<featureModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://jabber.github.io/robogen/xbrli112/robot/robogen112/featureModel.xsd">
+<properties/>
+<struct>
+<and mandatory="true" name="Module">
+<alt abstract="true" mandatory="true" name="Radar">
+<feature name="SpinningRadar"/>
+<feature name="TheInfinityLockRadar"/>
+<feature name="WidthLock"/>
+<feature name="TurnMultiplierLock"/>
+<feature name="LazyLock"/>
+<feature name="SpotlightLock"/>
+<feature name="FancyRadar"/>
+<feature name="FactorLock"/>
+<feature name="MouseRadar"/>
+</alt>
+<alt abstract="true" mandatory="true" name="Targeting">
+<feature name="HeadOnTargeting"/>
+<feature name="LinearTargeting"/>
+<feature name="CircularTargeting"/>
+<feature name="PredictiveTargeting"/>
+<feature name="RandomTargeting"/>
+<feature name="NoTargeting"/>
+<feature name="AngularTargeting"/>
+<feature name="SymbolicPatternMatcher"/>
+<feature name="PatternMatching"/>
+<feature name="PatternMatchingGun"/>
+<feature name="BulletShielding"/>
+<feature name="AreaTargeting"/>
+<feature name="MouseTargeting"/>
+</alt>
+<alt abstract="true" mandatory="true" name="Movement">
+<feature name="NoMovement"/>
+<feature name="KeyboardMovement"/>
+<feature name="OscillatorMovement"/>
+<feature name="TimeBasedRandomMovement"/>
+<feature name="PerpendicularMovement"/>
+<feature name="RandomAreaMovement"/>
+<feature name="PerpendicularMirrorMovement"/>
+<feature name="RelmtricMirrorMovement"/>
+<feature name="StopAndGoMovement"/>
+<feature name="StopAndGoMovement"/>
+<feature name="RandomAreaMovement"/>
+<feature name="OscillatorMovement"/>
+<feature name="LinearRammingMovement"/>
+<feature name="DistancingMovement"/>
+<feature name="AntiGravityMovement"/>
+<feature name="EnemyDodgingMovement"/>
+<feature name="WallsMovement"/>
+<feature name="BasicWallsMovement"/>
+<feature name="BasicPerpendicularMovement"/>
+<feature name="BasicRandomMovement"/>
+<feature name="MinimumRiskMovement"/>
+<feature name="ButterflyMovement"/>
+<feature name="CornerMovement"/>
+<feature name="DistancingMovement"/>
+<feature name="EnemyDodgingMovement"/>
+<feature name="VerticalMirrorMovement"/>
+<feature name="WallsMovementWithWallSmoothing"/>
+<feature name="WallsMovement"/>
+<feature name="WallsMovementWithWallSmoothing"/>
+</alt>
+</and>
+</struct>
+<constraints/>
+<calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+<comments/>
+<featureOrder userDefined="false"/>
+</featureModel>

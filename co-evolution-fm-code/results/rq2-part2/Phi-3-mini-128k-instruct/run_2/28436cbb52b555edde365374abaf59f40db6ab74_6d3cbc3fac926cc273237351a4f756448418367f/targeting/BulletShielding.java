@@ -1,0 +1,1 @@
+public class BulletShielding implements TargetingBehavior { ... }

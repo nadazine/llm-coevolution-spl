@@ -1,0 +1,18 @@
+<project name="BotProject">
+  <alt name="Movement">
+    <feature name="KeyboardMovement"/>
+    <feature name="NoMovement"/>
+    <feature name="SpinningRadar"/>
+  </alt>
+  <alt name="SelectEnemy">
+    <feature name="LastScannedSelectEnemy"/>
+    <feature name="WeakestSelectEnemy"/>
+    <feature name="StrongestSelectEnemy"/>
+    <feature name="LeaderSelectEnemy"/>
+  </alt>
+  <alt name="Gun">
+    <feature name="MaximumPowerGun"/>
+    <feature name="CeaseFireGun"/>
+    <feature name="MouseClickGun"/>
+  </alt>
+</project>

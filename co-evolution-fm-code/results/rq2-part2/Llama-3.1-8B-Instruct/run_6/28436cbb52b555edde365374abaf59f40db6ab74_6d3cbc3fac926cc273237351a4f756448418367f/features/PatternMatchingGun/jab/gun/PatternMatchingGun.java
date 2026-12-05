@@ -1,0 +1,1 @@
+package jab.gun; import java.util.Iterator; import jab.module.BotInfo; import jab.module.Module; import jab.gun.Gun; public class PatternMatchingGun extends Gun { private ModuleBot bot; public PatternMatchingGun(Module bot) { super(bot); this.bot = bot; } public void fire() { // Pattern matching gun logic here } }

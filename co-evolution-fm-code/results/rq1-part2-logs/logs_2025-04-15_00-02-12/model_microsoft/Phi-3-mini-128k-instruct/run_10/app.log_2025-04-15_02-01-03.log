@@ -1,0 +1,633 @@
+2025-04-15 02:01:05 - INFO - Application started.
+2025-04-15 02:01:08 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 02:01:08 - INFO - Response received from LLM.
+2025-04-15 02:01:08 - INFO - Response parsed
+2025-04-15 02:01:08 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_10/result.csv
+2025-04-15 02:01:08 - INFO - {
+  "properties": "",
+  "struct": {
+    "and": {
+      "mandatory": true,
+      "name": "Module",
+      "alt": [
+        {
+          "abstract": true,
+          "mandatory": true,
+          "name": "Radar",
+          "feature": [
+            "SpinningRadar",
+            "MouseRadar"
+          ]
+        },
+        {
+          "abstract": true,
+          "mandatory": true,
+          "name": "Targeting",
+          "feature": [
+            "HeadOnTargeting",
+            "LinearTargeting",
+            "MouseTargeting"
+          ]
+        },
+        {
+          "abstract": true,
+          "mandatory": true,
+          "name": "Movement",
+          "feature": [
+            "NoMovement" // Renamed from QuietMovement
+          ]
+        },
+        {
+          "abstract": true,
+          "mandatory": true,
+          "name": "SelectEnemy",
+          "feature": [
+            "StrongestSelectEnemy" // Renamed from Strongest
+          ]
+        },
+        {
+          "abstract": true,
+          "mandatory": true,
+          "name": "Gun",
+          "feature": [
+            "MouseClickGun" // Others like MaximumPowerGun or NoFireGun may be added or modified depending on the scope of changes
+          ]
+        }
+      ]
+    }
+  },
+  "constraints": "",
+  "calculations": {
+    "Auto": true,
+    "Constraints": true,
+    "Features": true,
+    "Redundant": true,
+    "Tautology": true
+  },
+  "comments": "",
+  "featureOrder": {
+    "userDefined": false
+  }
+}
+2025-04-15 02:01:08 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<<PROBLEM HERE>>{
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 02:01:13 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 02:01:13 - INFO - Response received from LLM.
+2025-04-15 02:01:13 - INFO - Response parsed
+2025-04-15 02:01:13 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_10/result.csv
+2025-04-15 02:01:13 - INFO - {
+  "properties": "",
+  "struct": {
+    "and": {
+      "mandatory": true,
+      "name": "Module",
+      "alt": [
+        {
+          "abstract": true,
+          "name": "Radar",
+          "feature": [
+            "SpyRadar",
+            "AudibleClickRadar"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "Targeting",
+          "feature": [
+            "EyesOnHeadTargeting",
+            "StraightLineTargeting",
+            "ClickForTargeting"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "Movement",
+          "feature": [
+            "QuietMovement", // NoMovement was updated but not yet replaced
+            "Slowmovement" // Introducing a new movement, assuming from feature changes
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "SelectEnemy",
+          "feature": [
+            "StrongestSelectEnemy",
+            "ClosestSelectEnemy",
+            "OriginalWeakestSelectEnemy" // Retaining the old 'Weakest' feature
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "Gun",
+          "feature": [
+            "EliminationGun", // Could be from changes not specified in the initial diff, assuming it's intentional
+            "RustleGun" // Could be from changes not specified in the initial diff, assuming it's intentional
+          ]
+        }
+      ]
+    }
+  }
+}
+2025-04-15 02:01:13 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<<PROBLEM HERE>>{
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 02:01:22 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 02:01:22 - INFO - Response received from LLM.
+2025-04-15 02:01:22 - INFO - Response parsed
+2025-04-15 02:01:22 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_10/result.csv
+2025-04-15 02:01:22 - INFO - {
+  "properties": "",
+  "struct": {
+    "and": {
+      "mandatory": true,
+      "name": "Module",
+      "alt": [
+        {
+          "abstract": true,
+          "name": "Radar",
+          "feature": [
+            "SpyRadar",
+            "AudibleClickRadar"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "Targeting",
+          "feature": [
+            "EyesOnHeadTargeting",
+            "StraightLineTargeting",
+            "ClickForTargeting"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "Movement",
+          "feature": [
+            "QuietMovement",
+            "Slowmovement"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "SelectEnemy",
+          "feature": [
+            "StrongestSelectEnemy",
+            "ClosestSelectEnemy",\or 
+ull,     inationalige1{
+eed       ilyightedcia     {	hefuld{	o,     ,
+o, alean, and and and and " and ard	oistic,
+ysesceenison, urader, ")
+otation     ategories, and{isater,     erson", \ation ids,isistrating{	o{or, ersort       {oenistic and]	o        {	o     {	his{	ag{ule]     and{
+e{isie,ismandato &&itive,
+, and, and     {isariseeth}
+{
+otenese         {or,     isticic,     iva,"}        s          ussic{en,    }{islyitude     ieizitarizesiter,   ionry{	oemistr,oasticisticationomerousousisonousitional andesurrisonalgentationenessicic     itisticicieastieard,     iaastedicursicizicivastir     ism,idaus        }	arialiacious, }ativeationousardastionishousesce                myneed andizicusriciragDisticic       ationieceizaimeetenationativeisharearmataurastice andardreeerceitationalsiahaps     otcecreceaskenwericie and,    iccee{isive     ious       enicate moliously}isous, and, ###,ersion,	risticic     istrie,}	rizied{	heison,}isalistic likelyies]	oute        }     ]ighticeousenceieationsceloidocumenticilesdast, ilesisondilosis,
+{entalogy       },
+sereand{isative {isie,},     en,
+, or,istic      cenienause,.
+istic,ight,enenceversisonedriolocationconnect{end>
+iardova,     }eura}aily{ison,ousethceceisonentiologylodethitilearceptic       enison -     ousement	olizimellaiom       ative         }
+eegoiste         {}
+,
+ycaculdative       {	rice          }orenced{iziterenausecececesheese{
+eylorison         {
+eyouse]isousee        {}isocewormenticalsizaisticion{isentcece     eecle]
+{is{
+iceclece}
+eyceuerceeisonedousison      {is,},"ison,
+,idionorecececacecedtration
+s       "     D}
+ous{is       }isr}
+cecleging,            {is     }        {icition.	oceceast"gyion
+     ceurousicr,enceroren     esece     ureceousure     }
+iational              istic,ef                    }          }enastistic                {ive	extion     }	r{
+demiz     iting {"is     {ising[{is      쳬ulous          }i       .{{": is          }isonial     {eniiz     {	o     }쳬eke]
+     }
+)en     uralioncirynational,     }
+{en,     }is}ight, 
+das{	o{isious     }isison,	o         {ison,
+onumber{       ishistic,            ,
+ey\
+2025-04-15 02:01:22 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<<PROBLEM HERE>>{
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 02:06:22 - INFO - Retrying request to /chat/completions in 0.439471 seconds
+2025-04-15 02:06:26 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 02:06:26 - INFO - Response received from LLM.
+2025-04-15 02:06:26 - INFO - Response parsed
+2025-04-15 02:06:26 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_10/result.csv
+2025-04-15 02:06:26 - INFO - {
+  "properties": "",
+  "struct": {
+    "and": {
+      "mandatory": true,
+      "name": "Module",
+      "alt": [
+        {
+          "abstract": true,
+          "name": "Radar",
+          "feature": [
+            "ListeningRadar",
+            "PulsarRadar"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "Targeting",
+          "feature": [
+            "EyesOnTarget",
+            "LineOfFireTargeting",
+            "ButtonTargeting"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "Movement",
+          "feature": [
+            "QuietWalk",
+            "SilentMovement"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "SelectEnemy",
+          "feature": [
+            "FastestEnemySelector",
+            "ClosestEnemy"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "Gun",
+          "feature": [
+            "PolkaDotGun",
+            "WhisperGun"
+          ]
+        }
+      ]
+    }
+  }
+}
+2025-04-15 02:06:26 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<<PROBLEM HERE>>{
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 02:06:29 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 02:06:29 - INFO - Response received from LLM.
+2025-04-15 02:06:29 - INFO - Response parsed
+2025-04-15 02:06:29 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_10/result.csv
+2025-04-15 02:06:29 - INFO - {
+  "properties": "",
+  "struct": {
+    "and": {
+      "mandatory": true,
+      "name": "Module",
+      "alt": [
+        {
+          "abstract": true,
+          "name": "Radar",
+          "feature": [
+            "EchoRadar",
+            "ThermalRadar"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "Targeting",
+          "feature": [
+            "EyeLock",
+            "TrajectoryTargeting",
+            "TouchScreenTargeting"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "Movement",
+          "feature": [
+            "GentleStep",
+            "StealthMovement"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "SelectEnemy",
+          "feature": [
+            "TopGun",
+            "StealthRivet",
+            "ClosestTarget"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "Gun",
+          "feature": [
+            "TacticalSmokeGun",
+            "QuietAssaultGun"
+          ]
+        }
+      ]
+    }
+  }
+}
+2025-04-15 02:06:29 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<<PROBLEM HERE>>{
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 02:06:32 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 02:06:32 - INFO - Response received from LLM.
+2025-04-15 02:06:32 - INFO - Response parsed
+2025-04-15 02:06:32 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_10/result.csv
+2025-04-15 02:06:32 - INFO - {
+  "properties": "",
+  "struct": {
+    "and": {
+      "mandatory": true,
+      "name": "Module",
+      "alt": [
+        {
+          "abstract": true,
+          "name": "Radar",
+          "feature": [
+            "AllSightRadar",
+            "GlimpseRadar"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "Targeting",
+          "feature": [
+            "PointAndClick",
+            "GazeFollowingTargeting"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "Movement",
+          "feature": [
+            "SilentFootstep",
+            "UnseenGlide"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "SelectEnemy",
+          "feature": [
+            "InfernoSelect",
+            "PhantomSelect"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "Gun",
+          "feature": [
+            "CovertMuzzle",
+            "WhisperFire"
+          ]
+        }
+      ]
+    }
+  }
+}
+2025-04-15 02:06:32 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<<PROBLEM HERE>>{
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 02:06:36 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 02:06:36 - INFO - Response received from LLM.
+2025-04-15 02:06:36 - INFO - Response parsed
+2025-04-15 02:06:36 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_10/result.csv
+2025-04-15 02:06:36 - INFO - {
+  "properties": "",
+  "struct": {
+    "and": {
+      "mandatory": true,
+      "name": "Module",
+      "alt": [
+        {
+          "abstract": true,
+          "name": "Radar",
+          "feature": [
+            "PanoRadar",
+            "HolographicRadar"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "Targeting",
+          "feature": [
+            "EyeFocusedTargeting",
+            "PathFollowingTargeting"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "Movement",
+          "feature": [
+            "WhisperWalk",
+            "ShadowGlide"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "SelectEnemy",
+          "feature": [
+            "ShadowRival",
+            "EchoRival"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "Gun",
+          "feature": [
+            "ShadowMachineGun",
+            "GhostShell"
+          ]
+        }
+      ]
+    }
+  }
+}
+2025-04-15 02:06:36 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<<PROBLEM HERE>>{
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 02:06:39 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 02:06:39 - INFO - Response received from LLM.
+2025-04-15 02:06:39 - INFO - Response parsed
+2025-04-15 02:06:39 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_10/result.csv
+2025-04-15 02:06:39 - INFO - {
+  "properties": "",
+  "struct": {
+    "and": {
+      "mandatory": true,
+      "name": "Module",
+      "alt": [
+        {
+          "abstract": true,
+          "name": "Radar",
+          "feature": [
+            "IntegratedRadar",
+            "BattlefieldRadar"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "Targeting",
+          "feature": [
+            "EyesInFocusTargeting",
+            "PathGuidedTargeting"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "Movement",
+          "feature": [
+            "SilentLocomotion",
+            "ShadowQuickCombo"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "SelectEnemy",
+          "feature": [
+            "DarkRival",
+            "EchoRival"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "Gun",
+          "feature": [
+            "ShadowSolider",
+            "PhantomRikshaw"
+          ]
+        }
+      ]
+    }
+  }
+}
+2025-04-15 02:06:39 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<<PROBLEM HERE>>{
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 02:06:43 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 02:06:43 - INFO - Response received from LLM.
+2025-04-15 02:06:43 - INFO - Response parsed
+2025-04-15 02:06:43 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_10/result.csv
+2025-04-15 02:06:43 - INFO - {
+  "properties": "",
+  "struct": {
+    "and": {
+      "mandatory": true,
+      "name": "Module",
+      "alt": [
+        {
+          "abstract": true,
+          "name": "Radar",
+          "feature": [
+            "FrontlineRadar",
+            "HellfireRadar"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "Targeting",
+          "feature": [
+            "EyesEyesDownTargeting",
+            "MirrorSightTargeting"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "Movement",
+          "feature": [
+            "MovementInShadows",
+            "TimeShiftStrategy"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "SelectEnemy",
+          "feature": [
+            "Shadowist",
+            "NightShade"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "Gun",
+          "feature": [
+            "Ultrament",
+            "GhostGand",
+            "WispBarrel"
+          ]
+        }
+      ]
+    }
+  }
+}
+2025-04-15 02:06:43 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<<PROBLEM HERE>>{
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 02:06:52 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 02:06:52 - INFO - Response received from LLM.
+2025-04-15 02:06:52 - INFO - Response parsed
+2025-04-15 02:06:52 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_10/result.csv
+2025-04-15 02:06:52 - INFO - {
+  "properties": "",
+  "struct": {
+    "and": {
+      "mandatory": true,
+      "name": "Module",
+      "alt": [
+        {
+          "abstract": true,
+          "name": "Radar",
+          "feature": [
+            "ThermalRadar",
+            "EYES-InSight Radar"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "Targeting",
+          "feature": [
+            "EyesOnTarget",
+            "LineOfSightTargeting"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "Movement",
+          "feature": [
+            "SilentStep",
+            "MovementInVespa"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "SelectEnemy",
+          "feature": [
+            "DarkMark",
+            "Shadowvox"
+          ]
+        },
+        {
+          "abstract": true,
+          "name": "Gun",
+          "feature": [
+            "GhostShot",
+            "SilentLeomption",
+            "WarpMissile"
+          ]
+        }
+      ]
+    }
+  }
+}
+2025-04-15 02:06:52 - INFO - Validation failed: Malformed XML detected in 'result' at line 1, column 0:
+<<PROBLEM HERE>>{
+Original error: not well-formed (invalid token): line 1, column 0
+2025-04-15 02:06:58 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-15 02:06:58 - INFO - Response received from LLM.
+2025-04-15 02:06:58 - INFO - Response parsed
+2025-04-15 02:06:58 - INFO - Saved file to results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_10/result.csv
+2025-04-15 02:06:58 - INFO - Total token count after all retries: 70863
+2025-04-15 02:06:58 - INFO - Total prompts sent: 11
+2025-04-15 02:06:58 - INFO - XML file saved: results/results_2025-04-15_00-02-12/model_microsoft/Phi-3-mini-128k-instruct/run_10/result_c2fc5e58aaac72ac1d47e58c57a1e0f0fc48a413_ed31c4ffb7e0dcacca4887cd514ea1f74713efec.xml

@@ -1,0 +1,1 @@
+public class ModuleBot extends Module { selectEnemy = selectEnemy.clone() \n                selector.add(new BasicWallsMovement()); \n        }

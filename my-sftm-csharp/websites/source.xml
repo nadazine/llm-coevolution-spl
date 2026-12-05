@@ -1,0 +1,11 @@
+<person>
+    <name>John Doe</name>
+    <contact>
+        <email>john.doe@example.com</email>
+        <phone>123-456-7890</phone>
+    </contact>
+    <address>
+        <city>New York</city>
+        <zip>10001</zip>
+    </address>
+</person>

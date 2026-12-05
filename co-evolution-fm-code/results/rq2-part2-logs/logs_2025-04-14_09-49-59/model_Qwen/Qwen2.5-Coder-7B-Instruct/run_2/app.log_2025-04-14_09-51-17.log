@@ -1,0 +1,18 @@
+2025-04-14 09:51:18 - INFO - Application started.
+2025-04-14 09:51:23 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-14 09:51:23 - INFO - Response received from LLM.
+2025-04-14 09:51:23 - INFO - Response parsed
+2025-04-14 09:51:23 - INFO - Saved file to results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_2/result.csv
+2025-04-14 09:51:23 - INFO - Successful validation
+2025-04-14 09:51:24 - INFO - Written (new_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_2/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/BasicWallsMovement/jab/WallsMovement.java
+2025-04-14 09:51:24 - INFO - Written (new_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_2/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/BulletsCollisionMovement/jab/BulletsCollisionMovement.java
+2025-04-14 09:51:24 - INFO - Written (new_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_2/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/BestTargetSelection/jab/BestTargetSelection.java
+2025-04-14 09:51:24 - INFO - Written (new_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_2/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/RandomMovementSpeed/jab/RandomMovementSpeed.java
+2025-04-14 09:51:24 - INFO - Written (new_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_2/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/StopAndGoMovement/jab/StopAndGoMovement.java
+2025-04-14 09:51:24 - INFO - Written (new_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_2/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/BasicChaseMovement/jab/BasicChaseMovement.java
+2025-04-14 09:51:24 - INFO - Written (new_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_2/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/CollisionAvoidance/jab/CollisionAvoidance.java
+2025-04-14 09:51:24 - INFO - Written (new_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_2/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/CoordinatedGroupMovement/jab/CoordinatedGroupMovement.java
+2025-04-14 09:51:24 - INFO - Written (modified_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_2/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/KeyboardMovement/jab/KeyboardMovement.java
+2025-04-14 09:51:24 - INFO - Written (modified_classe): results/results_2025-04-14_09-49-59/model_Qwen/Qwen2.5-Coder-7B-Instruct/run_2/6d3cbc3fac926cc273237351a4f756448418367f_98d91162fe8cf2f807c16e918df8066b14c3bdb2/features/ModBot.java
+2025-04-14 09:51:24 - INFO - Total token count: 2941
+2025-04-14 09:51:24 - INFO - Total prompts sent: 1

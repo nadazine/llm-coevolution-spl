@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+<properties/>
+<struct>
+<and mandatory="true" name="Module">
+<alt abstract="true" mandatory="true" name="Radar">
+<feature name="SpinningRadar"
+required="true"
+/>
+<feature name="TheInfinityLockRadar"
+required="true"
+/>
+<feature name="WidthLock"
+required="true"
+/>
+<feature name="TurnMultiplierLock"
+required="true"
+/>
+<feature name="LazyLock"
+required="true"
+/>
+<feature name="SpotlightLock"
+required="true"
+/>
+<feature name="FancyRadar"
+required="true"
+/>
+<feature name="FactorLock"
+required="true"
+/>
+<feature name="MouseRadar"
+required="true"
+/>
+</alt>
+<alt abstract="true" mandatory="true" name="Targeting">
+<feature name="HeadOnTargeting"
+required="true"
+/>
+<feature name="LinearTargeting"
+required="true"
+/>
+<feature name="CircularTargeting"
+required="true"
+/>
+<feature name="PredictiveTargeting"
+required="true"
+/>
+<feature name="RandomTargeting"
+required="true"
+/>
+<feature name="NoTargeting"
+required="true"
+/>
+<feature name="AngularTargeting"
+required="true"
+/>
+<feature name="SymbolicPatternMatcher"
+required="true"
+/>
+<feature name="PatternMatching"
+required="true"
+/>
+<feature name="PatternMatchingGun"
+required="true"
+/>
+<feature name="BulletShielding"
+required="true"
+/>
+<feature name="AreaTargeting"
+required="true"
+/>
+<feature name="GuessFactorTargeting"
+required="true"
+/>
+<feature name="MouseTargeting"
+required="true"
+/>
+</alt>
+<alt abstract="true" mandatory="true" name="Movement">
+<feature name="BasicWallsMovement"
+required="true"
+/>
+<feature name="WallsMovementWithWallSmoothing"
+required="true"
+/>
+<feature name="BasicRandomMovement"
+required="true"
+/>
+<feature name="TimeBasedRandomMovement"
+required="true"
+/>
+<feature name="RandomAreaMovement"
+required="true"
+/>
+<feature name="HeadOnRammingMovement"
+required="true"
+/>
+<feature name="LinearRammingMovement"
+required="true"
+/>
+<feature name="CircularRammingMovement"
+required="true"
+/>
+<feature name="OscillatorMovement"
+required="true"
+/>
+<feature name="NoMovement"
+required="true"
+/>
+<feature name="ButterflyMovement"
+required="true"
+/>
+<feature name="PerpendicularMirrorMovement"
+required="true"
+/>
+<feature name="PointReflectionMirrorMovement"
+required="true"
+/>
+<feature name="RelativeMirrorMovement"
+required="true"
+/>
+<feature name="HorizontalMirrorMovement"
+required="true"
+/>
+<feature name="VerticalMirrorMovement"
+required="true"
+/>
+<feature name="BasicPerpendicularMovement"
+required="true"
+/>
+<feature name="PerpendicularMovement"
+required="true"
+/>
+<feature name="AntiGravityMovement"
+required="true"
+/>
+<feature name="StopAndGoMovement"
+required="true"
+/>
+<feature name="EnemyDodgingMovement"
+required="true"
+/>
+<feature name="CornerMovement"
+required="true"
+/>
+<feature name="MinimumRiskMovement"
+required="true"
+/>
+<feature name="RaikoMovement"
+required="true"
+/>
+<feature name="DistancingMovement"
+required="true"
+/>
+<feature name="KeyboardMovement"
+required="true"
+/>
+</alt>
+<alt abstract="true" mandatory="true" name="SelectEnemy">
+<feature name="LastScannedSelectEnemy"
+required="true"
+/>
+<feature name="WeakestSelectEnemy"
+required="true"
+/>
+<feature name="StrongestSelectEnemy"
+required="true"
+/>
+<feature name="LeaderSelectEnemy"
+required="true"
+/>
+</alt>
+<alt abstract="true" mandatory="true" name="Gun">
+<feature name="MaximumPowerGun"
+required="true"
+/>
+<feature name="FireWhenEnemyCloseGun"
+required="true"
+/>
+<feature name="DistancePowerGun"
+required="true"
+/>
+<feature name="PowerAccordingToEnergyGun"
+required="true"
+/>
+<feature name="PowerAccordingToEnemyEnergyGun"
+required="true"
+/>
+<feature name="CeaseFireGun"
+required="true"
+/>
+<feature name="ChaseBullet"
+required="true"
+/>
+<feature name="MinimumPowerGun"
+required="true"
+/>
+<feature name="MouseClickGun"
+required="true"
+/>
+</alt>
+</and>
+</struct>
+<constraints/>
+<calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+<comments/>
+<featureOrder userDefined="false"/>
+</featureModel>

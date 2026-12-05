@@ -1,0 +1,1 @@
+RandomAreaMovement movement = new RandomAreaMovement(this);

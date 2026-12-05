@@ -1,0 +1,1 @@
+public class Special extends Module { /* Adjusted to support newly introduced features */ }

@@ -1,0 +1,32 @@
+<featureModel>
+<properties/>
+<struct>
+<and mandatory="true" name="Module">
+<alt abstract="true" mandatory="true" name="Radar">
+<feature name="SpinningRadar"/>
+<feature name="MouseRadar"/>
+</alt>
+<alt abstract="true" mandatory="true" name="Targeting">
+<feature name="HeadOnTargeting"/>
+<feature name="LinearTargeting"/>
+<feature name="MouseTargeting"/>
+</alt>
+<alt abstract="true" mandatory="true" name="Movement">
+<!-- The QuietMovement feature has been removed, hence no listed features under this node. -->
+</alt>
+<alt abstract="true" mandatory="true" name="SelectEnemy">
+<feature name="ClosestSelectEnemy"/>
+<!-- The StrongestSelectEnemy feature has been removed, hence removed 'StrongestSelectEnemy' node -->
+</alt>
+<alt abstract="true" mandatory="true" name="Gun">
+<feature name="MaximumPowerGun"/>
+<!-- The CeaseFireGun feature has been added as new functionality to the Gun module -->
+<feature name="MouseClickGun"/>
+</alt>
+</and>
+</struct>
+<constraints/>
+<calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+<comments/>
+<featureOrder userDefined="false"/>
+</featureModel>

@@ -1,0 +1,1 @@
+public class ChaseBullet extends Gun { ... }

@@ -1,0 +1,1 @@
+public class BulletShielding extends Module { ... }

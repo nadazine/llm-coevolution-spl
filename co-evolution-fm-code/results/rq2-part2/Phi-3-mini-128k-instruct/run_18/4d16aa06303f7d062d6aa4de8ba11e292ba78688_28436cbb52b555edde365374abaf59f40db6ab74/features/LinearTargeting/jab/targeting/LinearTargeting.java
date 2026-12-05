@@ -1,0 +1,1 @@
+public class LinearTargeting extends Targeting { /* Updated to align with changes in 'LinearTargeting' feature */ }

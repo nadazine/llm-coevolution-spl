@@ -1,0 +1,1 @@
+package jab; public class ModuleBot extends Module { private final ChaseBullet chaseBullet; public ModuleBot() { chaseBullet = new ChaseBullet(this); } }

@@ -1,0 +1,525 @@
+<?xml version='1.0' encoding='utf-8'?>
+<directory name="">
+	<folder name="features">
+		<folder name="AngularTargeting">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="targeting">
+					<file name="AngularTargeting.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="AntiGravityMovement">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="movement">
+					<file name="AntiGravityMovement.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="AreaTargeting">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="targeting">
+					<file name="AreaTargeting.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="BasicPerpendicularMovement">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="movement" />
+			</folder>
+		</folder>
+		<folder name="BasicRandomMovement">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="movement">
+					<file name="BasicRandomMovement.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="BasicWallsMovement">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="movement">
+					<file name="BasicWallsMovement.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="BulletShielding">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="targeting">
+					<file name="BulletShielding.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="ButterflyMovement">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="movement">
+					<file name="ButterflyMovement.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="CeaseFireGun">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="gun">
+					<file name="CeaseFireGun.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="ChaseBullet">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="gun">
+					<file name="ChaseBullet.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="CircularRammingMovement">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="movement">
+					<file name="CircularRammingMovement.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="CircularTargeting">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="targeting">
+					<file name="CircularTargeting.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="CornerMovement">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="movement">
+					<file name="CornerMovement.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="DistancePowerGun">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="gun">
+					<file name="DistancePowerGun.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="DistancingMovement">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="movement">
+					<file name="DistancingMovement.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="EnemyDodgingMovement">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="movement">
+					<file name="EnemyDodgingMovement.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="FactorLock">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="radar">
+					<file name="FactorLock.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="FancyRadar">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="radar">
+					<file name="FancyRadar.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="FireWhenEnemyCloseGun">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="gun">
+					<file name="FireWhenEnemyCloseGun.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="GuessFactorTargeting">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="selectEnemy">
+					<file name="GuessFactorTargeting.java" />
+				</folder>
+				<folder name="targeting">
+					<file name="GuessFactorTargeting.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="HeadOnRammingMovement">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="movement">
+					<file name="HeadOnRammingMovement.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="HeadOnTargeting">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="targeting">
+					<file name="HeadOnTargeting.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="HorizontalMirrorMovement">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="movement">
+					<file name="HorizontalMirrorMovement.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="KeyboardMovement">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="movement">
+					<file name="KeyboardMovement.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="LastScannedSelectEnemy">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="selectEnemy">
+					<file name="LastScannedSelectEnemy.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="LazyLock">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="radar">
+					<file name="LazyLock.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="LeaderSelectEnemy">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="selectEnemy">
+					<file name="LeaderSelectEnemy.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="LinearRammingMovement">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="movement">
+					<file name="LinearRammingMovement.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="LinearTargeting">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="targeting">
+					<file name="LinearTargeting.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="MaximumPowerGun">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="gun">
+					<file name="MaximumPowerGun.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="MinimumPowerGun">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="gun">
+					<file name="MinimumPowerGun.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="MinimumRiskMovement">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="movement" />
+			</folder>
+		</folder>
+		<folder name="Module">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<file name="ModuleBot.properties" />
+				<file name="ModuleTeam.team" />
+				<folder name="module">
+					<file name="BotInfo.java" />
+					<file name="BulletInfo.java" />
+					<file name="BulletInfoEnemy.java" />
+					<file name="Gun.java" />
+					<file name="Module.java" />
+					<file name="Movement.java" />
+					<file name="Part.java" />
+					<file name="Radar.java" />
+					<file name="SelectEnemy.java" />
+					<file name="Special.java" />
+					<file name="Targeting.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="MouseClickGun">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="gun">
+					<file name="MouseClickGun.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="MouseRadar">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="radar">
+					<file name="MouseRadar.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="MouseTargeting">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="targeting">
+					<file name="MouseTargeting.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="NoMovement">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="movement">
+					<file name="NoMovement.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="NoTargeting">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="targeting">
+					<file name="NoTargeting.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="OscillatorMovement">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="movement">
+					<file name="OscillatorMovement.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="PatternMatching">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="targeting">
+					<file name="PatternMatching.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="PatternMatchingGun">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="targeting">
+					<file name="PatternMatchingGun.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="PerpendicularMirrorMovement">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="movement">
+					<file name="PerpendicularMirrorMovement.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="PerpendicularMovement">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="movement">
+					<file name="PerpendicularMovement.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="PointReflectionMirrorMovement">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="movement">
+					<file name="PointReflectionMirrorMovement.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="PowerAccordingToEnemyEnergyGun">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="gun">
+					<file name="PowerAccordingToEnemyEnergyGun.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="PowerAccordingToEnergyGun">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="gun">
+					<file name="PowerAccordingToEnergyGun.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="PredictiveTargeting">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="targeting">
+					<file name="PredictiveTargeting.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="RaikoMovement">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="movement" />
+			</folder>
+		</folder>
+		<folder name="RandomAreaMovement">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="movement">
+					<file name="RandomAreaMovement.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="RandomTargeting">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="targeting">
+					<file name="RandomTargeting.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="RelativeMirrorMovement">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="movement">
+					<file name="RelativeMirrorMovement.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="SpinningRadar">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="radar">
+					<file name="SpinningRadar.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="SpotlightLock">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="radar">
+					<file name="SpotlightLock.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="StopAndGoMovement">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="movement">
+					<file name="StopAndGo.java" />
+					<file name="StopAndGoMovement.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="StrongestSelectEnemy">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="selectEnemy">
+					<file name="StrongestSelectEnemy.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="SymbolicPatternMatcher">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="targeting">
+					<file name="SymbolicPatternMatcher.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="TheInfinityLockRadar">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="radar">
+					<file name="TheInfinityLockRadar.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="TimeBasedRandomMovement">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="movement">
+					<file name="TimeBasedRandomMovement.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="TurnMultiplierLock">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="radar">
+					<file name="TurnMultiplierLock.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="VerticalMirrorMovement">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="movement">
+					<file name="VerticalMirrorMovement.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="WallsMovementWithWallSmoothing">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="movement">
+					<file name="WallsMovementWithWallSmoothing.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="WeakestSelectEnemy">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="selectEnemy">
+					<file name="WeakestSelectEnemy.java" />
+				</folder>
+			</folder>
+		</folder>
+		<folder name="WidthLock">
+			<folder name="jab">
+				<file name="ModuleBot.java" />
+				<folder name="radar">
+					<file name="WidthLock.java" />
+				</folder>
+			</folder>
+		</folder>
+	</folder>
+	<file name="model.xml" />
+	<folder name="robocode">
+		<folder name="libs">
+			<file name="robocode.jar" />
+		</folder>
+	</folder>
+</directory>

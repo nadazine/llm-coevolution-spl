@@ -1,0 +1,4 @@
+package jab.selectEnemy;\nimport jab.BotInfo;\nimport jab.Module;\nimport jab.SelectEnemy;\n\npublic class LastScannedSelectEnemy extends SelectEnemy {\n    private double minDistance;\n    private BotInfo enemy;\n
+    public LastScannedSelectEnemy(Module bot) {\n        super(bot);\n        this.minDistance = Double.MAX_VALUE;\n    }
+    
+    @Override\n    public void select() {\n        BotInfo e;\n        Iterator<BotInfo> iterator= bot.botsInfo.values().iterator();\n        while (iterator.hasNext()) {\n            e = iterator.next();\n            if (!e.teammate && minDistance > e.distance) {\n                enemy = e;\n                minDistance = e.distance;\n            }\n        }\n        bot.enemy = enemy;\n    }\n}\n
